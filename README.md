@@ -1,5 +1,9 @@
 # Part 3 Playbook · SEO Final · Ivy Honey
 
+**Live:** https://gianghii.github.io/ivy-honey-part3/
+
+![Preview](preview-desktop.png)
+
 Website local hướng dẫn viết **từng phần của Part 3**: 3.1 mục tiêu, 3.2A-E keyword / on-page / technical / off-page / đo lường.
 
 Mỗi tab được viết theo cùng một cấu trúc:
