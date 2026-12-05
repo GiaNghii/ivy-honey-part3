@@ -1,0 +1,3895 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#11261b">
+  <title>Alignment Playbook · SEO Final Phần 3 · Ivy Honey</title>
+  <meta name="description" content="Giải thích chi tiết 6 lớp dọc và lớp đo lường của SEO Final Phần 3: định nghĩa, thứ tự làm, lý do và chỉ số tracking.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2311261b'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23f3f0e6' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,600&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --ink: #11261b;
+  --ink-2: #1d3a2a;
+  --ink-3: #315242;
+  --paper: #f3f0e6;
+  --paper-2: #ebe7d9;
+  --paper-3: #e1dccb;
+  --line: rgba(17, 38, 27, 0.16);
+  --line-strong: rgba(17, 38, 27, 0.32);
+  --muted: #5b675e;
+  --amber: #d79a2b;
+  --amber-deep: #a96d12;
+  --amber-soft: #f1ddae;
+  --sage: #a9bda9;
+  --sage-soft: #dfe6d6;
+  --rust: #a24a30;
+  --rust-soft: #f0d9ce;
+  --white: #fbf9f2;
+  --display: "Literata", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --sans: "Be Vietnam Pro", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --mono: "SFMono-Regular", "Cascadia Code", "Roboto Mono", Consolas, monospace;
+  --shadow: 0 24px 60px -34px rgba(17, 38, 27, 0.45);
+  --radius: 2px;
+  --max: 1240px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.26;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.16'/%3E%3C/svg%3E");
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--amber-deep);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+::selection {
+  background: var(--amber-soft);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--amber-deep);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 200;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 10px 16px;
+  border-radius: var(--radius);
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+.shell {
+  width: min(100% - 48px, var(--max));
+  margin-inline: auto;
+}
+
+/* ---------- Masthead ---------- */
+
+.masthead {
+  border-bottom: 1px solid var(--line);
+  padding: 18px 0;
+}
+
+.masthead-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  min-width: 0;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  display: grid;
+  place-items: center;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--display);
+  font-size: 20px;
+  line-height: 1;
+  border-radius: 50%;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.brand-text strong {
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.brand-text span {
+  font-size: 11.5px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+.masthead-meta {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+.masthead-meta .dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--amber);
+  display: inline-block;
+  margin-right: 7px;
+  vertical-align: 2px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  padding: 10px 17px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--ink);
+  color: var(--paper);
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-primary {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.btn-primary:hover {
+  background: var(--ink-2);
+  color: var(--paper);
+}
+
+.btn-ghost {
+  border-color: var(--line-strong);
+}
+
+.btn-sm {
+  padding: 8px 13px;
+  font-size: 11.5px;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  padding: 54px 0 40px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(340px, 0.82fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 20px;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--ink-3);
+}
+
+.kicker::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: var(--amber-deep);
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(2.85rem, 5.6vw, 5rem);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  max-width: 15ch;
+}
+
+.hero h1 em {
+  font-style: italic;
+  color: var(--ink-3);
+}
+
+.hero-sub {
+  max-width: 47ch;
+  margin: 24px 0 0;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.hero-note {
+  margin: 18px 0 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.hero-note a {
+  color: var(--ink-2);
+}
+
+.hero-visual {
+  position: relative;
+}
+
+.ledger {
+  position: relative;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 28px 28px 24px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.ledger::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 92% 8%, rgba(215, 154, 43, 0.22), transparent 42%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.04), transparent 55%);
+  pointer-events: none;
+}
+
+.ledger-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(243, 240, 230, 0.18);
+  position: relative;
+}
+
+.ledger-top span {
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--sage);
+}
+
+.ledger-top strong {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 400;
+  color: var(--amber);
+}
+
+.ledger-step {
+  display: grid;
+  grid-template-columns: 78px 1fr;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(243, 240, 230, 0.12);
+  position: relative;
+}
+
+.ledger-step:last-of-type {
+  border-bottom: 0;
+}
+
+.ledger-label {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sage);
+  padding-top: 3px;
+}
+
+.ledger-body {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--paper);
+}
+
+.ledger-body b {
+  color: var(--amber-soft);
+  font-weight: 600;
+}
+
+.ledger-body small {
+  display: block;
+  margin-top: 4px;
+  color: var(--sage);
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+
+.ledger-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: var(--amber);
+  padding: 7px 11px;
+  border-radius: var(--radius);
+  font-weight: 700;
+}
+
+.ledger-stamp::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  margin-top: 48px;
+  border-top: 1px solid var(--line);
+}
+
+.hero-stat {
+  padding: 18px 22px 0 0;
+  border-right: 1px solid var(--line);
+}
+
+.hero-stat:last-child {
+  border-right: 0;
+}
+
+.hero-stat strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 32px;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.hero-stat span {
+  display: block;
+  margin-top: 7px;
+  font-size: 11.5px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+/* ---------- Tab navigation ---------- */
+
+.tabbar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(243, 240, 230, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.tabbar-inner {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding: 8px 0;
+}
+
+.tabbar-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.tab {
+  position: relative;
+  flex: 0 0 auto;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  padding: 9px 13px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  border-radius: var(--radius);
+  white-space: nowrap;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.tab .num {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--amber-deep);
+  margin-right: 6px;
+}
+
+.tab:hover {
+  color: var(--ink);
+  background: rgba(17, 38, 27, 0.05);
+}
+
+.tab[aria-selected="true"] {
+  color: var(--paper);
+  background: var(--ink);
+}
+
+.tab[aria-selected="true"] .num {
+  color: var(--amber);
+}
+
+/* ---------- Panels ---------- */
+
+.panels {
+  padding: 0 0 72px;
+}
+
+.panel {
+  display: none;
+  padding-top: 48px;
+}
+
+.panel.is-active {
+  display: block;
+}
+
+.panel-enter > * {
+  animation: rise 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.panel-enter > *:nth-child(2) {
+  animation-delay: 0.04s;
+}
+
+.panel-enter > *:nth-child(3) {
+  animation-delay: 0.08s;
+}
+
+.panel-enter > *:nth-child(4) {
+  animation-delay: 0.12s;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.panel-head {
+  display: grid;
+  grid-template-columns: minmax(0, 0.34fr) minmax(0, 0.66fr);
+  gap: 40px;
+  align-items: end;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--line);
+}
+
+.panel-head .kicker {
+  margin-bottom: 14px;
+}
+
+.panel-head h2 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(2.1rem, 4.2vw, 3.65rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+  max-width: 14ch;
+}
+
+.panel-head h2 em {
+  font-style: italic;
+  color: var(--ink-3);
+}
+
+.panel-lede {
+  margin: 0;
+  max-width: 58ch;
+  color: var(--ink-2);
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+.layer-meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 1px solid var(--line);
+  margin: 0;
+}
+
+.layer-meta div {
+  padding: 16px 22px 16px 0;
+  border-right: 1px solid var(--line);
+}
+
+.layer-meta div:last-child {
+  border-right: 0;
+}
+
+.layer-meta dt {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.layer-meta dd {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+
+.panel-body {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 48px;
+  padding-top: 34px;
+}
+
+.panel-rail {
+  align-self: start;
+  position: sticky;
+  top: 78px;
+  padding-top: 4px;
+}
+
+.rail-label {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+
+.rail-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 1px solid var(--line-strong);
+}
+
+.rail-list li {
+  margin: 0;
+}
+
+.rail-list a {
+  display: block;
+  padding: 7px 0 7px 14px;
+  margin-left: -1px;
+  border-left: 2px solid transparent;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.rail-list a:hover {
+  color: var(--ink);
+  border-left-color: var(--amber);
+}
+
+.rail-read {
+  margin-top: 22px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--muted);
+  letter-spacing: 0.04em;
+}
+
+.panel-main {
+  min-width: 0;
+}
+
+/* ---------- Content blocks ---------- */
+
+.block {
+  padding: 34px 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 86px;
+}
+
+.block:first-child {
+  padding-top: 0;
+}
+
+.block:last-child {
+  border-bottom: 0;
+}
+
+.block-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.block-num {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--amber-deep);
+  letter-spacing: 0.04em;
+}
+
+.block-head h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 25px;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+
+.block-sub {
+  margin: -8px 0 18px;
+  color: var(--muted);
+  font-size: 13.5px;
+  max-width: 65ch;
+}
+
+.prose {
+  max-width: 68ch;
+}
+
+.prose p {
+  margin: 0 0 14px;
+}
+
+.prose p:last-child {
+  margin-bottom: 0;
+}
+
+.prose strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.prose ul,
+.prose ol {
+  margin: 12px 0 0;
+  padding-left: 20px;
+}
+
+.prose li {
+  margin: 8px 0;
+}
+
+.prose li::marker {
+  color: var(--amber-deep);
+}
+
+.definition {
+  position: relative;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 30px 32px 30px 36px;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.definition::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--amber);
+}
+
+.definition p {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  line-height: 1.42;
+  letter-spacing: -0.01em;
+  max-width: 52ch;
+}
+
+.definition small {
+  display: block;
+  margin-top: 14px;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sage);
+}
+
+.reasons {
+  display: grid;
+  gap: 0;
+}
+
+.reason {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 18px;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+
+.reason:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.reason-num {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--amber-deep);
+  padding-top: 4px;
+}
+
+.reason h4 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+.reason p {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 14px;
+  max-width: 62ch;
+}
+
+.order-flow {
+  display: grid;
+  gap: 0;
+  counter-reset: step;
+}
+
+.order-step {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: start;
+  padding: 14px 0;
+  border-top: 1px dashed var(--line-strong);
+}
+
+.order-step:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.order-step:last-child {
+  padding-bottom: 0;
+}
+
+.order-step .idx {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--ink-2);
+}
+
+.order-step strong {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+.order-step p {
+  margin: 3px 0 0;
+  font-size: 13.5px;
+  color: var(--muted);
+  max-width: 58ch;
+}
+
+.order-step .out {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--amber-deep);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  padding-top: 4px;
+}
+
+.callout {
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--amber);
+  background: var(--white);
+  padding: 20px 22px;
+  border-radius: var(--radius);
+}
+
+.callout.warn {
+  border-left-color: var(--rust);
+  background: var(--rust-soft);
+}
+
+.callout.ok {
+  border-left-color: var(--ink-3);
+  background: var(--sage-soft);
+}
+
+.callout h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.callout p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.callout p + p {
+  margin-top: 8px;
+}
+
+.formula {
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  padding: 18px 20px;
+  border-radius: var(--radius);
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: var(--ink-2);
+  overflow-x: auto;
+}
+
+.formula b {
+  color: var(--amber-deep);
+  font-weight: 600;
+}
+
+/* ---------- Tables ---------- */
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--white);
+  scrollbar-width: thin;
+  box-shadow: inset -14px 0 14px -14px rgba(17, 38, 27, 0.35);
+}
+
+.table-hint {
+  display: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+caption {
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+
+thead th {
+  text-align: left;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--paper-2);
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line-strong);
+  white-space: nowrap;
+}
+
+tbody td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+tbody tr:hover {
+  background: rgba(215, 154, 43, 0.07);
+}
+
+td.num,
+th.num {
+  font-family: var(--mono);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+td strong {
+  font-weight: 600;
+}
+
+.tier-row td {
+  background: var(--paper-2);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--ink-3);
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+
+.tag.hot {
+  background: var(--amber-soft);
+  border-color: var(--amber);
+}
+
+.tag.cool {
+  background: var(--sage-soft);
+  border-color: transparent;
+}
+
+/* ---------- Layer grid (overview) ---------- */
+
+.layer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.layer-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 190px;
+  padding: 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--white);
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.layer-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+  background: #fffdf7;
+  color: var(--ink);
+}
+
+.layer-card.dark {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+.layer-card.dark:hover {
+  color: var(--paper);
+  background: var(--ink-2);
+}
+
+.layer-card.sage {
+  background: var(--sage-soft);
+}
+
+.layer-card.amber {
+  background: var(--amber-soft);
+}
+
+.layer-card .lc-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.layer-card .lc-num {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  opacity: 0.7;
+}
+
+.layer-card .lc-arrow {
+  font-size: 15px;
+  opacity: 0.55;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.layer-card:hover .lc-arrow {
+  transform: translateX(4px);
+  opacity: 1;
+}
+
+.layer-card h4 {
+  margin: 0 0 7px;
+  font-family: var(--display);
+  font-size: 21px;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+.layer-card p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: inherit;
+  opacity: 0.78;
+}
+
+.layer-card .lc-metric {
+  margin-top: auto;
+  padding-top: 16px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.02em;
+  opacity: 0.7;
+}
+
+/* ---------- Two-column compare ---------- */
+
+.duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.duo-box {
+  border: 1px solid var(--line-strong);
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+.duo-box h4 {
+  margin: 0 0 10px;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.duo-box ol,
+.duo-box ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13.5px;
+}
+
+.duo-box li {
+  margin: 6px 0;
+}
+
+/* ---------- Q&A / details ---------- */
+
+details {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+}
+
+details:last-of-type {
+  border-bottom: 1px solid var(--line);
+}
+
+summary {
+  cursor: pointer;
+  font-size: 14.5px;
+  font-weight: 600;
+  list-style: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::before {
+  content: "+";
+  font-family: var(--mono);
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--amber-deep);
+  flex: 0 0 14px;
+}
+
+details[open] summary::before {
+  content: "–";
+}
+
+details p {
+  margin: 10px 0 0 26px;
+  font-size: 14px;
+  color: var(--ink-2);
+  max-width: 66ch;
+}
+
+/* ---------- Checklist ---------- */
+
+.checklist {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--line-strong);
+}
+
+.check-item {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+}
+
+.check-item input {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 19px;
+  height: 19px;
+  margin: 3px 0 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+  background: var(--white);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.check-item input::after {
+  content: "";
+  width: 9px;
+  height: 5px;
+  border-left: 2px solid var(--paper);
+  border-bottom: 2px solid var(--paper);
+  transform: rotate(-45deg) scale(0);
+  transition: transform 0.18s ease;
+  margin-top: -2px;
+}
+
+.check-item input:checked {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.check-item input:checked::after {
+  transform: rotate(-45deg) scale(1);
+}
+
+.check-item span {
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.check-item input:checked + span {
+  color: var(--muted);
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+}
+
+.check-progress {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 18px 0 0;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.check-bar {
+  flex: 1;
+  height: 4px;
+  background: var(--paper-3);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.check-bar i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--amber);
+  transition: width 0.35s ease;
+}
+
+/* ---------- Timeline ---------- */
+
+.timeline {
+  border-left: 1px solid var(--line-strong);
+  margin-left: 4px;
+  padding-left: 24px;
+}
+
+.tl-item {
+  position: relative;
+  padding: 0 0 22px;
+}
+
+.tl-item:last-child {
+  padding-bottom: 0;
+}
+
+.tl-item::before {
+  content: "";
+  position: absolute;
+  left: -29px;
+  top: 7px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--paper);
+  border: 2px solid var(--amber-deep);
+}
+
+.tl-item strong {
+  display: block;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--amber-deep);
+  margin-bottom: 3px;
+}
+
+.tl-item p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-2);
+}
+
+/* ---------- Next / prev ---------- */
+
+.panel-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 44px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line-strong);
+}
+
+.panel-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink-2);
+  max-width: 48%;
+}
+
+.panel-nav a:hover {
+  color: var(--amber-deep);
+}
+
+.panel-nav a span {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--muted);
+  display: block;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.panel-nav .next {
+  text-align: right;
+  margin-left: auto;
+  justify-content: flex-end;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  border-top: 1px solid var(--line-strong);
+  background: var(--ink);
+  color: var(--paper);
+  padding: 44px 0 34px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 40px;
+}
+
+.site-footer h2 {
+  margin: 0 0 10px;
+  font-family: var(--display);
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--sage);
+  max-width: 46ch;
+}
+
+.site-footer h3 {
+  margin: 0 0 8px;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+
+.site-footer ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: var(--sage);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 36px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(243, 240, 230, 0.16);
+  font-size: 11px;
+  color: var(--sage);
+  letter-spacing: 0.03em;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1080px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .hero h1 {
+    max-width: 13ch;
+  }
+
+  .hero-visual {
+    max-width: 620px;
+  }
+
+  .panel-body {
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .layer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 820px) {
+  .shell {
+    width: min(100% - 32px, var(--max));
+  }
+
+  .masthead-meta {
+    display: none;
+  }
+
+  .hero {
+    padding: 40px 0 30px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.5rem, 10.6vw, 3.8rem);
+    max-width: 100%;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 34px;
+  }
+
+  .hero-stat {
+    padding: 15px 16px 15px 0;
+  }
+
+  .hero-stat:nth-child(2) {
+    border-right: 0;
+  }
+
+  .hero-stat:nth-child(3),
+  .hero-stat:nth-child(4) {
+    border-top: 1px solid var(--line);
+  }
+
+  .panel {
+    padding-top: 34px;
+  }
+
+  .panel-head {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .panel-head h2 {
+    max-width: 16ch;
+  }
+
+  .layer-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .layer-meta div {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 12px 0;
+  }
+
+  .layer-meta div:last-child {
+    border-bottom: 0;
+  }
+
+  .panel-body {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-top: 24px;
+  }
+
+  .panel-rail {
+    position: static;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 16px;
+  }
+
+  .rail-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    border-left: 0;
+  }
+
+  .rail-list a {
+    border-left: 0;
+    padding: 4px 0;
+    font-size: 11.5px;
+  }
+
+  .rail-read {
+    margin-top: 10px;
+  }
+
+  .layer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .layer-card {
+    min-height: 0;
+  }
+
+  .duo {
+    grid-template-columns: 1fr;
+  }
+
+  .table-wrap table {
+    min-width: 620px;
+  }
+
+  .table-hint {
+    display: block;
+    margin: 0 0 6px;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.03em;
+    color: var(--muted);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .definition {
+    padding: 24px 22px 24px 26px;
+  }
+
+  .order-step {
+    grid-template-columns: 30px minmax(0, 1fr);
+  }
+
+  .order-step .out {
+    grid-column: 2;
+    padding-top: 2px;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .layer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .ledger {
+    padding: 22px 20px 20px;
+  }
+
+  .ledger-step {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .block-head h3 {
+    font-size: 22px;
+  }
+
+  .panel-nav {
+    flex-direction: column;
+  }
+
+  .panel-nav a {
+    max-width: 100%;
+  }
+
+  .panel-nav .next {
+    margin-left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* ---------- Print ---------- */
+
+@media print {
+  @page {
+    margin: 16mm;
+  }
+
+  body {
+    background: #fff;
+    font-size: 10.5pt;
+  }
+
+  body::before,
+  body::before,
+  .masthead,
+  .tabbar,
+  .hero-actions,
+  .hero-note,
+  .panel-nav,
+  .site-footer,
+  .panel-rail {
+    display: none !important;
+  }
+
+  .table-hint {
+    display: none !important;
+  }
+
+  .hero {
+    padding: 0 0 18pt;
+    border-bottom: 1pt solid #999;
+  }
+
+  .hero-grid {
+    display: block;
+  }
+
+  .hero h1 {
+    font-size: 32pt;
+  }
+
+  .hero-visual {
+    margin-top: 14pt;
+    max-width: none;
+  }
+
+  .ledger {
+    background: #fff;
+    color: #000;
+    border: 1pt solid #999;
+    box-shadow: none;
+  }
+
+  .ledger-body,
+  .ledger-body b,
+  .ledger-body small,
+  .ledger-top span,
+  .ledger-top strong,
+  .ledger-label {
+    color: #000;
+  }
+
+  .ledger-stamp {
+    background: #eee;
+    color: #000;
+  }
+
+  .hero-stats {
+    display: none;
+  }
+
+  .panel {
+    display: block !important;
+    break-before: page;
+    padding-top: 0;
+  }
+
+  .panel-head {
+    display: block;
+  }
+
+  .panel-body {
+    display: block;
+  }
+
+  .panel-main {
+    width: 100%;
+  }
+
+  .layer-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+
+  .duo {
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  .table-wrap table {
+    min-width: 0 !important;
+  }
+
+  .definition {
+    background: #f2f2f2;
+    color: #000;
+  }
+
+  .definition small {
+    color: #333;
+  }
+
+  .layer-card {
+    break-inside: avoid;
+  }
+
+  .block,
+  .order-step,
+  .check-item,
+  details {
+    break-inside: auto;
+  }
+
+  .order-step,
+  .check-item,
+  details,
+  tr {
+    break-inside: avoid;
+  }
+
+  a {
+    color: #000;
+  }
+}
+
+</style>
+  <noscript>
+    <style>
+      .panel { display: block !important; }
+      .tabbar, .panel-nav { display: none !important; }
+      .panel-enter > * { animation: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#tab-0" aria-label="Về trang tổng quan">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-text">
+          <strong>Alignment Playbook</strong>
+          <span>SEO Final · Phần 3 · Ivy Honey</span>
+        </span>
+      </a>
+      <div class="masthead-meta">
+        <span><i class="dot" aria-hidden="true"></i>Nhóm 1 · 04.12.2026</span>
+        <span>Tài liệu học tập nội bộ</span>
+        <button class="btn btn-ghost btn-sm" type="button" id="print-btn">In toàn bộ</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell">
+        <div class="hero-grid">
+          <div>
+            <p class="kicker">Sáu lớp dọc, một lớp đo ngang</p>
+            <h1 id="hero-title">Đồng bộ trước,<br><em>tối ưu sau.</em></h1>
+            <p class="hero-sub">Sáu lớp dọc, một lớp đo ngang nối Phần 2 với Phần 3, mỗi việc có lý do và KPI.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#tab-1" data-goto="1">Bắt đầu: Mục tiêu</a>
+              <a class="btn btn-ghost" href="#tab-8" data-goto="8">Xem checklist nộp bài</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Ví dụ một chuỗi alignment">
+            <div class="ledger">
+              <div class="ledger-top">
+                <span>Một hành động đúng</span>
+                <strong>ALIGNMENT / 01</strong>
+              </div>
+              <div class="ledger-step">
+                <div class="ledger-label">Vấn đề</div>
+                <div class="ledger-body">
+                  robots.txt đang <b>Disallow: /</b> với GPTBot và ClaudeBot.
+                  <small>Nguồn: Phần 2.1, kiểm tra robots.txt ngày 24.11.</small>
+                </div>
+              </div>
+              <div class="ledger-step">
+                <div class="ledger-label">Hành động</div>
+                <div class="ledger-body">
+                  Gỡ chặn, thay bằng rule theo path; cân nhắc thêm <b>llms.txt</b>.
+                  <small>Mã hành động: C3. Người làm: workstream Technical.</small>
+                </div>
+              </div>
+              <div class="ledger-step">
+                <div class="ledger-label">Chỉ số</div>
+                <div class="ledger-body">
+                  <b>0 AI bot bị chặn</b> · 10 truy vấn có AI Overviews.
+                  <small>Đo bằng robots.txt + Semrush, nhịp tháng.</small>
+                </div>
+              </div>
+              <span class="ledger-stamp">Đây là alignment</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stats" aria-label="Các con số chính">
+          <div class="hero-stat"><strong>06</strong><span>lớp dọc, 1 lớp ngang</span></div>
+          <div class="hero-stat"><strong>17</strong><span>KPI mục tiêu 6 tháng</span></div>
+          <div class="hero-stat"><strong>10</strong><span>mapping Phần 2 → Phần 3</span></div>
+          <div class="hero-stat"><strong>06</strong><span>tháng, 2 vòng đo</span></div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="tabbar" aria-label="Các phần của playbook">
+      <div class="shell tabbar-inner" role="tablist" aria-label="Các phần của playbook" aria-orientation="horizontal">
+        <button class="tab" id="tabbtn-0" role="tab" aria-selected="true" aria-controls="tab-0" tabindex="0" data-tab="0"><span class="num">00</span>Tổng quan</button>
+        <button class="tab" id="tabbtn-1" role="tab" aria-selected="false" aria-controls="tab-1" tabindex="-1" data-tab="1"><span class="num">01</span>Mục tiêu</button>
+        <button class="tab" id="tabbtn-2" role="tab" aria-selected="false" aria-controls="tab-2" tabindex="-1" data-tab="2"><span class="num">02</span>Chẩn đoán</button>
+        <button class="tab" id="tabbtn-3" role="tab" aria-selected="false" aria-controls="tab-3" tabindex="-1" data-tab="3"><span class="num">03</span>Từ khóa</button>
+        <button class="tab" id="tabbtn-4" role="tab" aria-selected="false" aria-controls="tab-4" tabindex="-1" data-tab="4"><span class="num">04</span>Nội dung</button>
+        <button class="tab" id="tabbtn-5" role="tab" aria-selected="false" aria-controls="tab-5" tabindex="-1" data-tab="5"><span class="num">05</span>Kỹ thuật</button>
+        <button class="tab" id="tabbtn-6" role="tab" aria-selected="false" aria-controls="tab-6" tabindex="-1" data-tab="6"><span class="num">06</span>Uy tín</button>
+        <button class="tab" id="tabbtn-7" role="tab" aria-selected="false" aria-controls="tab-7" tabindex="-1" data-tab="7"><span class="num">07</span>Đo lường</button>
+        <button class="tab" id="tabbtn-8" role="tab" aria-selected="false" aria-controls="tab-8" tabindex="-1" data-tab="8"><span class="num">08</span>Checklist</button>
+      </div>
+    </nav>
+
+    <div class="shell panels">
+
+      <!-- ================= 00 TỔNG QUAN ================= -->
+      <section class="panel is-active" id="tab-0" role="tabpanel" aria-labelledby="tabbtn-0">
+        <header class="panel-head">
+          <div>
+            <p class="kicker">Mở đầu / Bản đồ</p>
+            <h2>Alignment là gì và vì sao phải làm <em>trước</em>?</h2>
+          </div>
+          <p class="panel-lede">Alignment không phải một mục riêng trong bài. Nó là hợp đồng giữa các mục: mục tiêu, từ khóa, nội dung, kỹ thuật, uy tín và đo lường phải cùng chỉ về một hướng. Nếu một lớp lệch, các lớp còn lại vẫn chạy nhưng kết quả không cộng dồn.</p>
+        </header>
+
+        <dl class="layer-meta">
+          <div><dt>Vai trò</dt><dd>Bản đồ tổng thể, dùng để mở và chốt bài</dd></div>
+          <div><dt>Phụ thuộc</dt><dd>Mục tiêu Phần 1 + toàn bộ số liệu Phần 2</dd></div>
+          <div><dt>Đầu ra</dt><dd>6 lớp dọc + lớp ngang, 1 thứ tự, 1 cây chỉ số</dd></div>
+        </dl>
+
+        <div class="panel-body">
+          <aside class="panel-rail" aria-label="Mục lục tab">
+            <p class="rail-label">Trong tab này</p>
+            <ul class="rail-list">
+              <li><a href="#ov-def">Định nghĩa</a></li>
+              <li><a href="#ov-questions">5 câu hỏi kiểm tra</a></li>
+              <li><a href="#ov-layers">6 lớp dọc + lớp ngang</a></li>
+              <li><a href="#ov-order">Thứ tự làm</a></li>
+              <li><a href="#ov-fail">3 kiểu lệch</a></li>
+              <li><a href="#ov-tree">Cây chỉ số gốc</a></li>
+              <li><a href="#ov-glossary">Từ điển nhanh</a></li>
+            </ul>
+            <p class="rail-read">~ 9 phút đọc</p>
+          </aside>
+
+          <div class="panel-main">
+            <section class="block" id="ov-def">
+              <div class="block-head"><span class="block-num">01</span><h3>Định nghĩa</h3></div>
+              <div class="definition">
+                <p>Alignment là mức độ khớp giữa <strong>mục tiêu kinh doanh</strong>, <strong>chẩn đoán hiện trạng</strong>, <strong>ý định tìm kiếm</strong>, <strong>nội dung</strong>, <strong>hạ tầng kỹ thuật</strong> và <strong>uy tín thương hiệu</strong>. Tất cả được nối bằng một <strong>lớp đo lường chạy ngang</strong>. Mỗi lớp phải trả lời cùng một câu: hành động này phục vụ KPI nào, cho trang nào, cho intent nào và được đo bằng gì?</p>
+                <small>Định nghĩa làm việc của nhóm</small>
+              </div>
+              <div class="prose" style="margin-top:18px">
+                <p>Nói cách khác: <strong>alignment là khả năng truy vết</strong>. Từ một dòng KPI trong Phần 3, phải lần ngược được về một vấn đề có số liệu ở Phần 2, rồi lần xuôi được về một hành động, một người làm và một nhịp đo. Nếu không lần được, đó là việc rời rạc, không phải kế hoạch.</p>
+              </div>
+            </section>
+
+            <section class="block" id="ov-questions">
+              <div class="block-head"><span class="block-num">02</span><h3>5 câu hỏi kiểm tra mọi hành động</h3></div>
+              <p class="block-sub">Trước khi đưa một hạng mục vào slide, trả lời đủ 5 câu. Thiếu câu nào, hạng mục đó chưa chín.</p>
+              <div class="reasons">
+                <div class="reason">
+                  <div class="reason-num">Q1</div>
+                  <div><h4>Vì sao làm? (Why)</h4><p>Phải là cơ chế SEO, không phải "để tốt hơn". Ví dụ: meta description dài 389 ký tự sẽ bị cắt, làm giảm CTR. Không phải "để chuẩn SEO".</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">Q2</div>
+                  <div><h4>Cho ai? (Intent)</h4><p>Người tìm kiếm đang ở giai đoạn nào: biết vấn đề, so sánh, hay sẵn sàng mua. Cùng một từ khóa "mật ong" nhưng ba intent cần ba loại trang.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">Q3</div>
+                  <div><h4>Trang nào? (URL)</h4><p>Mỗi intent chỉ nên có một URL chính. Nếu hai bài cùng nhắm một truy vấn, chúng triệt tiêu lẫn nhau thay vì cộng dồn.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">Q4</div>
+                  <div><h4>Đo bằng gì? (KPI)</h4><p>Chỉ số phải có baseline, target, nguồn và nhịp. "Tăng traffic" không phải chỉ số; "organic users từ 134 lên 300/tháng, đo GA4, báo cáo tháng" mới là chỉ số.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">Q5</div>
+                  <div><h4>Ai làm, khi nào? (Owner)</h4><p>Bốn thành viên, sáu tháng. Mỗi workstream cần một người chịu trách nhiệm và một mốc thời gian. Không có owner thì hành động chỉ nằm trên slide.</p></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="ov-layers">
+              <div class="block-head"><span class="block-num">03</span><h3>6 lớp dọc và 1 lớp ngang</h3></div>
+              <p class="block-sub">Thứ tự dưới đây là thứ tự đọc và thuyết trình. Thứ tự thi công có điều chỉnh vì kỹ thuật và đo lường phải chạy sớm.</p>
+              <div class="layer-grid">
+                <a class="layer-card dark" href="#tab-1" data-goto="1">
+                  <div class="lc-top"><span class="lc-num">01 / MỤC TIÊU</span><span class="lc-arrow">→</span></div>
+                  <h4>Business alignment</h4>
+                  <p>Dịch mục tiêu kinh doanh thành 5 tầng KPI có baseline, target và nguồn.</p>
+                  <span class="lc-metric">17 KPI · 3 ưu tiên</span>
+                </a>
+                <a class="layer-card amber" href="#tab-2" data-goto="2">
+                  <div class="lc-top"><span class="lc-num">02 / CHẨN ĐOÁN</span><span class="lc-arrow">→</span></div>
+                  <h4>Diagnosis alignment</h4>
+                  <p>Mỗi hành động phải truy về một vấn đề có số liệu ở Phần 2.</p>
+                  <span class="lc-metric">10 mapping · 100% truy vết</span>
+                </a>
+                <a class="layer-card" href="#tab-3" data-goto="3">
+                  <div class="lc-top"><span class="lc-num">03 / TỪ KHÓA</span><span class="lc-arrow">→</span></div>
+                  <h4>Intent alignment</h4>
+                  <p>Khớp Type, Format, Angle với ý định thật của người tìm kiếm.</p>
+                  <span class="lc-metric">20 KW ưu tiên · 4 lớp</span>
+                </a>
+                <a class="layer-card sage" href="#tab-4" data-goto="4">
+                  <div class="lc-top"><span class="lc-num">04 / NỘI DUNG</span><span class="lc-arrow">→</span></div>
+                  <h4>Content alignment</h4>
+                  <p>Một trang một nhiệm vụ, liên kết hai chiều, viết để người và AI cùng trích.</p>
+                  <span class="lc-metric">1 pillar · 5 cluster</span>
+                </a>
+                <a class="layer-card" href="#tab-5" data-goto="5">
+                  <div class="lc-top"><span class="lc-num">05 / KỸ THUẬT</span><span class="lc-arrow">→</span></div>
+                  <h4>Technical alignment</h4>
+                  <p>Bot đọc được, trang render được, Google index đúng, AI trích được.</p>
+                  <span class="lc-metric">PSI ≥ 80 · 0 lỗi 404</span>
+                </a>
+                <a class="layer-card" href="#tab-6" data-goto="6">
+                  <div class="lc-top"><span class="lc-num">06 / UY TÍN</span><span class="lc-arrow">→</span></div>
+                  <h4>Entity alignment</h4>
+                  <p>Cùng một thương hiệu, cùng bằng chứng, cùng mô tả ở mọi điểm chạm.</p>
+                  <span class="lc-metric">RD 11 → 30 · DA 6 → 15</span>
+                </a>
+              </div>
+              <div class="callout ok" style="margin-top:18px">
+                <h4>Lớp đo lường nằm ngang</h4>
+                <p><strong>Measurement alignment</strong> không đứng cuối chuỗi. Nó chạy song song từ T1: dashboard, UTM và event phải bật trước khi content lên, nếu không sẽ mất baseline của chính mình. Xem tab 07.</p>
+              </div>
+            </section>
+
+            <section class="block" id="ov-order">
+              <div class="block-head"><span class="block-num">04</span><h3>Thứ tự làm: logic và thi công</h3></div>
+              <p class="block-sub">Hai thứ tự khác nhau nhưng không mâu thuẫn. Logic là thứ tự trả lời câu hỏi. Thi công là thứ tự dùng thời gian và nguồn lực.</p>
+              <div class="duo">
+                <div class="duo-box">
+                  <h4>Thứ tự logic (để hiểu và bảo vệ)</h4>
+                  <ol>
+                    <li><strong>Mục tiêu:</strong> ta muốn đi đâu, đo bằng gì.</li>
+                    <li><strong>Chẩn đoán:</strong> vì sao hiện tại chưa tới.</li>
+                    <li><strong>Intent:</strong> người tìm kiếm muốn gì.</li>
+                    <li><strong>Nội dung:</strong> trang nào trả lời.</li>
+                    <li><strong>Kỹ thuật:</strong> máy có đọc được không.</li>
+                    <li><strong>Uy tín:</strong> vì sao nên tin trang này.</li>
+                    <li><strong>Đo lường:</strong> đã tới chưa, lệch ở đâu.</li>
+                  </ol>
+                </div>
+                <div class="duo-box">
+                  <h4>Thứ tự thi công (6 tháng)</h4>
+                  <ol>
+                    <li><strong>T1:</strong> audit, quick win, dashboard, UTM.</li>
+                    <li><strong>T2:</strong> pillar, trang B2B, schema, template on-page.</li>
+                    <li><strong>T3:</strong> 5 cluster, internal link, CWV đạt ngưỡng.</li>
+                    <li><strong>T4:</strong> backlink wave 1, PR, review.</li>
+                    <li><strong>T5:</strong> scale nội dung, tối ưu theo KPI.</li>
+                    <li><strong>T6:</strong> review toàn bộ, báo cáo kết quả.</li>
+                  </ol>
+                </div>
+              </div>
+              <div class="formula" style="margin-top:18px">
+                <b>Nguyên tắc:</b> lớp nào chặn lớp khác thì làm trước. Kỹ thuật chặn index → làm T1. Đo lường chặn học hỏi → bật T1. Nội dung cần keyword map → làm sau T1.
+              </div>
+            </section>
+
+            <section class="block" id="ov-fail">
+              <div class="block-head"><span class="block-num">05</span><h3>Ba kiểu lệch thường gặp</h3></div>
+              <div class="callout warn">
+                <h4>Lệch mục tiêu</h4>
+                <p>Mục tiêu là được AI trích dẫn, nhưng robots.txt lại chặn GPTBot và ClaudeBot. Hành động kỹ thuật đang chống lại chính KPI. Đây là ví dụ rõ nhất trong bài Ivy Honey.</p>
+              </div>
+              <div class="callout warn" style="margin-top:12px">
+                <h4>Lệch intent</h4>
+                <p>Từ khóa "mua mật ong nguyên chất" có intent giao dịch, nhưng trang đích lại là bài blog 2.000 chữ về lịch sử mật ong. Người dùng không thấy giá, không thấy nút mua, thoát trang. Impression có, click không, chuyển đổi càng không.</p>
+              </div>
+              <div class="callout warn" style="margin-top:12px">
+                <h4>Lệch đo lường</h4>
+                <p>Báo cáo "traffic tăng" nhưng không tách brand và non-brand, không đo outbound click sang Shopee. Con số đẹp lên nhờ người tìm tên thương hiệu, trong khi phần SEO thật không tiến bộ.</p>
+              </div>
+            </section>
+
+            <section class="block" id="ov-tree">
+              <div class="block-head"><span class="block-num">06</span><h3>Cây chỉ số gốc</h3></div>
+              <p class="block-sub">Mọi chỉ số trong 6 tab sau đều treo vào một trong bốn tầng này. Khi bảo vệ, đi từ trên xuống: mục tiêu kinh doanh, kết quả SEO, chỉ số dẫn dắt, hành động.</p>
+              <div class="table-wrap">
+                <table>
+                  <caption>Cây KPI rút gọn của Phần 3</caption>
+                  <thead>
+                    <tr><th>Tầng</th><th>Câu hỏi</th><th>Chỉ số ví dụ</th><th>Nhịp</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Kinh doanh</strong></td><td>SEO đóng góp gì vào doanh thu hoặc lead?</td><td>Outbound click sang Shopee, lead form B2B</td><td>Tháng</td></tr>
+                    <tr><td><strong>Kết quả SEO</strong></td><td>Ta có được nhiều người đúng hơn không?</td><td>Organic users, clicks GSC, Top 10</td><td>Tháng</td></tr>
+                    <tr><td><strong>Dẫn dắt</strong></td><td>Dấu hiệu sớm nào báo kết quả sẽ tới?</td><td>Impression, CTR, số trang index, CWV</td><td>Tuần</td></tr>
+                    <tr><td><strong>Hành động</strong></td><td>Hôm nay làm gì?</td><td>Bài publish, 404 fix, schema pass, backlink</td><td>Tuần</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="callout" style="margin-top:16px">
+                <h4>Một câu để nhớ</h4>
+                <p>Chỉ số không phải để báo cáo cho đẹp. Chỉ số là để trả lời: hành động tuần trước có tạo ra thay đổi nào trong tuần này không. Nếu không, đổi hành động.</p>
+              </div>
+            </section>
+
+            <section class="block" id="ov-glossary">
+              <div class="block-head"><span class="block-num">07</span><h3>Từ điển nhanh</h3></div>
+              <p class="block-sub">Mười thuật ngữ xuất hiện xuyên suốt bài. Nếu bị hỏi nghĩa, trả lời bằng một câu, không đọc lại cả slide.</p>
+              <div class="table-wrap">
+                <table>
+                  <caption>Các thuật ngữ cần nắm trước khi bảo vệ</caption>
+                  <thead><tr><th>Thuật ngữ</th><th>Định nghĩa một câu</th></tr></thead>
+                  <tbody>
+                    <tr><td><strong>Alignment</strong></td><td>Mức độ khớp giữa mục tiêu, chẩn đoán, intent, nội dung, kỹ thuật và cách đo.</td></tr>
+                    <tr><td><strong>Baseline</strong></td><td>Số hiện tại có nguồn và ngày, dùng làm mốc để so sánh sau khi làm.</td></tr>
+                    <tr><td><strong>Intent</strong></td><td>Điều người tìm kiếm thực sự muốn làm sau khi gõ truy vấn.</td></tr>
+                    <tr><td><strong>3C</strong></td><td>Content type, Content format, Content angle: loại trang, cách trình bày, góc tiếp cận.</td></tr>
+                    <tr><td><strong>Pillar</strong></td><td>Trang trung tâm giữ một chủ đề rộng, liên kết xuống các cluster.</td></tr>
+                    <tr><td><strong>Cluster</strong></td><td>Trang trả lời một nhánh nhu cầu cụ thể, liên kết ngược về pillar.</td></tr>
+                    <tr><td><strong>GEO</strong></td><td>Tối ưu nội dung để công cụ AI Search trích dẫn câu trả lời.</td></tr>
+                    <tr><td><strong>E-E-A-T</strong></td><td>Kinh nghiệm, chuyên môn, uy tín, độ tin cậy: bộ tín hiệu đánh giá chất lượng nội dung.</td></tr>
+                    <tr><td><strong>CWV</strong></td><td>Core Web Vitals: LCP, CLS, INP, đo trải nghiệm tải và ổn định giao diện.</td></tr>
+                    <tr><td><strong>Entity</strong></td><td>Thực thể thương hiệu được nhận diện nhất quán qua tên, mô tả, bằng chứng và liên kết.</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <nav class="panel-nav" aria-label="Điều hướng tab">
+              <a class="prev" href="#tab-0" data-goto="0" hidden><span>Trước</span>← Tổng quan</a>
+              <a class="next" href="#tab-1" data-goto="1"><span>Tiếp theo · Lớp 01</span>Mục tiêu →</a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 01 BUSINESS ================= -->
+      <section class="panel" id="tab-1" role="tabpanel" aria-labelledby="tabbtn-1">
+        <header class="panel-head">
+          <div>
+            <p class="kicker">Lớp 01 / Đích đến</p>
+            <h2>Business alignment: mục tiêu phải <em>dịch được</em></h2>
+          </div>
+          <p class="panel-lede">SEO không có mục tiêu riêng. Mục tiêu SEO là mục tiêu kinh doanh được viết lại bằng ngôn ngữ tìm kiếm, rồi chia thành các tầng để biết chỉ số nào là kết quả và chỉ số nào chỉ là phương tiện.</p>
+        </header>
+
+        <dl class="layer-meta">
+          <div><dt>Vai trò</dt><dd>Chốt đích và thước đo trước khi chọn từ khóa</dd></div>
+          <div><dt>Phụ thuộc</dt><dd>SMART Phần 1 + baseline Phần 2</dd></div>
+          <div><dt>Đầu ra</dt><dd>Bảng 5 tầng KPI + ma trận Impact/Effort</dd></div>
+        </dl>
+
+        <div class="panel-body">
+          <aside class="panel-rail" aria-label="Mục lục tab">
+            <p class="rail-label">Trong tab này</p>
+            <ul class="rail-list">
+              <li><a href="#biz-def">Định nghĩa</a></li>
+              <li><a href="#biz-why">Vì sao phải làm trước</a></li>
+              <li><a href="#biz-steps">Thứ tự 5 bước</a></li>
+              <li><a href="#biz-kpi">Bảng 5 tầng KPI</a></li>
+              <li><a href="#biz-priority">Chọn 3 ưu tiên</a></li>
+              <li><a href="#biz-metrics">Chỉ số tracking</a></li>
+              <li><a href="#biz-mistake">Lỗi và cách bảo vệ</a></li>
+            </ul>
+            <p class="rail-read">~ 8 phút đọc</p>
+          </aside>
+
+          <div class="panel-main">
+            <section class="block" id="biz-def">
+              <div class="block-head"><span class="block-num">01</span><h3>Định nghĩa</h3></div>
+              <div class="definition">
+                <p>Business alignment là việc dịch mục tiêu kinh doanh thành <strong>mục tiêu SEO có baseline, target, nguồn và thời hạn</strong>, rồi phân tầng để biết tầng nào là kết quả cuối, tầng nào là chỉ số dẫn dắt.</p>
+                <small>Không có baseline thì không phải mục tiêu, chỉ là mong muốn</small>
+              </div>
+            </section>
+
+            <section class="block" id="biz-why">
+              <div class="block-head"><span class="block-num">02</span><h3>Vì sao phải làm trước mọi thứ</h3></div>
+              <div class="reasons">
+                <div class="reason">
+                  <div class="reason-num">01</div>
+                  <div><h4>Để không tối ưu chỉ số trang trí</h4><p>Top 10 tăng nhưng organic users không tăng, hoặc traffic tăng nhưng outbound click không tăng: đây là dấu hiệu đang tối ưu chỉ số trung gian. 5 tầng buộc phải nhìn từ kết quả kinh doanh ngược lên.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">02</div>
+                  <div><h4>Để phân bổ nguồn lực 4 người</h4><p>Sáu tháng, bốn thành viên, không ai full-time. Nếu mọi thứ đều ưu tiên thì không có gì ưu tiên. Ma trận Impact/Effort chỉ có thể chấm sau khi biết KPI nào quan trọng nhất.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">03</div>
+                  <div><h4>Để chọn đúng từ khóa ở lớp sau</h4><p>Nếu mục tiêu là lead B2B, từ khóa ưu tiên phải có "quà tết doanh nghiệp", "mật ong sỉ". Nếu chỉ nhìn traffic, ta sẽ chọn toàn từ khóa công dụng có intent thấp, không ra đơn.</p></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="biz-steps">
+              <div class="block-head"><span class="block-num">03</span><h3>Thứ tự 5 bước</h3></div>
+              <div class="order-flow">
+                <div class="order-step">
+                  <span class="idx">1</span>
+                  <div><strong>Viết mục tiêu kinh doanh bằng một câu</strong><p>Ví dụ: tăng doanh thu mật ong qua kênh online và mở kênh B2B trong 6 tháng. Câu này lấy từ Phần 1, không phải tự nghĩ thêm.</p></div>
+                  <span class="out">INPUT</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">2</span>
+                  <div><strong>Dịch thành 5 tầng</strong><p>Hiển thị, lưu lượng, chất lượng, chuyển đổi, uy tín. Mỗi tầng 2 đến 4 chỉ số. Không tầng nào được bỏ trống.</p></div>
+                  <span class="out">KHUNG</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">3</span>
+                  <div><strong>Gắn baseline từ Phần 2</strong><p>Mỗi dòng ghi rõ số hiện tại, nguồn và ngày truy cập. Ví dụ: 18 từ khóa Top 10, Semrush 25.11. Không dùng số không có nguồn.</p></div>
+                  <span class="out">BASELINE</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">4</span>
+                  <div><strong>Đặt target theo khoảng cách thực tế</strong><p>Nguyên tắc của nhóm: mục tiêu 6 tháng thường gấp 2 đến 3 lần baseline, không gấp 10 lần. Target phải giải thích được bằng nguồn lực và lộ trình.</p></div>
+                  <span class="out">TARGET</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">5</span>
+                  <div><strong>Chấm Impact/Effort và chốt 3 ưu tiên</strong><p>Việc nào impact cao, effort thấp làm tuần 1 đến 4. Việc impact cao, effort cao đưa vào long play tháng 2 đến 6. Việc impact thấp thì bỏ.</p></div>
+                  <span class="out">ƯU TIÊN</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="biz-kpi">
+              <div class="block-head"><span class="block-num">04</span><h3>Bảng 5 tầng KPI (6 tháng)</h3></div>
+              <p class="block-sub">Đây là bộ số dùng xuyên suốt bài. Khi trình bày, chỉ nên chiếu 5 đến 6 dòng mạnh nhất, phần còn lại để trong phụ lục.</p>
+              <div class="table-wrap">
+                <table>
+                  <caption>Mục tiêu 6 tháng, baseline lấy từ Phần 2</caption>
+                  <thead>
+                    <tr><th>Tầng</th><th>KPI</th><th class="num">Baseline</th><th class="num">Mục tiêu</th><th>Nguồn baseline</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr class="tier-row"><td colspan="5">Hiển thị: ta có mặt đúng chỗ chưa</td></tr>
+                    <tr><td>Hiển thị</td><td>Từ khóa Top 10</td><td class="num">18</td><td class="num">45</td><td>Semrush 25.11</td></tr>
+                    <tr><td>Hiển thị</td><td>Từ khóa Top 3</td><td class="num">1</td><td class="num">8</td><td>Semrush 25.11</td></tr>
+                    <tr><td>Hiển thị</td><td>Từ khóa Top 100</td><td class="num">151</td><td class="num">350</td><td>Semrush 25.11</td></tr>
+                    <tr><td>Hiển thị</td><td>Truy vấn có AI Overviews</td><td class="num">1</td><td class="num">10</td><td>Semrush 25.11</td></tr>
+                    <tr class="tier-row"><td colspan="5">Lưu lượng: có nhiều người đúng hơn chưa</td></tr>
+                    <tr><td>Lưu lượng</td><td>Click GSC / tháng</td><td class="num">189</td><td class="num">400</td><td>GSC 06.09-03.10</td></tr>
+                    <tr><td>Lưu lượng</td><td>Organic users / tháng</td><td class="num">~134</td><td class="num">300</td><td>GA4 24.08-09.11</td></tr>
+                    <tr><td>Lưu lượng</td><td>Tổng new users / tháng</td><td class="num">639</td><td class="num">900</td><td>GA4 31.10-27.11</td></tr>
+                    <tr><td>Lưu lượng</td><td>AI referral users / tháng</td><td class="num">4</td><td class="num">40</td><td>GA4 SWOT</td></tr>
+                    <tr class="tier-row"><td colspan="5">Chất lượng: người đến có ở lại và đọc được không</td></tr>
+                    <tr><td>Chất lượng</td><td>CTR GSC</td><td class="num">1,5%</td><td class="num">2,5%</td><td>GSC</td></tr>
+                    <tr><td>Chất lượng</td><td>Engagement organic</td><td class="num">62,04%</td><td class="num">70%</td><td>GA4 SWOT</td></tr>
+                    <tr><td>Chất lượng</td><td>PSI mobile trang chủ</td><td class="num">63</td><td class="num">≥ 80</td><td>PSI 24.11</td></tr>
+                    <tr><td>Chất lượng</td><td>LCP mobile</td><td class="num">4,4s</td><td class="num">&lt; 2,5s</td><td>PSI 24.11</td></tr>
+                    <tr><td>Chất lượng</td><td>CLS mobile</td><td class="num">0,293</td><td class="num">&lt; 0,10</td><td>PSI 24.11</td></tr>
+                    <tr class="tier-row"><td colspan="5">Chuyển đổi: có ra đơn hoặc lead không</td></tr>
+                    <tr><td>Chuyển đổi</td><td>Outbound click sang Shopee/TikTok</td><td class="num">Chưa đo</td><td class="num">150/tháng</td><td>Cần bật event</td></tr>
+                    <tr><td>Chuyển đổi</td><td>Lead form B2B</td><td class="num">0</td><td class="num">10/tháng</td><td>Chưa có form</td></tr>
+                    <tr class="tier-row"><td colspan="5">Uy tín: có đáng tin không</td></tr>
+                    <tr><td>Uy tín</td><td>Referring domains</td><td class="num">11</td><td class="num">30</td><td>SEO Review Tools 24.11</td></tr>
+                    <tr><td>Uy tín</td><td>Domain Authority</td><td class="num">6</td><td class="num">15</td><td>SEO Review Tools 24.11</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="callout" style="margin-top:16px">
+                <h4>Đọc bảng theo chiều dọc, không theo chiều ngang</h4>
+                <p>Đừng đọc "18 lên 45". Hãy đọc "18 lên 45, trong đó 8 từ khóa Top 3, phục vụ 400 click, dẫn tới 150 outbound click". Chuỗi này là alignment giữa các tầng.</p>
+              </div>
+            </section>
+
+            <section class="block" id="biz-priority">
+              <div class="block-head"><span class="block-num">05</span><h3>Chọn 3 ưu tiên</h3></div>
+              <div class="duo">
+                <div class="duo-box">
+                  <h4>Impact cao / Effort thấp (tuần 1-4)</h4>
+                  <ul>
+                    <li>Schema markup</li>
+                    <li>Fix 404, robots.txt</li>
+                    <li>Meta description, ALT text</li>
+                    <li>Unlinked mentions</li>
+                  </ul>
+                </div>
+                <div class="duo-box">
+                  <h4>Impact cao / Effort cao (tháng 2-6)</h4>
+                  <ul>
+                    <li>Topic cluster</li>
+                    <li>Trang B2B</li>
+                    <li>Core Web Vitals</li>
+                    <li>Backlink, digital PR</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="formula" style="margin-top:16px">
+                <b>Chốt 3 ưu tiên số 1:</b> Schema + robots.txt (tuần 1) · Pillar-Cluster (tháng 2-3) · Trang B2B + đo chuyển đổi (tháng 2).
+              </div>
+            </section>
+
+            <section class="block" id="biz-metrics">
+              <div class="block-head"><span class="block-num">06</span><h3>Chỉ số tracking của lớp mục tiêu</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Chỉ số nào dùng để quản trị chính bảng mục tiêu</caption>
+                  <thead>
+                    <tr><th>Chỉ số</th><th>Cách đo</th><th>Ngưỡng tốt</th><th>Nhịp</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Độ phủ baseline</strong></td><td>Số KPI có baseline và nguồn / tổng KPI</td><td>100%</td><td>Trước khi nộp</td></tr>
+                    <tr><td><strong>Độ phủ target</strong></td><td>Số KPI có target và deadline / tổng KPI</td><td>100%</td><td>Trước khi nộp</td></tr>
+                    <tr><td><strong>Tỷ lệ KPI có owner</strong></td><td>KPI gắn với 1 trong 4 workstream</td><td>100%</td><td>Tháng</td></tr>
+                    <tr><td><strong>Tỷ lệ đạt mốc</strong></td><td>KPI đạt target tháng / KPI cam kết</td><td>≥ 70%</td><td>Tháng</td></tr>
+                    <tr><td><strong>Độ lệch target</strong></td><td>(Thực tế - target) / target</td><td>Trong ±20%</td><td>Tháng</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="biz-mistake">
+              <div class="block-head"><span class="block-num">07</span><h3>Lỗi thường gặp và cách bảo vệ</h3></div>
+              <div class="callout warn">
+                <h4>Ba lỗi làm mất điểm</h4>
+                <p><strong>1.</strong> Đặt 900 new users nhưng không nói đó là tổng kênh hay organic. <strong>2.</strong> Đặt Top 3 lên 30 từ khóa trong 6 tháng khi hiện có 1, trong ngành bị nhà thuốc chuỗi chiếm. <strong>3.</strong> Không ghi ngày truy cập nguồn, khiến số liệu không kiểm chứng được.</p>
+              </div>
+              <details style="margin-top:18px">
+                <summary>Vì sao chọn 6 tháng mà không phải 3 hay 12?</summary>
+                <p>3 tháng không đủ để cluster được index và tích lũy authority. 12 tháng vượt khung học phần. 6 tháng cho 2 vòng đo, đủ để điều chỉnh ít nhất một lần.</p>
+              </details>
+              <details>
+                <summary>Vì sao 900 new users/tháng là khả thi khi organic hiện ~134?</summary>
+                <p>900 là mục tiêu tổng kênh, baseline 639. Organic mục tiêu 300, tăng khoảng 2,2 lần, tương ứng 400 click GSC. Phần còn lại đến từ social và direct sau khi cluster lên.</p>
+              </details>
+              <details>
+                <summary>Vì sao Top 3 chỉ 8 từ khóa?</summary>
+                <p>Top 3 trong ngành mật ong bị chiếm bởi nhà thuốc chuỗi và sàn lớn. 8 từ khóa là mục tiêu thực tế cho 6 tháng, tập trung vào long-tail có intent mua.</p>
+              </details>
+            </section>
+
+            <nav class="panel-nav" aria-label="Điều hướng tab">
+              <a class="prev" href="#tab-0" data-goto="0"><span>Trước · Lớp 00</span>← Tổng quan</a>
+              <a class="next" href="#tab-2" data-goto="2"><span>Tiếp theo · Lớp 02</span>Chẩn đoán →</a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 02 DIAGNOSIS ================= -->
+      <section class="panel" id="tab-2" role="tabpanel" aria-labelledby="tabbtn-2">
+        <header class="panel-head">
+          <div>
+            <p class="kicker">Lớp 02 / Truy vết</p>
+            <h2>Diagnosis alignment: không có vấn đề thì <em>không có hành động</em></h2>
+          </div>
+          <p class="panel-lede">Đây là lớp ăn điểm nhất khi bảo vệ. Mỗi hạng mục ở Phần 3 phải chỉ ra một vấn đề cụ thể ở Phần 2, có số liệu, có nguồn. Nếu không truy về được, hạng mục đó là best practice copy từ blog.</p>
+        </header>
+
+        <dl class="layer-meta">
+          <div><dt>Vai trò</dt><dd>Bộ lọc loại bỏ hành động không có căn cứ</dd></div>
+          <div><dt>Phụ thuộc</dt><dd>Toàn bộ quan sát và số liệu Phần 2</dd></div>
+          <div><dt>Đầu ra</dt><dd>10 mapping vấn đề → hành động → KPI</dd></div>
+        </dl>
+
+        <div class="panel-body">
+          <aside class="panel-rail" aria-label="Mục lục tab">
+            <p class="rail-label">Trong tab này</p>
+            <ul class="rail-list">
+              <li><a href="#diag-def">Định nghĩa</a></li>
+              <li><a href="#diag-format">Format 4 dòng</a></li>
+              <li><a href="#diag-why">Vì sao ăn điểm</a></li>
+              <li><a href="#diag-map">Bảng mapping</a></li>
+              <li><a href="#diag-test">Bài test 3 giây</a></li>
+              <li><a href="#diag-metrics">Chỉ số tracking</a></li>
+              <li><a href="#diag-mistake">Lỗi thường gặp</a></li>
+            </ul>
+            <p class="rail-read">~ 7 phút đọc</p>
+          </aside>
+
+          <div class="panel-main">
+            <section class="block" id="diag-def">
+              <div class="block-head"><span class="block-num">01</span><h3>Định nghĩa</h3></div>
+              <div class="definition">
+                <p>Diagnosis alignment là nguyên tắc <strong>truy vết một chiều</strong>: mỗi hành động ở Phần 3 phải chỉ ra vấn đề nào ở Phần 2 nó sửa, sửa bằng cơ chế gì, và đo bằng chỉ số nào. Không có vấn đề thì cắt hành động.</p>
+                <small>Một hành động, một vấn đề, một chỉ số</small>
+              </div>
+              <div class="prose" style="margin-top:18px">
+                <p>Đây là cầu nối giữa hai phần của bài. Phần 2 trả lời "hiện tại có gì sai". Phần 3 trả lời "sửa bằng gì". Nếu cây cầu không có, giám khảo sẽ thấy hai phần rời nhau: audit một đằng, kế hoạch một nẻo.</p>
+              </div>
+            </section>
+
+            <section class="block" id="diag-format">
+              <div class="block-head"><span class="block-num">02</span><h3>Format 4 dòng cho mọi hạng mục</h3></div>
+              <p class="block-sub">Dùng đúng format này cho từng action, kể cả action nhỏ. Khi lên slide, có thể rút còn 2 dòng, nhưng trong bản nháp phải đủ 4.</p>
+              <div class="formula">
+                <b>VẤN ĐỀ</b>  : [số liệu cụ thể từ Phần 2]<br>
+                <b>HÀNH ĐỘNG</b>: [làm gì, thông số kỹ thuật]<br>
+                <b>WHY</b>      : [cơ chế SEO, không phải "để tốt hơn"]<br>
+                <b>KPI</b>      : [chỉ số đo + deadline + nguồn]
+              </div>
+              <div class="callout ok" style="margin-top:16px">
+                <h4>Ví dụ đạt</h4>
+                <p><strong>Vấn đề:</strong> 4/26 ảnh thiếu ALT ở bài mới, 9/27 ở bài cũ. <strong>Hành động:</strong> điền ALT mô tả nội dung cho 100% ảnh, không nhồi từ khóa. <strong>Why:</strong> thiếu ALT làm mất traffic Image Search và giảm khả năng hiểu ngữ cảnh ảnh. <strong>KPI:</strong> 100% ảnh có ALT tính đến T1, kiểm bằng Screaming Frog.</p>
+              </div>
+              <div class="callout warn" style="margin-top:12px">
+                <h4>Ví dụ chưa đạt</h4>
+                <p>"Tối ưu bài viết để chuẩn SEO hơn." Không có vấn đề, không có số, không có cơ chế, không có chỉ số. Đây là câu sẽ bị hỏi ngược ngay lập tức.</p>
+              </div>
+            </section>
+
+            <section class="block" id="diag-why">
+              <div class="block-head"><span class="block-num">03</span><h3>Vì sao lớp này quan trọng nhất</h3></div>
+              <div class="reasons">
+                <div class="reason">
+                  <div class="reason-num">01</div>
+                  <div><h4>Chứng minh không copy best practice</h4><p>Ai cũng có thể viết "làm schema, làm backlink, cải thiện tốc độ". Chỉ bài có số liệu mới chứng minh được vì sao chọn đúng ba việc đó cho đúng doanh nghiệp này.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">02</div>
+                  <div><h4>Trả lời câu "why" của rubric</h4><p>Rubric yêu cầu giải thích lý do cho từng hạng mục. Cơ chế phải nằm ở dòng WHY, không phải ở lời nói khi thuyết trình. Người đọc slide một mình vẫn hiểu.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">03</div>
+                  <div><h4>Tạo mạch chẩn đoán, kê đơn, đo lại</h4><p>Ba phần của bài trở thành một vòng lặp: Phần 2 tìm bệnh, Phần 3 kê đơn, Phần 3E đo lại. Đây là cấu trúc dễ nhớ và dễ bảo vệ nhất.</p></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="diag-map">
+              <div class="block-head"><span class="block-num">04</span><h3>Bảng mapping Phần 2 → Phần 3</h3></div>
+              <p class="block-sub">Đây là bảng nên đưa lên một slide riêng. Nó chứng minh mọi hành động đều có gốc.</p>
+              <div class="table-wrap">
+                <table>
+                  <caption>10 mapping chính, mã hành động khớp với kế hoạch</caption>
+                  <thead>
+                    <tr><th>Vấn đề phát hiện (Phần 2)</th><th>Hành động (Phần 3)</th><th>Mã</th><th>Chỉ số đo</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>0 schema, "No items detected"</td><td>6 loại schema, test pass 100%</td><td class="num">B6</td><td>Rich Results pass</td></tr>
+                    <tr><td>robots.txt chặn GPTBot/ClaudeBot</td><td>Gỡ chặn, rule theo path, llms.txt</td><td class="num">C3</td><td>0 AI bot bị chặn</td></tr>
+                    <tr><td>Mobile 50-63 điểm, LCP 4,4-5,9s, CLS 0,293-0,585</td><td>WebP, lazy-load, critical CSS, CDN</td><td class="num">C2</td><td>PSI ≥ 80, LCP &lt; 2,5s</td></tr>
+                    <tr><td>66% backlink từ 2 domain, DA 6</td><td>Đa dạng hóa 5-10 domain mới/tháng</td><td class="num">D1</td><td>RD 11 → 30, DA 15</td></tr>
+                    <tr><td>4/26 ảnh thiếu ALT, meta 389 ký tự</td><td>Chuẩn hóa template on-page</td><td class="num">B2, B3</td><td>100% bài đạt template</td></tr>
+                    <tr><td>Thiếu điểm chạm B2B, CTA toàn về Shopee</td><td>2 trang B2B + form báo giá</td><td class="num">B5, E2</td><td>10 lead/tháng</td></tr>
+                    <tr><td>151 KW Top 100, chỉ 1 Top 3</td><td>Keyword map 4 lớp, gap analysis</td><td class="num">A1, A2</td><td>20 KW ưu tiên có baseline</td></tr>
+                    <tr><td>Không đo được conversion</td><td>UTM, outbound_click, form_submit</td><td class="num">E2</td><td>100% CTA có UTM</td></tr>
+                    <tr><td>Blog chưa có Topic Cluster</td><td>1 pillar + 5 cluster, link 2 chiều</td><td class="num">B1</td><td>1 + 5 live (T3)</td></tr>
+                    <tr><td>Nhiều internal link dẫn 404</td><td>Crawl, 301 toàn bộ, sitemap mới</td><td class="num">C1</td><td>0 lỗi 404 nội bộ</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="diag-test">
+              <div class="block-head"><span class="block-num">05</span><h3>Bài test 3 giây</h3></div>
+              <p class="block-sub">Đọc to hành động. Nếu trong 3 giây không nói được nó sửa số liệu nào, bỏ hoặc viết lại.</p>
+              <div class="duo">
+                <div class="duo-box">
+                  <h4>Câu hỏi kiểm tra</h4>
+                  <ul>
+                    <li>Vấn đề này có số cụ thể không?</li>
+                    <li>Số đó lấy từ nguồn nào, ngày nào?</li>
+                    <li>Hành động sửa đúng nguyên nhân hay chỉ sửa triệu chứng?</li>
+                    <li>Nếu làm xong, chỉ số nào đổi?</li>
+                    <li>Bao lâu thì thấy đổi?</li>
+                  </ul>
+                </div>
+                <div class="duo-box">
+                  <h4>Cách viết WHY đúng</h4>
+                  <ul>
+                    <li>Dùng cơ chế: "meta &gt; 155 bị cắt, giảm CTR".</li>
+                    <li>Không dùng lợi ích chung: "để tốt hơn".</li>
+                    <li>Nối được từ hành động tới chỉ số.</li>
+                    <li>Không dài quá 2 câu.</li>
+                    <li>Không lặp lại tên hành động.</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="diag-metrics">
+              <div class="block-head"><span class="block-num">06</span><h3>Chỉ số tracking của lớp chẩn đoán</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Đo chất lượng của chính bản kế hoạch</caption>
+                  <thead>
+                    <tr><th>Chỉ số</th><th>Công thức</th><th>Ngưỡng</th><th>Ai kiểm</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Độ phủ truy vết</strong></td><td>Hành động có mã vấn đề / tổng hành động</td><td>100%</td><td>Nhóm trưởng</td></tr>
+                    <tr><td><strong>Độ phủ baseline</strong></td><td>Vấn đề có số + nguồn / tổng vấn đề</td><td>100%</td><td>Người phụ trách số liệu</td></tr>
+                    <tr><td><strong>Độ phủ KPI</strong></td><td>Hành động có chỉ số + deadline / tổng hành động</td><td>100%</td><td>Workstream owner</td></tr>
+                    <tr><td><strong>Tỷ lệ hành động "why rỗng"</strong></td><td>WHY chỉ nói "tốt hơn, chuẩn hơn"</td><td>0%</td><td>Peer review</td></tr>
+                    <tr><td><strong>Tỷ lệ mapping 1-1</strong></td><td>1 hành động ứng với 1 vấn đề chính</td><td>≥ 90%</td><td>Peer review</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="diag-mistake">
+              <div class="block-head"><span class="block-num">07</span><h3>Lỗi thường gặp</h3></div>
+              <div class="callout warn">
+                <h4>Ba lỗi nên tránh</h4>
+                <p><strong>1.</strong> Một hành động gán cho năm vấn đề, khiến không biết nó thực sự sửa gì. <strong>2.</strong> Vấn đề không có số, chỉ có cảm nhận: "blog hơi yếu". <strong>3.</strong> Why viết lại lợi ích: "giúp website chuyên nghiệp hơn".</p>
+              </div>
+              <div class="callout ok" style="margin-top:12px">
+                <h4>Câu chốt khi bảo vệ</h4>
+                <p>"Phần 3 của nhóm không bắt đầu bằng danh sách việc cần làm. Nó bắt đầu bằng 10 vấn đề có số của Phần 2. Mỗi việc còn lại chỉ là cách sửa đúng vấn đề đó."</p>
+              </div>
+            </section>
+
+            <nav class="panel-nav" aria-label="Điều hướng tab">
+              <a class="prev" href="#tab-1" data-goto="1"><span>Trước · Lớp 01</span>← Mục tiêu</a>
+              <a class="next" href="#tab-3" data-goto="3"><span>Tiếp theo · Lớp 03</span>Từ khóa →</a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 03 INTENT ================= -->
+      <section class="panel" id="tab-3" role="tabpanel" aria-labelledby="tabbtn-3">
+        <header class="panel-head">
+          <div>
+            <p class="kicker">Lớp 03 / Từ khóa</p>
+            <h2>Intent alignment: đúng người, đúng <em>ý định</em></h2>
+          </div>
+          <p class="panel-lede">Cùng một từ khóa có thể mang ba ý định khác nhau. Intent alignment là khớp loại nội dung, định dạng và góc tiếp cận với ý định thật, trước khi viết brief. Làm sai bước này, mọi bước sau đều đúng kỹ thuật nhưng sai người.</p>
+        </header>
+
+        <dl class="layer-meta">
+          <div><dt>Vai trò</dt><dd>Dịch nhu cầu tìm kiếm thành loại trang</dd></div>
+          <div><dt>Phụ thuộc</dt><dd>Mục tiêu 5 tầng + gap analysis đối thủ</dd></div>
+          <div><dt>Đầu ra</dt><dd>Keyword map 4 lớp + 3C cho 20 KW ưu tiên</dd></div>
+        </dl>
+
+        <div class="panel-body">
+          <aside class="panel-rail" aria-label="Mục lục tab">
+            <p class="rail-label">Trong tab này</p>
+            <ul class="rail-list">
+              <li><a href="#int-def">Định nghĩa 3C</a></li>
+              <li><a href="#int-why">Vì sao sai intent là mất tất cả</a></li>
+              <li><a href="#int-order">Thứ tự làm</a></li>
+              <li><a href="#int-layers">Keyword map 4 lớp</a></li>
+              <li><a href="#int-types">5 loại intent</a></li>
+              <li><a href="#int-gap">Gap analysis và ví dụ 3C</a></li>
+              <li><a href="#int-metrics">Chỉ số tracking</a></li>
+              <li><a href="#int-mistake">Lỗi thường gặp</a></li>
+            </ul>
+            <p class="rail-read">~ 9 phút đọc</p>
+          </aside>
+
+          <div class="panel-main">
+            <section class="block" id="int-def">
+              <div class="block-head"><span class="block-num">01</span><h3>Định nghĩa: 3C của một brief</h3></div>
+              <div class="definition">
+                <p>Intent alignment là sự khớp giữa <strong>Content type</strong> (loại trang), <strong>Content format</strong> (định dạng trình bày) và <strong>Content angle</strong> (góc tiếp cận) với ý định thật của người tìm kiếm. Một từ khóa, một intent chính, một URL.</p>
+                <small>3C: Type, Format, Angle</small>
+              </div>
+              <div class="table-wrap" style="margin-top:18px">
+                <table>
+                  <caption>Ba lớp của một brief</caption>
+                  <thead>
+                    <tr><th>Thành phần</th><th>Câu hỏi</th><th>Ví dụ</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Type</strong></td><td>Trang này để làm gì?</td><td>Bài hướng dẫn, trang sản phẩm, trang so sánh, FAQ</td></tr>
+                    <tr><td><strong>Format</strong></td><td>Trình bày bằng gì?</td><td>Danh sách kiểm tra, bảng so sánh, video, infographic</td></tr>
+                    <tr><td><strong>Angle</strong></td><td>Khác đối thủ ở đâu?</td><td>Tiêu chí chọn, bằng chứng khoa học, giá và bảo hành</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="int-why">
+              <div class="block-head"><span class="block-num">02</span><h3>Vì sao sai intent là mất tất cả</h3></div>
+              <div class="reasons">
+                <div class="reason">
+                  <div class="reason-num">01</div>
+                  <div><h4>Google xếp hạng theo mức thỏa mãn intent</h4><p>Nếu người dùng tìm "cách phân biệt mật ong thật giả" và trang đích là trang bán hàng, họ thoát nhanh. Tín hiệu tương tác xấu kéo hạng xuống dù on-page đủ từ khóa.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">02</div>
+                  <div><h4>Impression cao, click thấp</h4><p>Đây là dấu hiệu kinh điển của lệch intent: tiêu đề hứa một đằng, nội dung giao một nẻo. CTR thấp làm lãng phí mọi nỗ lực SEO phía trước.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">03</div>
+                  <div><h4>AI trích câu trả lời, không trích bài bán hàng</h4><p>AI Overviews ưu tiên đoạn trả lời trực tiếp câu hỏi. Một bài toàn lời chào và CTA không có đoạn trả lời rõ sẽ không được chọn, dù có schema.</p></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="int-order">
+              <div class="block-head"><span class="block-num">03</span><h3>Thứ tự làm</h3></div>
+              <div class="order-flow">
+                <div class="order-step">
+                  <span class="idx">1</span>
+                  <div><strong>Lấy mục tiêu 5 tầng làm bộ lọc</strong><p>Mục tiêu có lead B2B thì phải có nhóm từ khóa B2B trong map, không chỉ từ khóa công dụng.</p></div>
+                  <span class="out">LỌC</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">2</span>
+                  <div><strong>Export từ khóa và gap analysis</strong><p>Lấy từ khóa của Ivy, Tracybee, Behonex. Lọc từ khóa đối thủ có Top 10 mà mình chưa có. Chọn 20 từ khóa KD thấp nhất.</p></div>
+                  <span class="out">20 KW</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">3</span>
+                  <div><strong>Gán intent chính cho từng từ khóa</strong><p>Mỗi từ khóa chỉ một intent chính. Nếu có hai intent mạnh, tách thành hai URL, không nhồi vào một bài.</p></div>
+                  <span class="out">INTENT</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">4</span>
+                  <div><strong>Viết 3C và chọn URL đích</strong><p>Type, Format, Angle. Ghi rõ URL nào phụ trách. Kiểm tra không có URL nào nhận hai từ khóa cùng intent.</p></div>
+                  <span class="out">BRIEF</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">5</span>
+                  <div><strong>Ghi baseline hạng và deadline</strong><p>Baseline hạng hiện tại của 20 từ khóa, target 6 tháng, ngày kiểm tra lại. Đây là đầu vào cho tab Đo lường.</p></div>
+                  <span class="out">BASELINE</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="int-layers">
+              <div class="block-head"><span class="block-num">04</span><h3>Keyword map 4 lớp</h3></div>
+              <p class="block-sub">Bốn lớp này phục vụ bốn mục tiêu khác nhau. Đừng trộn chúng vào một danh sách phẳng.</p>
+              <div class="table-wrap">
+                <table>
+                  <caption>Bản đồ từ khóa 4 lớp cho Ivy Honey</caption>
+                  <thead>
+                    <tr><th>Lớp</th><th>Vai trò</th><th>Ví dụ</th><th>Loại trang</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Thương hiệu</strong></td><td>Giữ tên, bảo vệ branded search</td><td>"ivy honey", "mật ong ivy"</td><td>Homepage, About</td></tr>
+                    <tr><td><strong>Ngành</strong></td><td>Kéo người chưa biết thương hiệu</td><td>"mật ong nguyên chất", "cách phân biệt mật ong thật giả", "công dụng của mật ong"</td><td>Pillar, cluster</td></tr>
+                    <tr><td><strong>Sản phẩm</strong></td><td>Chốt nhu cầu cụ thể</td><td>"mật ong hoa cà phê", "mật ong bạc hà", "mật ong nano curcumin", "mật ong collagen"</td><td>Trang sản phẩm</td></tr>
+                    <tr><td><strong>B2B</strong></td><td>Mở kênh sở hữu, lead</td><td>"quà tết doanh nghiệp mật ong", "mật ong sỉ", "nhà cung cấp mật ong"</td><td>Landing B2B</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="int-types">
+              <div class="block-head"><span class="block-num">05</span><h3>5 loại intent và cách chọn 3C</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Intent → Type → Format → Angle</caption>
+                  <thead>
+                    <tr><th>Intent</th><th>Ví dụ truy vấn</th><th>Type / Format</th><th>Angle thắng</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Informational</strong></td><td>"mật ong có tốt cho dạ dày không?"</td><td>Bài giải thích + FAQ</td><td>Bằng chứng, liều dùng, lưu ý</td></tr>
+                    <tr><td><strong>Investigational</strong></td><td>"cách phân biệt mật ong thật giả"</td><td>Hướng dẫn từng bước + checklist</td><td>Tiêu chí kiểm tra tại nhà</td></tr>
+                    <tr><td><strong>Commercial</strong></td><td>"mật ong nguyên chất loại nào tốt"</td><td>So sánh, đánh giá</td><td>Tiêu chí chọn, bảng so sánh</td></tr>
+                    <tr><td><strong>Transactional</strong></td><td>"mua mật ong nguyên chất"</td><td>Trang sản phẩm + CTA</td><td>Giá, quy cách, bảo hành, giao hàng</td></tr>
+                    <tr><td><strong>Navigational</strong></td><td>"ivy honey"</td><td>Homepage, trang thương hiệu</td><td>Nhận diện, câu chuyện, chứng nhận</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="callout" style="margin-top:16px">
+                <h4>Quy tắc vàng</h4>
+                <p>Nếu hai từ khóa có cùng intent và cùng URL, gộp thành một cụm. Nếu cùng intent nhưng khác độ sâu, tách thành pillar và cluster, rồi link hai chiều. Không để hai bài tranh nhau một truy vấn.</p>
+              </div>
+            </section>
+
+            <section class="block" id="int-gap">
+              <div class="block-head"><span class="block-num">06</span><h3>Gap analysis và một ví dụ 3C đầy đủ</h3></div>
+              <div class="prose">
+                <p><strong>Gap analysis:</strong> export từ khóa Semrush của Tracybee và Behonex, lọc những từ khóa họ có Top 10 mà Ivy chưa có, chọn 20 từ khóa có KD thấp nhất. Đây là cách duy nhất xác định "khoảng trắng" thay vì đoán. Mỗi từ khóa chọn xong phải có baseline hạng.</p>
+              </div>
+              <div class="formula" style="margin-top:16px">
+                <b>Từ khóa:</b> "cách phân biệt mật ong thật giả" · Intent: Investigational<br>
+                <b>Type:</b> bài hướng dẫn trụ cột (cluster 1) · <b>Format:</b> checklist 7 bước + bảng dấu hiệu<br>
+                <b>Angle:</b> kiểm tra bằng nước, giấy, nhiệt độ; nêu rõ giới hạn của mẹo dân gian<br>
+                <b>URL:</b> /cach-phan-biet-mat-ong-that-gia · <b>CTA:</b> tải checklist, xem sản phẩm<br>
+                <b>KPI:</b> Top 10 sau 90 ngày · CTR ≥ 4% · 3 internal link vào pillar
+              </div>
+            </section>
+
+            <section class="block" id="int-metrics">
+              <div class="block-head"><span class="block-num">07</span><h3>Chỉ số tracking</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Đo xem intent map có đang đúng không</caption>
+                  <thead>
+                    <tr><th>Chỉ số</th><th>Cách đo</th><th>Ngưỡng / target</th><th>Nhịp</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Độ phủ map</strong></td><td>Từ khóa có intent + 3C + URL / tổng từ khóa ưu tiên</td><td>100% của 20 KW</td><td>Trước T2</td></tr>
+                    <tr><td><strong>Baseline hạng</strong></td><td>Số KW có hạng hiện tại ghi kèm ngày</td><td>20/20</td><td>Trước T2</td></tr>
+                    <tr><td><strong>Top 10 theo cụm intent</strong></td><td>Đếm KW Top 10 trong từng intent</td><td>45 KW Top 10 toàn site</td><td>Tháng</td></tr>
+                    <tr><td><strong>CTR theo intent</strong></td><td>Click / impression, tách informational và transactional</td><td>Informational ≥ 2%, transactional ≥ 5%</td><td>Tháng</td></tr>
+                    <tr><td><strong>Tỷ lệ cannibalization</strong></td><td>Số truy vấn có ≥ 2 URL nhận impression</td><td>&lt; 5%</td><td>Tháng</td></tr>
+                    <tr><td><strong>Khoảng cách impression-click</strong></td><td>Impression tăng nhưng click không tăng</td><td>Không quá 2 tháng liên tiếp</td><td>Tháng</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="int-mistake">
+              <div class="block-head"><span class="block-num">08</span><h3>Lỗi thường gặp</h3></div>
+              <div class="callout warn">
+                <h4>Bốn lỗi làm lệch intent</h4>
+                <p><strong>1.</strong> Một từ khóa giao cho hai URL. <strong>2.</strong> Intent mua nhưng viết bài blog dài 2.000 chữ không có giá và CTA. <strong>3.</strong> Dùng từ khóa thương hiệu để đo hiệu quả non-brand. <strong>4.</strong> Chọn từ khóa theo volume mà không kiểm tra SERP: SERP toàn trang sản phẩm thì bài blog khó thắng.</p>
+              </div>
+              <div class="callout ok" style="margin-top:12px">
+                <h4>Câu chốt khi bảo vệ</h4>
+                <p>"Nhóm không chọn từ khóa theo volume. Nhóm chọn theo khoảng trắng đối thủ, rồi kiểm tra intent trên SERP trước khi viết brief. Volume chỉ là điều kiện phụ."</p>
+              </div>
+            </section>
+
+            <nav class="panel-nav" aria-label="Điều hướng tab">
+              <a class="prev" href="#tab-2" data-goto="2"><span>Trước · Lớp 02</span>← Chẩn đoán</a>
+              <a class="next" href="#tab-4" data-goto="4"><span>Tiếp theo · Lớp 04</span>Nội dung →</a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 04 CONTENT ================= -->
+      <section class="panel" id="tab-4" role="tabpanel" aria-labelledby="tabbtn-4">
+        <header class="panel-head">
+          <div>
+            <p class="kicker">Lớp 04 / Nội dung</p>
+            <h2>Content alignment: một trang, <em>một nhiệm vụ</em></h2>
+          </div>
+          <p class="panel-lede">Content alignment là biến keyword map thành hệ thống trang có nhiệm vụ rõ ràng, liên kết hai chiều và được viết để cả người đọc lẫn AI trích xuất. Đây là nơi intent map trở thành tài sản thật.</p>
+        </header>
+
+        <dl class="layer-meta">
+          <div><dt>Vai trò</dt><dd>Biến từ khóa thành trang và hệ thống liên kết</dd></div>
+          <div><dt>Phụ thuộc</dt><dd>Keyword map + template on-page + nguồn lực content</dd></div>
+          <div><dt>Đầu ra</dt><dd>1 pillar + 5 cluster + 10 bài refresh + 2 trang B2B</dd></div>
+        </dl>
+
+        <div class="panel-body">
+          <aside class="panel-rail" aria-label="Mục lục tab">
+            <p class="rail-label">Trong tab này</p>
+            <ul class="rail-list">
+              <li><a href="#con-def">Định nghĩa</a></li>
+              <li><a href="#con-why">Vì sao phải có hệ thống</a></li>
+              <li><a href="#con-order">Thứ tự làm</a></li>
+              <li><a href="#con-cluster">Cấu trúc pillar-cluster</a></li>
+              <li><a href="#con-brief">Brief và template on-page</a></li>
+              <li><a href="#con-geo">Checklist GEO</a></li>
+              <li><a href="#con-metrics">Chỉ số tracking</a></li>
+              <li><a href="#con-mistake">Lỗi thường gặp</a></li>
+            </ul>
+            <p class="rail-read">~ 9 phút đọc</p>
+          </aside>
+
+          <div class="panel-main">
+            <section class="block" id="con-def">
+              <div class="block-head"><span class="block-num">01</span><h3>Định nghĩa</h3></div>
+              <div class="definition">
+                <p>Content alignment là sự khớp giữa <strong>một trang</strong> với <strong>một intent</strong>, <strong>một cụm chủ đề</strong> và <strong>một vai trò trong hệ thống liên kết</strong>. Trang không có vai trò thì không có lý do tồn tại.</p>
+                <small>Một trang, một intent, một nhiệm vụ, một CTA</small>
+              </div>
+              <div class="prose" style="margin-top:18px">
+                <p>Hệ thống gồm ba tầng: <strong>pillar</strong> giữ chủ đề rộng, <strong>cluster</strong> trả lời từng nhánh nhu cầu, <strong>satellite</strong> bắt long-tail và dẫn về cluster. Liên kết phải hai chiều: pillar dẫn xuống cluster, cluster dẫn ngược lên pillar và sang cluster liên quan.</p>
+              </div>
+            </section>
+
+            <section class="block" id="con-why">
+              <div class="block-head"><span class="block-num">02</span><h3>Vì sao phải làm thành hệ thống</h3></div>
+              <div class="reasons">
+                <div class="reason">
+                  <div class="reason-num">01</div>
+                  <div><h4>Authority chỉ chảy khi có liên kết</h4><p>Một bài mạnh đứng riêng chỉ mạnh một bài. Khi pillar link xuống cluster và cluster link ngược lên, authority và tín hiệu chủ đề được chia sẻ. Thiếu liên kết, mỗi bài là một ốc đảo.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">02</div>
+                  <div><h4>Chống cannibalization</h4><p>Khi mỗi trang có một nhiệm vụ, không có hai bài tranh nhau một truy vấn. Đây là cách rẻ nhất để tăng thứ hạng mà không viết thêm bài mới.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">03</div>
+                  <div><h4>AI cần cấu trúc để trích</h4><p>Đoạn TL;DR, H2 dạng câu hỏi, bảng so sánh và số liệu có nguồn giúp AI tìm thấy câu trả lời ngắn. Bài dài không cấu trúc khó được trích hơn bài ngắn có cấu trúc.</p></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="con-order">
+              <div class="block-head"><span class="block-num">03</span><h3>Thứ tự làm</h3></div>
+              <div class="order-flow">
+                <div class="order-step">
+                  <span class="idx">1</span>
+                  <div><strong>Chốt pillar trước</strong><p>Pillar là trang trụ cho chủ đề rộng nhất: "Mật ong nguyên chất: Hướng dẫn từ A-Z". Chốt pillar trước để các cluster biết mình thuộc về đâu.</p></div>
+                  <span class="out">T2</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">2</span>
+                  <div><strong>Viết 5 cluster theo intent</strong><p>Nguồn gốc và phân biệt, công dụng, công nghệ và làm đẹp, bảo quản, mua và giá. Mỗi cluster một intent chính.</p></div>
+                  <span class="out">T3</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">3</span>
+                  <div><strong>Nối internal link hai chiều</strong><p>Pillar link xuống 5 cluster. Mỗi cluster link ngược pillar và 1 đến 2 cluster liên quan. Anchor mô tả đúng đích, không nhồi từ khóa.</p></div>
+                  <span class="out">T3</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">4</span>
+                  <div><strong>Refresh 10 bài cũ</strong><p>Chỉ sửa title, meta, ALT, internal link. Đây là quick win T1, không viết lại toàn bộ. Bài cũ có sẵn độ tuổi và tín hiệu.</p></div>
+                  <span class="out">T1</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">5</span>
+                  <div><strong>Chuẩn hóa template và schema</strong><p>Áp template cho mọi bài mới, gắn schema Article, FAQ, Product, Breadcrumb. Kiểm tra bằng Rich Results Test trước khi publish.</p></div>
+                  <span class="out">T2-T3</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="con-cluster">
+              <div class="block-head"><span class="block-num">04</span><h3>Cấu trúc pillar-cluster đề xuất</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Một pillar, năm cluster, một nhánh B2B phụ</caption>
+                  <thead>
+                    <tr><th>Vai trò</th><th>Nội dung</th><th>Từ khóa chính</th><th>Liên kết</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Pillar</strong></td><td>Mật ong nguyên chất: Hướng dẫn từ A-Z</td><td>mật ong nguyên chất</td><td>Xuống 5 cluster</td></tr>
+                    <tr><td>Cluster 1</td><td>Nguồn gốc và phân biệt thật giả</td><td>cách phân biệt mật ong thật giả</td><td>Về pillar, sang cluster 2</td></tr>
+                    <tr><td>Cluster 2</td><td>Công dụng và sức khỏe</td><td>công dụng của mật ong</td><td>Về pillar, sang cluster 3</td></tr>
+                    <tr><td>Cluster 3</td><td>Mật ong công nghệ và làm đẹp</td><td>mật ong collagen</td><td>Về pillar, sang cluster 5</td></tr>
+                    <tr><td>Cluster 4</td><td>Bảo quản và sử dụng</td><td>bảo quản mật ong</td><td>Về pillar, sang cluster 2</td></tr>
+                    <tr><td>Cluster 5</td><td>Mua và giá</td><td>mật ong nguyên chất giá bao nhiêu</td><td>Về pillar, sang trang sản phẩm</td></tr>
+                    <tr><td>Nhánh phụ</td><td>Quà Tết doanh nghiệp</td><td>quà tết doanh nghiệp mật ong</td><td>Về pillar, sang form B2B</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="con-brief">
+              <div class="block-head"><span class="block-num">05</span><h3>Brief và template on-page</h3></div>
+              <div class="duo">
+                <div class="duo-box">
+                  <h4>Brief tối thiểu trước khi viết</h4>
+                  <ul>
+                    <li>URL và loại trang</li>
+                    <li>Intent chính, 3C</li>
+                    <li>Outline H2 theo câu hỏi</li>
+                    <li>3 internal link vào, 3 ra</li>
+                    <li>Schema sẽ gắn</li>
+                    <li>CTA và KPI của trang</li>
+                  </ul>
+                </div>
+                <div class="duo-box">
+                  <h4>Template on-page bắt buộc</h4>
+                  <ul>
+                    <li>Title ≤ 60 ký tự, từ khóa đầu</li>
+                    <li>Meta 150-155 ký tự + CTA</li>
+                    <li>Một H1, H2/H3 theo intent</li>
+                    <li>ALT 100%, canonical đúng</li>
+                    <li>TL;DR 3 dòng đầu bài</li>
+                    <li>Box tác giả + ngày cập nhật</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="callout warn" style="margin-top:16px">
+                <h4>Vấn đề cụ thể của Ivy</h4>
+                <p>Bài cũ có meta 389 ký tự, 9/27 ảnh thiếu ALT; bài mới còn 4/26 ảnh thiếu ALT. Sổ tay sản phẩm đang là ảnh PDF nên Google không đọc được chữ. Chuẩn hóa template là cách sửa rẻ và nhanh nhất.</p>
+              </div>
+            </section>
+
+            <section class="block" id="con-geo">
+              <div class="block-head"><span class="block-num">06</span><h3>Checklist GEO cho từng bài</h3></div>
+              <p class="block-sub">GEO (Generative Engine Optimization) là tối ưu để AI Search trích nội dung. Không phải viết lại tất cả, chỉ cần thêm cấu trúc đúng chỗ.</p>
+              <div class="table-wrap">
+                <table>
+                  <caption>Sáu điểm kiểm tra trước khi publish</caption>
+                  <thead>
+                    <tr><th>#</th><th>Điểm kiểm tra</th><th>Vì sao AI cần</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="num">1</td><td>TL;DR 3 dòng ở đầu bài</td><td>AI lấy câu trả lời ngắn, không phải đọc 2.000 chữ</td></tr>
+                    <tr><td class="num">2</td><td>H2 dạng câu hỏi tự nhiên</td><td>Khớp truy vấn dài và cấu trúc đoạn trả lời</td></tr>
+                    <tr><td class="num">3</td><td>Bảng so sánh hoặc checklist</td><td>Dữ liệu có cấu trúc dễ trích hơn văn xuôi</td></tr>
+                    <tr><td class="num">4</td><td>Số liệu có nguồn và ngày</td><td>Tăng độ tin cậy, giảm rủi ro trích sai</td></tr>
+                    <tr><td class="num">5</td><td>Box tác giả + ngày cập nhật</td><td>Tín hiệu E-E-A-T cho nội dung sức khỏe</td></tr>
+                    <tr><td class="num">6</td><td>Schema Article, FAQ, Product</td><td>Máy hiểu loại nội dung và thực thể</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="con-metrics">
+              <div class="block-head"><span class="block-num">07</span><h3>Chỉ số tracking</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Đo hệ thống nội dung, không chỉ đo bài lẻ</caption>
+                  <thead>
+                    <tr><th>Chỉ số</th><th>Cách đo</th><th>Target</th><th>Nhịp</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Độ phủ cluster</strong></td><td>Pillar + cluster đã publish / kế hoạch</td><td>1 + 5 live (T3)</td><td>Tháng</td></tr>
+                    <tr><td><strong>Tuân thủ template</strong></td><td>Bài mới đạt đủ title, meta, H1, ALT, canonical</td><td>100%</td><td>Mỗi bài</td></tr>
+                    <tr><td><strong>Mật độ internal link</strong></td><td>Số link vào và ra mỗi bài</td><td>≥ 3 vào, ≥ 3 ra</td><td>Mỗi bài</td></tr>
+                    <tr><td><strong>Độ sâu index</strong></td><td>Trang trong cluster được index / tổng trang</td><td>100%</td><td>Tuần</td></tr>
+                    <tr><td><strong>Engagement theo cụm</strong></td><td>Engagement rate của trang cluster</td><td>≥ 70%</td><td>Tháng</td></tr>
+                    <tr><td><strong>AI citation</strong></td><td>Số truy vấn có AI Overview trích domain</td><td>1 → 10</td><td>Tháng</td></tr>
+                    <tr><td><strong>Bài refresh</strong></td><td>Bài cũ đã sửa title, meta, ALT, link</td><td>10 bài (T1)</td><td>Tuần</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="con-mistake">
+              <div class="block-head"><span class="block-num">08</span><h3>Lỗi thường gặp</h3></div>
+              <div class="callout warn">
+                <h4>Bốn lỗi làm hệ thống không chạy</h4>
+                <p><strong>1.</strong> Viết cluster trước khi có pillar, khiến không có trang trung tâm để link về. <strong>2.</strong> Internal link một chiều, pillar không nhận được tín hiệu. <strong>3.</strong> Nhồi từ khóa vào anchor và H2. <strong>4.</strong> Để thông tin sản phẩm trong ảnh PDF, Google không đọc được.</p>
+              </div>
+              <div class="callout ok" style="margin-top:12px">
+                <h4>Câu chốt khi bảo vệ</h4>
+                <p>"Nhóm không viết thêm bài cho đủ số. Nhóm dựng một hệ thống: pillar giữ chủ đề, cluster trả lời từng nhánh, internal link hai chiều, và mỗi bài có một nhiệm vụ đo được."</p>
+              </div>
+            </section>
+
+            <nav class="panel-nav" aria-label="Điều hướng tab">
+              <a class="prev" href="#tab-3" data-goto="3"><span>Trước · Lớp 03</span>← Từ khóa</a>
+              <a class="next" href="#tab-5" data-goto="5"><span>Tiếp theo · Lớp 05</span>Kỹ thuật →</a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 05 TECHNICAL ================= -->
+      <section class="panel" id="tab-5" role="tabpanel" aria-labelledby="tabbtn-5">
+        <header class="panel-head">
+          <div>
+            <p class="kicker">Lớp 05 / Hạ tầng</p>
+            <h2>Technical alignment: đừng để hạ tầng <em>chống lại</em> mục tiêu</h2>
+          </div>
+          <p class="panel-lede">Technical alignment không phải làm cho website thật nhiều kỹ thuật. Nó là kiểm tra xem hạ tầng hiện tại có đang chặn mục tiêu không: bot có đọc được, trang có render được, Google có index đúng, AI có trích được.</p>
+        </header>
+
+        <dl class="layer-meta">
+          <div><dt>Vai trò</dt><dd>Bảo đảm nội dung đến được máy đọc</dd></div>
+          <div><dt>Phụ thuộc</dt><dd>Audit Phần 2 + mục tiêu GEO</dd></div>
+          <div><dt>Đầu ra</dt><dd>0 lỗi chặn index, CWV đạt ngưỡng, schema pass</dd></div>
+        </dl>
+
+        <div class="panel-body">
+          <aside class="panel-rail" aria-label="Mục lục tab">
+            <p class="rail-label">Trong tab này</p>
+            <ul class="rail-list">
+              <li><a href="#tech-def">Định nghĩa</a></li>
+              <li><a href="#tech-why">Vì sao phải sửa sớm</a></li>
+              <li><a href="#tech-order">Thứ tự làm</a></li>
+              <li><a href="#tech-table">5 nhóm hành động</a></li>
+              <li><a href="#tech-conflict">3 mâu thuẫn điển hình</a></li>
+              <li><a href="#tech-metrics">Chỉ số tracking</a></li>
+              <li><a href="#tech-mistake">Lỗi thường gặp</a></li>
+            </ul>
+            <p class="rail-read">~ 8 phút đọc</p>
+          </aside>
+
+          <div class="panel-main">
+            <section class="block" id="tech-def">
+              <div class="block-head"><span class="block-num">01</span><h3>Định nghĩa</h3></div>
+              <div class="definition">
+                <p>Technical alignment là trạng thái <strong>hạ tầng không cản trở mục tiêu</strong>: bot đọc được, trang render được, Google index đúng trang, và dữ liệu có cấu trúc giúp máy hiểu nội dung. Không có nghĩa là chạy theo mọi kỹ thuật mới.</p>
+                <small>Đúng thứ tự ưu tiên: chặn index trước, tốc độ sau, schema sau</small>
+              </div>
+            </section>
+
+            <section class="block" id="tech-why">
+              <div class="block-head"><span class="block-num">02</span><h3>Vì sao phải sửa sớm</h3></div>
+              <div class="reasons">
+                <div class="reason">
+                  <div class="reason-num">01</div>
+                  <div><h4>Bot bị chặn thì content vô nghĩa</h4><p>Nếu robots.txt chặn GPTBot và ClaudeBot, mọi bài viết chuẩn GEO vẫn không thể được AI đọc. Đây là mâu thuẫn trực tiếp với mục tiêu 10 truy vấn AI Overviews.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">02</div>
+                  <div><h4>404 và index rác làm loãng tín hiệu</h4><p>Internal link dẫn 404 làm hao link equity và phá trải nghiệm. Trang tag, phân trang bị index làm loãng chất lượng. Sửa trước khi đẩy content mới là rẻ nhất.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">03</div>
+                  <div><h4>Mobile CWV ảnh hưởng trực tiếp</h4><p>PSI mobile 50-63, LCP 4,4-5,9s, CLS 0,293-0,585. Với ngành FMCG, phần lớn traffic là mobile. Trải nghiệm chậm làm giảm engagement và chuyển đổi trước khi SEO kịp phát huy.</p></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="tech-order">
+              <div class="block-head"><span class="block-num">03</span><h3>Thứ tự làm</h3></div>
+              <div class="order-flow">
+                <div class="order-step">
+                  <span class="idx">1</span>
+                  <div><strong>T1: Audit chặn index và 404</strong><p>Crawl bằng Screaming Frog, kiểm robots.txt, sitemap, canonical, noindex. Sửa ngay các lỗi chặn bot và 404 nội bộ.</p></div>
+                  <span class="out">T1</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">2</span>
+                  <div><strong>T1: Gỡ chặn AI bot</strong><p>Gỡ Disallow: / cho GPTBot, ClaudeBot; thay bằng rule theo path. Đây là điều kiện tiên quyết của GEO, không phải việc của tháng 5.</p></div>
+                  <span class="out">T1</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">3</span>
+                  <div><strong>T2: Schema và template kỹ thuật</strong><p>Product, Offer, FAQPage, Organization, BreadcrumbList, Article, AggregateRating. Test bằng Rich Results trước khi publish.</p></div>
+                  <span class="out">T2</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">4</span>
+                  <div><strong>T2-T3: Core Web Vitals</strong><p>WebP, resize ảnh, lazy-load, defer JS, critical CSS, preload font, CDN. Đo lại PSI mobile sau mỗi đợt, không đo một lần rồi bỏ.</p></div>
+                  <span class="out">T3</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">5</span>
+                  <div><strong>Liên tục: Kiểm index và breakpoint</strong><p>GSC Coverage hàng tuần, kiểm 3 breakpoint, phát hiện trang trụ bị rớt index. Sửa trước khi xếp hạng tụt.</p></div>
+                  <span class="out">WEEKLY</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="tech-table">
+              <div class="block-head"><span class="block-num">04</span><h3>5 nhóm hành động</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Technical SEO: vấn đề, hành động, lý do, chỉ số</caption>
+                  <thead>
+                    <tr><th>Mã</th><th>Vấn đề (Phần 2)</th><th>Hành động</th><th>Why</th><th>KPI</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="num">C1</td><td>Nhiều internal link dẫn 404</td><td>Crawl, map 301, cập nhật sitemap</td><td>404 hao link equity, phá trải nghiệm</td><td>0 lỗi 404 nội bộ</td></tr>
+                    <tr><td class="num">C2</td><td>Mobile 50-63, LCP 4,4-5,9s, CLS 0,293-0,585</td><td>WebP, lazy-load, critical CSS, CDN</td><td>CWV ảnh hưởng hạng và UX mobile</td><td>PSI ≥ 80, LCP &lt; 2,5s, CLS &lt; 0,1</td></tr>
+                    <tr><td class="num">C3</td><td>robots.txt chặn GPTBot, ClaudeBot</td><td>Gỡ chặn, rule theo path, llms.txt</td><td>Chặn bot thì không được AI trích</td><td>0 AI bot bị chặn</td></tr>
+                    <tr><td class="num">C4</td><td>Chưa rà soát index</td><td>GSC Coverage, noindex tag/pagination</td><td>Index rác làm loãng tín hiệu</td><td>100% trang trụ được index</td></tr>
+                    <tr><td class="num">C5</td><td>Giao diện Android co cụm sát lề</td><td>Fix breakpoint, padding, logo</td><td>Lỗi layout làm giảm trải nghiệm</td><td>Không lỗi trên 3 breakpoint</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="tech-conflict">
+              <div class="block-head"><span class="block-num">05</span><h3>Ba mâu thuẫn điển hình</h3></div>
+              <div class="callout warn">
+                <h4>Mâu thuẫn 1: chặn AI để bảo mật nội dung, nhưng mục tiêu là GEO</h4>
+                <p>Đánh đổi có ý thức. Với brand nhỏ, được AI trích dẫn là nhận diện miễn phí, quan trọng hơn rủi ro copy. Hiện AI Assistant đã mang về 7 sessions dù bị chặn một phần; mở đầy đủ sẽ tăng.</p>
+              </div>
+              <div class="callout warn" style="margin-top:12px">
+                <h4>Mâu thuẫn 2: tối ưu desktop nhưng traffic chủ yếu mobile</h4>
+                <p>Desktop đạt 93 điểm, mobile chỉ 50. Nếu báo cáo "PageSpeed 93" mà không nói mobile, con số đang che đi vấn đề thật. Luôn báo cáo mobile trước.</p>
+              </div>
+              <div class="callout warn" style="margin-top:12px">
+                <h4>Mâu thuẫn 3: có schema nhưng nội dung không khớp</h4>
+                <p>Schema không tạo ra dữ liệu. Nếu trang không có giá, không có review, không có FAQ trong nội dung hiển thị, đừng khai báo. Schema sai còn tệ hơn không có.</p>
+              </div>
+            </section>
+
+            <section class="block" id="tech-metrics">
+              <div class="block-head"><span class="block-num">06</span><h3>Chỉ số tracking</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Technical dashboard tối thiểu</caption>
+                  <thead>
+                    <tr><th>Chỉ số</th><th>Công cụ</th><th>Target</th><th>Nhịp</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Lỗi 404 nội bộ</strong></td><td>Screaming Frog</td><td>0</td><td>Tuần</td></tr>
+                    <tr><td><strong>PSI mobile</strong></td><td>PageSpeed Insights</td><td>≥ 80</td><td>2 tuần</td></tr>
+                    <tr><td><strong>LCP mobile</strong></td><td>PSI / CrUX</td><td>&lt; 2,5s</td><td>2 tuần</td></tr>
+                    <tr><td><strong>CLS mobile</strong></td><td>PSI / CrUX</td><td>&lt; 0,10</td><td>2 tuần</td></tr>
+                    <tr><td><strong>AI bot bị chặn</strong></td><td>robots.txt check</td><td>0</td><td>Tháng</td></tr>
+                    <tr><td><strong>Trang trụ được index</strong></td><td>GSC Coverage</td><td>100%</td><td>Tuần</td></tr>
+                    <tr><td><strong>Schema pass</strong></td><td>Rich Results Test</td><td>6/6 loại</td><td>Mỗi template</td></tr>
+                    <tr><td><strong>Lỗi layout mobile</strong></td><td>DevTools 3 breakpoint</td><td>0</td><td>Mỗi release</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="tech-mistake">
+              <div class="block-head"><span class="block-num">07</span><h3>Lỗi thường gặp</h3></div>
+              <div class="callout warn">
+                <h4>Ba lỗi kỹ thuật hay mất điểm</h4>
+                <p><strong>1.</strong> Sửa CWV trước khi biết template nào đang chậm nhất, dẫn tới tối ưu sai trang. <strong>2.</strong> Chặn AI bot vì "sợ bị copy" mà không đối chiếu mục tiêu GEO. <strong>3.</strong> Khai schema cho thứ không có trên trang, vi phạm chính sách dữ liệu có cấu trúc.</p>
+              </div>
+              <div class="callout ok" style="margin-top:12px">
+                <h4>Câu chốt khi bảo vệ</h4>
+                <p>"Nhóm không làm kỹ thuật vì kỹ thuật. Nhóm kiểm tra ba câu: bot có đọc được không, người có tải nhanh không, máy có hiểu đúng không. Cả ba đều là điều kiện của mục tiêu GEO và chuyển đổi."</p>
+              </div>
+            </section>
+
+            <nav class="panel-nav" aria-label="Điều hướng tab">
+              <a class="prev" href="#tab-4" data-goto="4"><span>Trước · Lớp 04</span>← Nội dung</a>
+              <a class="next" href="#tab-6" data-goto="6"><span>Tiếp theo · Lớp 06</span>Uy tín →</a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 06 ENTITY ================= -->
+      <section class="panel" id="tab-6" role="tabpanel" aria-labelledby="tabbtn-6">
+        <header class="panel-head">
+          <div>
+            <p class="kicker">Lớp 06 / Uy tín</p>
+            <h2>Entity alignment: một thương hiệu, <em>một sự thật</em></h2>
+          </div>
+          <p class="panel-lede">Entity alignment là làm cho thương hiệu được nhận diện và xác thực như một thực thể nhất quán: cùng tên, cùng địa chỉ, cùng mô tả, cùng bằng chứng ở mọi nơi. Với ngành sức khỏe, đây là lớp tạo niềm tin trước khi người dùng bấm mua.</p>
+        </header>
+
+        <dl class="layer-meta">
+          <div><dt>Vai trò</dt><dd>Tạo tín hiệu tin cậy và nhận diện thực thể</dd></div>
+          <div><dt>Phụ thuộc</dt><dd>Nội dung trụ đã có + bằng chứng thương hiệu</dd></div>
+          <div><dt>Đầu ra</dt><dd>NAP đồng bộ, backlink đa dạng, E-E-A-T dày hơn</dd></div>
+        </dl>
+
+        <div class="panel-body">
+          <aside class="panel-rail" aria-label="Mục lục tab">
+            <p class="rail-label">Trong tab này</p>
+            <ul class="rail-list">
+              <li><a href="#ent-def">Định nghĩa</a></li>
+              <li><a href="#ent-why">Vì sao YMYL cần lớp này</a></li>
+              <li><a href="#ent-order">Thứ tự làm</a></li>
+              <li><a href="#ent-table">6 nhóm hành động</a></li>
+              <li><a href="#ent-checklist">Checklist entity</a></li>
+              <li><a href="#ent-metrics">Chỉ số tracking</a></li>
+              <li><a href="#ent-mistake">Lỗi thường gặp</a></li>
+            </ul>
+            <p class="rail-read">~ 8 phút đọc</p>
+          </aside>
+
+          <div class="panel-main">
+            <section class="block" id="ent-def">
+              <div class="block-head"><span class="block-num">01</span><h3>Định nghĩa</h3></div>
+              <div class="definition">
+                <p>Entity alignment là sự nhất quán của <strong>thực thể thương hiệu</strong> trên toàn bộ hệ sinh thái: website, Google Business Profile, báo chí, sàn, mạng xã hội, hội doanh nghiệp. Cùng tên, cùng mô tả, cùng bằng chứng, cùng liên kết.</p>
+                <small>Entity càng rõ, chi phí xây authority càng thấp</small>
+              </div>
+            </section>
+
+            <section class="block" id="ent-why">
+              <div class="block-head"><span class="block-num">02</span><h3>Vì sao ngành này cần đặc biệt</h3></div>
+              <div class="reasons">
+                <div class="reason">
+                  <div class="reason-num">01</div>
+                  <div><h4>YMYL bị chấm chặt</h4><p>Mật ong là thực phẩm, sức khỏe, làm đẹp. Google áp tiêu chuẩn E-E-A-T cao hơn cho nhóm này. Thiếu tác giả, thiếu chứng nhận, thiếu review làm giảm khả năng xếp hạng.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">02</div>
+                  <div><h4>Entity giúp AI nhận đúng thương hiệu</h4><p>Khi AI trả lời "mật ong nguyên chất loại nào tốt", nó cần biết Ivy Honey là ai, có bằng chứng gì. NAP và mô tả nhất quán giúp giảm nhầm lẫn với thương hiệu trùng tên.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">03</div>
+                  <div><h4>Backlink hiện quá tập trung</h4><p>66% backlink đến từ 2 domain, DA chỉ 6. Một domain lặp lại gần như vô giá trị. Đa dạng nguồn mới là tín hiệu tin cậy, không phải số lượng.</p></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="ent-order">
+              <div class="block-head"><span class="block-num">03</span><h3>Thứ tự làm</h3></div>
+              <div class="order-flow">
+                <div class="order-step">
+                  <span class="idx">1</span>
+                  <div><strong>T1: Đồng bộ NAP và hồ sơ cơ bản</strong><p>Google Business Profile, trang vàng, hội doanh nghiệp, sàn B2B. Cùng tên, địa chỉ, hotline, mô tả ngắn, logo.</p></div>
+                  <span class="out">QUICK WIN</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">2</span>
+                  <div><strong>T1: Chuyển unlinked mention thành link</strong><p>Hai bài báo HTV và Đánh Giá Doanh Nghiệp nhắc brand nhưng không gắn link. Xin bổ sung link về đúng trang. Chi phí gần 0, tỷ lệ thành công cao.</p></div>
+                  <span class="out">2 LINK</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">3</span>
+                  <div><strong>T4: Digital PR từ chứng nhận</strong><p>Gửi thông cáo về ISO 22000, VietGAHP, HALAL, giải thưởng tới báo ngành, F&B, sức khỏe. Đây là linkable asset mạnh nhất của brand.</p></div>
+                  <span class="out">3-5/QÚY</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">4</span>
+                  <div><strong>T4+: Review và E-E-A-T</strong><p>Mời đánh giá sau mua, trả lời 100%, trích review lên site, thêm box tác giả có chuyên môn. Maps từ 54 lên 150 review.</p></div>
+                  <span class="out">150 REVIEW</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">5</span>
+                  <div><strong>Liên tục: Social amplification</strong><p>Mỗi bài blog thành 1 post fanpage + 1 short TikTok. Social tạo branded search, branded search nuôi entity.</p></div>
+                  <span class="out">2/TUẦN</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="ent-table">
+              <div class="block-head"><span class="block-num">04</span><h3>6 nhóm hành động</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Off-page và entity: vấn đề, hành động, lý do, chỉ số</caption>
+                  <thead>
+                    <tr><th>Mã</th><th>Vấn đề (Phần 2)</th><th>Hành động</th><th>Why</th><th>KPI</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="num">D1</td><td>66% backlink từ 2 domain, DA 6</td><td>5-10 domain mới/tháng</td><td>Đa dạng nguồn mới là tín hiệu tin cậy</td><td>DA 6 → 15, RD 11 → 30</td></tr>
+                    <tr><td class="num">D2</td><td>2 bài báo nhắc brand không gắn link</td><td>Liên hệ xin bổ sung link</td><td>Quick win rẻ nhất của off-page</td><td>2 unlinked mention → link</td></tr>
+                    <tr><td class="num">D3</td><td>Chưa có digital PR</td><td>Thông cáo ISO, VietGAHP, HALAL</td><td>Chứng nhận thật là linkable asset</td><td>3-5 bài PR/quý</td></tr>
+                    <tr><td class="num">D4</td><td>Fanpage 7.400 follow, chỉ 3 bài/7 ngày</td><td>1 post + 1 short/bài blog</td><td>Social tạo branded search</td><td>2 nội dung/tuần</td></tr>
+                    <tr><td class="num">D5</td><td>Review chưa khai thác, E-E-A-T mỏng</td><td>Mời review, trả lời 100%, box tác giả</td><td>YMYL cần bằng chứng chuyên môn</td><td>150 review, 100% phản hồi</td></tr>
+                    <tr><td class="num">D6</td><td>DA thấp, entity chưa rõ</td><td>Đồng bộ NAP, GBP, trang vàng, hội DN</td><td>Entity nhất quán giảm chi phí authority</td><td>NAP khớp 100%</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="ent-checklist">
+              <div class="block-head"><span class="block-num">05</span><h3>Checklist entity</h3></div>
+              <div class="duo">
+                <div class="duo-box">
+                  <h4>Nhất quán</h4>
+                  <ul>
+                    <li>Tên pháp lý và tên thương hiệu</li>
+                    <li>Địa chỉ, hotline, email</li>
+                    <li>Mô tả 25 và 150 từ</li>
+                    <li>Logo và ảnh nhà máy</li>
+                    <li>Ngành hàng, sản phẩm chính</li>
+                  </ul>
+                </div>
+                <div class="duo-box">
+                  <h4>Bằng chứng</h4>
+                  <ul>
+                    <li>ISO 22000, VietGAHP, HALAL</li>
+                    <li>Review Google Maps</li>
+                    <li>Bài báo, PR có link</li>
+                    <li>Box tác giả có chuyên môn</li>
+                    <li>Trang chính sách, liên hệ</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="ent-metrics">
+              <div class="block-head"><span class="block-num">06</span><h3>Chỉ số tracking</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Đo uy tín bằng tín hiệu, không bằng cảm giác</caption>
+                  <thead>
+                    <tr><th>Chỉ số</th><th>Công cụ</th><th>Baseline</th><th>Target 6 tháng</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Referring domains</strong></td><td>SEO Review Tools / Ahrefs</td><td class="num">11</td><td class="num">30</td></tr>
+                    <tr><td><strong>Domain Authority</strong></td><td>SEO Review Tools</td><td class="num">6</td><td class="num">15</td></tr>
+                    <tr><td><strong>Domain mới / tháng</strong></td><td>Ahrefs, Google Search</td><td class="num">0</td><td class="num">5-10</td></tr>
+                    <tr><td><strong>Unlinked mention → link</strong></td><td>Google Alerts, báo chí</td><td class="num">0/2</td><td class="num">2/2</td></tr>
+                    <tr><td><strong>Review Google Maps</strong></td><td>Google Business Profile</td><td class="num">54</td><td class="num">150</td></tr>
+                    <tr><td><strong>Tỷ lệ phản hồi review</strong></td><td>Google Business Profile</td><td class="num">Chưa đo</td><td class="num">100%</td></tr>
+                    <tr><td><strong>Bài PR / quý</strong></td><td>Báo chí, PR tracker</td><td class="num">0</td><td class="num">3-5</td></tr>
+                    <tr><td><strong>NAP khớp</strong></td><td>Audit thủ công 10 điểm</td><td class="num">Chưa đo</td><td class="num">100%</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="ent-mistake">
+              <div class="block-head"><span class="block-num">07</span><h3>Lỗi thường gặp</h3></div>
+              <div class="callout warn">
+                <h4>Bốn lỗi off-page</h4>
+                <p><strong>1.</strong> Mua backlink số lượng lớn, cùng một mạng lưới. <strong>2.</strong> Chỉ xây link về homepage, không về trang cluster. <strong>3.</strong> Có review nhưng không trả lời, bỏ lỡ tín hiệu tương tác. <strong>4.</strong> NAP mỗi nơi một kiểu, làm AI không xác định đúng thực thể.</p>
+              </div>
+              <div class="callout ok" style="margin-top:12px">
+                <h4>Câu chốt khi bảo vệ</h4>
+                <p>"Off-page của nhóm không phải đi xin thật nhiều link. Nhóm chuyển những bằng chứng đã có thành link: chứng nhận, báo chí, review. Đó là cách tăng DA mà không mua."</p>
+              </div>
+            </section>
+
+            <nav class="panel-nav" aria-label="Điều hướng tab">
+              <a class="prev" href="#tab-5" data-goto="5"><span>Trước · Lớp 05</span>← Kỹ thuật</a>
+              <a class="next" href="#tab-7" data-goto="7"><span>Tiếp theo · Đo lường</span>Đo lường →</a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 07 MEASUREMENT ================= -->
+      <section class="panel" id="tab-7" role="tabpanel" aria-labelledby="tabbtn-7">
+        <header class="panel-head">
+          <div>
+            <p class="kicker">Lớp ngang / Vòng lặp</p>
+            <h2>Measurement alignment: đo cái <em>mình thay đổi được</em></h2>
+          </div>
+          <p class="panel-lede">Measurement alignment là mỗi chỉ số phải gắn với một hành động, một nguồn, một nhịp và một người. Nếu không, nó chỉ là con số trang trí. Lớp này chạy song song từ T1, không đợi đến cuối kỳ.</p>
+        </header>
+
+        <dl class="layer-meta">
+          <div><dt>Vai trò</dt><dd>Đóng vòng lặp chẩn đoán, kê đơn, đo lại</dd></div>
+          <div><dt>Phụ thuộc</dt><dd>Toàn bộ KPI + tracking plan</dd></div>
+          <div><dt>Đầu ra</dt><dd>Dashboard 4 tầng, UTM, nhịp tuần/tháng/quý</dd></div>
+        </dl>
+
+        <div class="panel-body">
+          <aside class="panel-rail" aria-label="Mục lục tab">
+            <p class="rail-label">Trong tab này</p>
+            <ul class="rail-list">
+              <li><a href="#mea-def">Định nghĩa</a></li>
+              <li><a href="#mea-why">Vì sao phải bật sớm</a></li>
+              <li><a href="#mea-order">Thứ tự và KPI tree</a></li>
+              <li><a href="#mea-table">6 nhóm hành động</a></li>
+              <li><a href="#mea-dashboard">Dashboard và UTM</a></li>
+              <li><a href="#mea-cadence">Nhịp báo cáo</a></li>
+              <li><a href="#mea-metrics">Bảng chỉ số master</a></li>
+              <li><a href="#mea-mistake">Lỗi thường gặp</a></li>
+            </ul>
+            <p class="rail-read">~ 9 phút đọc</p>
+          </aside>
+
+          <div class="panel-main">
+            <section class="block" id="mea-def">
+              <div class="block-head"><span class="block-num">01</span><h3>Định nghĩa</h3></div>
+              <div class="definition">
+                <p>Measurement alignment là sự khớp giữa <strong>chỉ số</strong>, <strong>hành động</strong>, <strong>nguồn dữ liệu</strong>, <strong>nhịp đọc</strong> và <strong>người chịu trách nhiệm</strong>. Một chỉ số không gắn với hành động nào là chỉ số chết.</p>
+                <small>Đo để quyết định, không phải để trang trí báo cáo</small>
+              </div>
+            </section>
+
+            <section class="block" id="mea-why">
+              <div class="block-head"><span class="block-num">02</span><h3>Vì sao phải bật sớm</h3></div>
+              <div class="reasons">
+                <div class="reason">
+                  <div class="reason-num">01</div>
+                  <div><h4>Bốn nguồn số liệu đang rời rạc</h4><p>GSC, GA4, Semrush, PSI mỗi nơi một kiểu. Không có một nguồn sự thật thì không biết hành động nào hiệu quả. Dashboard phải lên T1, trước khi content mới lên.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">02</div>
+                  <div><h4>Chưa đo được chuyển đổi</h4><p>Toàn bộ CTA đi Shopee/TikTok Shop. Nếu không gắn UTM và event outbound_click, vĩnh viễn không biết SEO đóng góp bao nhiêu ý định mua.</p></div>
+                </div>
+                <div class="reason">
+                  <div class="reason-num">03</div>
+                  <div><h4>Brand search làm đẹp số tổng</h4><p>Nếu không tách brand và non-brand, chỉ số tổng có thể tăng nhờ người tìm tên thương hiệu, che mất việc SEO thật không tiến bộ.</p></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="mea-order">
+              <div class="block-head"><span class="block-num">03</span><h3>Thứ tự và KPI tree</h3></div>
+              <div class="order-flow">
+                <div class="order-step">
+                  <span class="idx">1</span>
+                  <div><strong>T1: Chốt định nghĩa từng chỉ số</strong><p>Organic users là gì, click là gì, outbound click là gì. Ghi công thức và nguồn. Không để mỗi người hiểu một kiểu.</p></div>
+                  <span class="out">DEFINE</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">2</span>
+                  <div><strong>T1: Bật event và UTM</strong><p>outbound_click, form_submit, phone_click. Mọi CTA ra sàn có UTM. Đây là điều kiện để đo chuyển đổi.</p></div>
+                  <span class="out">TRACK</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">3</span>
+                  <div><strong>T1: Dựng dashboard 4 tầng</strong><p>Kinh doanh, kết quả SEO, dẫn dắt, hành động. Một trang Looker Studio, có filter brand/non-brand, cluster, device.</p></div>
+                  <span class="out">DASHBOARD</span>
+                </div>
+                <div class="order-step">
+                  <span class="idx">4</span>
+                  <div><strong>T1-T6: Đọc theo nhịp</strong><p>Tuần xem kỹ thuật và CWV. Tháng xem kết quả và điều chỉnh. Quý xem chiến lược và share of voice.</p></div>
+                  <span class="out">CADENCE</span>
+                </div>
+              </div>
+              <div class="formula" style="margin-top:18px">
+                <b>KPI tree:</b> Doanh thu / lead B2B<br>
+                ← Outbound click, form submit, phone click<br>
+                ← Organic users, clicks GSC, Top 10<br>
+                ← Impression, CTR, số trang index, CWV<br>
+                ← Bài publish, 404 fix, schema pass, backlink
+              </div>
+            </section>
+
+            <section class="block" id="mea-table">
+              <div class="block-head"><span class="block-num">04</span><h3>6 nhóm hành động</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Đo lường: vấn đề, hành động, lý do, chỉ số</caption>
+                  <thead>
+                    <tr><th>Mã</th><th>Vấn đề (Phần 2)</th><th>Hành động</th><th>Why</th><th>KPI</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="num">E1</td><td>4 nguồn số liệu rời rạc</td><td>Dashboard Looker Studio gộp 4 nguồn</td><td>Không có 1 nguồn sự thật thì không biết hiệu quả</td><td>Dashboard live T1</td></tr>
+                    <tr><td class="num">E2</td><td>Không đo được chuyển đổi</td><td>UTM + outbound_click + form_submit</td><td>Không đo thì không biết SEO đóng góp bao nhiêu</td><td>100% CTA có UTM</td></tr>
+                    <tr><td class="num">E3</td><td>Chưa tách brand/non-brand</td><td>Query grouping trong GSC</td><td>Brand làm đẹp số tổng, che hiệu quả thật</td><td>Báo cáo tách nhóm</td></tr>
+                    <tr><td class="num">E4</td><td>Chưa rank tracking định kỳ</td><td>Theo dõi 20 KW, benchmark đối thủ</td><td>So theo thời gian mới biết đang thu hẹp khoảng cách</td><td>Báo cáo tháng</td></tr>
+                    <tr><td class="num">E5</td><td>AI traffic chưa nhận diện</td><td>Segment chatgpt, perplexity, gemini, claude</td><td>Đã có 4 users / 7 sessions, cần đo để scale</td><td>≥ 40 users/tháng</td></tr>
+                    <tr><td class="num">E6</td><td>Chưa có nhịp báo cáo</td><td>Weekly, monthly, quarterly</td><td>Vòng lặp ngắn để phát hiện sớm khi Google update</td><td>3 cấp báo cáo</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="mea-dashboard">
+              <div class="block-head"><span class="block-num">05</span><h3>Dashboard và UTM</h3></div>
+              <div class="duo">
+                <div class="duo-box">
+                  <h4>Dashboard 4 tầng</h4>
+                  <ul>
+                    <li><strong>Tầng 1:</strong> outbound click, lead, phone</li>
+                    <li><strong>Tầng 2:</strong> organic users, clicks, Top 10</li>
+                    <li><strong>Tầng 3:</strong> impression, CTR, index, CWV</li>
+                    <li><strong>Tầng 4:</strong> bài publish, 404, schema, link</li>
+                    <li>Filter: brand/non-brand, cluster, device</li>
+                  </ul>
+                </div>
+                <div class="duo-box">
+                  <h4>UTM convention</h4>
+                  <ul>
+                    <li>utm_source = website</li>
+                    <li>utm_medium = organic</li>
+                    <li>utm_campaign = product hoặc cluster</li>
+                    <li>utm_content = tên trang hoặc vị trí CTA</li>
+                    <li>Không dùng UTM cho internal link</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="callout" style="margin-top:16px">
+                <h4>Đo được gì và không đo được gì</h4>
+                <p>UTM đo được <strong>ý định mua</strong> (click sang sàn), không đo được đơn đã chốt trên Shopee. Vì vậy cần nguồn thứ hai: form B2B và doanh thu báo cáo từ Shopee đối chiếu theo tháng. Nói rõ giới hạn này sẽ được điểm cao hơn là hứa đo được tất cả.</p>
+              </div>
+            </section>
+
+            <section class="block" id="mea-cadence">
+              <div class="block-head"><span class="block-num">06</span><h3>Nhịp báo cáo</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Ai đọc gì, khi nào, để làm gì</caption>
+                  <thead>
+                    <tr><th>Nhịp</th><th>Chỉ số chính</th><th>Câu hỏi phải trả lời</th><th>Người đọc</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>Tuần</strong></td><td>404, CWV, index, ranking biến động, outbound click</td><td>Có gì hỏng, có gì cần sửa ngay?</td><td>Technical + content</td></tr>
+                    <tr><td><strong>Tháng</strong></td><td>Clicks, organic users, CTR, Top 10, conversion, RD</td><td>KPI nào đạt, KPI nào lệch, đổi gì tháng sau?</td><td>Cả nhóm</td></tr>
+                    <tr><td><strong>Quý</strong></td><td>DA, share of voice, AI citation, chiến lược cluster</td><td>Hướng đi còn đúng không, có cần đổi ưu tiên?</td><td>Nhóm + giảng viên</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="mea-metrics">
+              <div class="block-head"><span class="block-num">07</span><h3>Bảng chỉ số master</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Bảng gốc để dựng dashboard, không cần thêm chỉ số ngoài danh sách này</caption>
+                  <thead>
+                    <tr><th>Nhóm</th><th>Chỉ số</th><th>Nguồn</th><th>Nhịp</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td rowspan="4"><strong>Hiển thị</strong></td><td>Top 10 / Top 3 / Top 100</td><td>Semrush, SE Ranking</td><td>Tháng</td></tr>
+                    <tr><td>Impression</td><td>GSC</td><td>Tuần</td></tr>
+                    <tr><td>CTR</td><td>GSC</td><td>Tuần</td></tr>
+                    <tr><td>AI Overviews</td><td>Semrush</td><td>Tháng</td></tr>
+                    <tr><td rowspan="3"><strong>Lưu lượng</strong></td><td>Organic users</td><td>GA4</td><td>Tuần</td></tr>
+                    <tr><td>Click GSC</td><td>GSC</td><td>Tuần</td></tr>
+                    <tr><td>AI referral users</td><td>GA4 segment</td><td>Tháng</td></tr>
+                    <tr><td rowspan="3"><strong>Chất lượng</strong></td><td>Engagement rate</td><td>GA4</td><td>Tháng</td></tr>
+                    <tr><td>PSI mobile, LCP, CLS</td><td>PSI / CrUX</td><td>2 tuần</td></tr>
+                    <tr><td>Index coverage</td><td>GSC</td><td>Tuần</td></tr>
+                    <tr><td rowspan="2"><strong>Chuyển đổi</strong></td><td>Outbound click</td><td>GA4 event</td><td>Tuần</td></tr>
+                    <tr><td>Lead B2B</td><td>Form + CRM</td><td>Tháng</td></tr>
+                    <tr><td rowspan="2"><strong>Uy tín</strong></td><td>Referring domains</td><td>Ahrefs / SEO Review Tools</td><td>Tháng</td></tr>
+                    <tr><td>DA</td><td>SEO Review Tools</td><td>Quý</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="block" id="mea-mistake">
+              <div class="block-head"><span class="block-num">08</span><h3>Lỗi thường gặp</h3></div>
+              <div class="callout warn">
+                <h4>Bốn lỗi đo lường</h4>
+                <p><strong>1.</strong> Đo tổng, không tách brand và non-brand. <strong>2.</strong> Không gắn UTM cho CTA ra sàn. <strong>3.</strong> Không nhận diện AI referral vì tưởng đó là direct. <strong>4.</strong> Báo cáo có số nhưng không có quyết định: tháng sau vẫn làm y nguyên.</p>
+              </div>
+              <div class="callout ok" style="margin-top:12px">
+                <h4>Công thức kết luận một hành động</h4>
+                <p>"Từ <strong>[baseline]</strong> lên <strong>[target]</strong> nhờ <strong>[hành động]</strong>, đo bằng <strong>[chỉ số]</strong> tại <strong>[nguồn]</strong>, kiểm tra <strong>[nhịp]</strong>." Đây là câu trả lời chuẩn cho mọi câu hỏi "vì sao" trong buổi bảo vệ.</p>
+              </div>
+            </section>
+
+            <nav class="panel-nav" aria-label="Điều hướng tab">
+              <a class="prev" href="#tab-6" data-goto="6"><span>Trước · Lớp 06</span>← Uy tín</a>
+              <a class="next" href="#tab-8" data-goto="8"><span>Tiếp theo · Chốt</span>Checklist →</a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= 08 CHECKLIST ================= -->
+      <section class="panel" id="tab-8" role="tabpanel" aria-labelledby="tabbtn-8">
+        <header class="panel-head">
+          <div>
+            <p class="kicker">Chốt bài / Checklist</p>
+            <h2>Checklist trước khi <em>nộp và bảo vệ</em></h2>
+          </div>
+          <p class="panel-lede">Mười hai điểm kiểm tra dưới đây là bản rút gọn của toàn bộ playbook. Tick đủ trước khi chốt slide. Mỗi mục không đạt đều có thể trở thành câu hỏi khó trong Q&A.</p>
+        </header>
+
+        <dl class="layer-meta">
+          <div><dt>Dùng khi</dt><dd>Review nội bộ 1 ngày trước khi nộp</dd></div>
+          <div><dt>Phụ thuộc</dt><dd>Toàn bộ 7 tab trước</dd></div>
+          <div><dt>Đầu ra</dt><dd>Danh sách việc còn thiếu + câu chốt 30 giây</dd></div>
+        </dl>
+
+        <div class="panel-body">
+          <aside class="panel-rail" aria-label="Mục lục tab">
+            <p class="rail-label">Trong tab này</p>
+            <ul class="rail-list">
+              <li><a href="#chk-list">12 điểm kiểm tra</a></li>
+              <li><a href="#chk-roadmap">Roadmap 6 tháng</a></li>
+              <li><a href="#chk-qa">Q&A dự kiến</a></li>
+              <li><a href="#chk-close">Câu chốt 30 giây</a></li>
+              <li><a href="#chk-source">Nguồn số liệu</a></li>
+            </ul>
+            <p class="rail-read">~ 8 phút đọc</p>
+          </aside>
+
+          <div class="panel-main">
+            <section class="block" id="chk-list">
+              <div class="block-head"><span class="block-num">01</span><h3>12 điểm kiểm tra</h3></div>
+              <p class="block-sub">Tick vào ô để theo dõi tiến độ. Trạng thái được lưu trên trình duyệt của bạn.</p>
+              <div class="checklist" id="checklist">
+                <label class="check-item"><input type="checkbox" data-check="1"><span>Mỗi hành động có mã (A1 đến E6) và truy về một vấn đề Phần 2.</span></label>
+                <label class="check-item"><input type="checkbox" data-check="2"><span>Mỗi KPI có baseline, target, nguồn và ngày truy cập.</span></label>
+                <label class="check-item"><input type="checkbox" data-check="3"><span>Mục tiêu tách rõ organic và tổng kênh; brand và non-brand.</span></label>
+                <label class="check-item"><input type="checkbox" data-check="4"><span>Có 3 ưu tiên Impact/Effort và lý do chọn.</span></label>
+                <label class="check-item"><input type="checkbox" data-check="5"><span>20 từ khóa ưu tiên có intent, 3C và baseline hạng.</span></label>
+                <label class="check-item"><input type="checkbox" data-check="6"><span>1 pillar + 5 cluster có URL và internal link hai chiều.</span></label>
+                <label class="check-item"><input type="checkbox" data-check="7"><span>Template on-page: title, meta, H1, ALT, canonical.</span></label>
+                <label class="check-item"><input type="checkbox" data-check="8"><span>6 loại schema đã test pass trên Rich Results.</span></label>
+                <label class="check-item"><input type="checkbox" data-check="9"><span>robots.txt không chặn AI bot; sitemap sạch; 0 lỗi 404 nội bộ.</span></label>
+                <label class="check-item"><input type="checkbox" data-check="10"><span>CWV mobile có baseline, target và lộ trình sửa.</span></label>
+                <label class="check-item"><input type="checkbox" data-check="11"><span>UTM và event outbound, form, phone đã bật; dashboard live.</span></label>
+                <label class="check-item"><input type="checkbox" data-check="12"><span>Có nhịp báo cáo tuần, tháng, quý và người chịu trách nhiệm.</span></label>
+              </div>
+              <div class="check-progress">
+                <span id="check-count" aria-live="polite">0 / 12</span>
+                <div class="check-bar" aria-hidden="true"><i id="check-fill"></i></div>
+                <span id="check-label">Chưa bắt đầu</span>
+              </div>
+            </section>
+
+            <section class="block" id="chk-roadmap">
+              <div class="block-head"><span class="block-num">02</span><h3>Roadmap 6 tháng</h3></div>
+              <div class="timeline">
+                <div class="tl-item"><strong>T1</strong><p>Audit xong, quick win, dashboard, UTM. Gỡ chặn AI bot, fix 404, chuẩn hóa template, refresh 10 bài cũ.</p></div>
+                <div class="tl-item"><strong>T2</strong><p>Pillar live, 2 trang B2B, schema 6 loại, bắt đầu đo outbound click.</p></div>
+                <div class="tl-item"><strong>T3</strong><p>5 cluster live, internal link hai chiều, CWV mobile đạt ngưỡng PSI ≥ 80.</p></div>
+                <div class="tl-item"><strong>T4</strong><p>Backlink wave 1, digital PR từ chứng nhận, review Google Maps tăng.</p></div>
+                <div class="tl-item"><strong>T5</strong><p>Scale nội dung, tối ưu theo KPI tháng, điều chỉnh cluster có tín hiệu yếu.</p></div>
+                <div class="tl-item"><strong>T6</strong><p>Review toàn bộ, báo cáo kết quả, chuẩn bị bảo vệ và Q&A.</p></div>
+              </div>
+            </section>
+
+            <section class="block" id="chk-qa">
+              <div class="block-head"><span class="block-num">03</span><h3>Q&A dự kiến</h3></div>
+              <details>
+                <summary>Alignment khác gì optimization?</summary>
+                <p>Optimization là làm từng việc tốt hơn. Alignment là bảo đảm các việc đó cùng phục vụ một mục tiêu và không chống nhau. Một website có thể tối ưu rất tốt từng trang nhưng vẫn lệch nếu robots.txt chặn AI trong khi mục tiêu là GEO.</p>
+              </details>
+              <details>
+                <summary>Vì sao chọn 6 tháng mà không phải 3 hay 12?</summary>
+                <p>3 tháng không đủ để cluster được index và tích lũy authority. 12 tháng vượt khung học phần. 6 tháng cho 2 vòng đo, đủ để điều chỉnh ít nhất một lần.</p>
+              </details>
+              <details>
+                <summary>900 new users/tháng có khả thi khi organic hiện chỉ khoảng 134?</summary>
+                <p>900 là mục tiêu tổng kênh, baseline 639. Organic mục tiêu 300, tăng khoảng 2,2 lần, tương ứng 400 click GSC. Phần còn lại đến từ social và direct sau khi có cluster.</p>
+              </details>
+              <details>
+                <summary>Vì sao mục tiêu Top 3 chỉ 8 từ khóa?</summary>
+                <p>Top 3 trong ngành bị chiếm bởi nhà thuốc chuỗi và sàn lớn. 8 từ khóa là mục tiêu thực tế cho 6 tháng, tập trung vào long-tail có intent mua.</p>
+              </details>
+              <details>
+                <summary>Chặn AI bot có lợi cho bảo mật nội dung, sao lại mở?</summary>
+                <p>Đánh đổi có ý thức. Với brand nhỏ, được AI trích dẫn là nhận diện miễn phí, quan trọng hơn rủi ro copy. AI Assistant đã mang về 7 sessions dù bị chặn một phần; mở đầy đủ sẽ tăng.</p>
+              </details>
+              <details>
+                <summary>Không có số liệu nội bộ thì sao đánh giá đúng?</summary>
+                <p>Toàn bộ dựa trên nguồn công khai có ghi ngày truy cập: GSC, GA4 do chính website cài, Semrush, PSI, SEO Review Tools. Phần nào suy luận đều ghi rõ.</p>
+              </details>
+              <details>
+                <summary>Đo conversion thế nào khi đơn hàng nằm trên Shopee?</summary>
+                <p>Gắn UTM cho mọi CTA ra sàn và bật event outbound_click. Đo được ý định mua, không đo được đơn đã chốt. Bổ sung nguồn thứ hai: form B2B và doanh thu báo cáo từ Shopee đối chiếu theo tháng.</p>
+              </details>
+            </section>
+
+            <section class="block" id="chk-close">
+              <div class="block-head"><span class="block-num">04</span><h3>Câu chốt 30 giây</h3></div>
+              <div class="definition">
+                <p>"Phần 3 của nhóm không phải danh sách best practice. Nó là sáu lớp dọc: mục tiêu có baseline, chẩn đoán có số, từ khóa có intent, nội dung có hệ thống, kỹ thuật không chặn mục tiêu, uy tín có bằng chứng. Và một lớp đo lường chạy ngang để đóng vòng lặp. Mỗi hành động đều trả lời được: sửa vấn đề nào, bằng cơ chế gì, đo bằng chỉ số nào."</p>
+                <small>Dùng cho 30 giây cuối phần trình bày</small>
+              </div>
+            </section>
+
+            <section class="block" id="chk-source">
+              <div class="block-head"><span class="block-num">05</span><h3>Nguồn số liệu</h3></div>
+              <div class="table-wrap">
+                <table>
+                  <caption>Nguồn dùng xuyên suốt playbook</caption>
+                  <thead><tr><th>Nguồn</th><th>Dùng cho</th><th>Ngày</th></tr></thead>
+                  <tbody>
+                    <tr><td>Google Search Console</td><td>Click, CTR, position, index</td><td>06.09-03.10.2026</td></tr>
+                    <tr><td>GA4</td><td>Users, sessions, engagement, AI referral</td><td>31.10-27.11.2026</td></tr>
+                    <tr><td>Semrush</td><td>Keyword, đối thủ, AI Overviews</td><td>25.11.2026</td></tr>
+                    <tr><td>PageSpeed Insights</td><td>PSI, LCP, CLS mobile</td><td>24.11.2026</td></tr>
+                    <tr><td>SEO Review Tools</td><td>Backlink, referring domains, DA</td><td>24.11.2026</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="callout warn" style="margin-top:16px">
+                <h4>Lưu ý trước khi nộp</h4>
+                <p>Chọn một bộ số GA4 organic duy nhất (274 sessions / 62,04% hoặc 268 / 62,31%) để tránh hai bộ số trong cùng bài. Ghi ngày truy cập cạnh mọi screenshot.</p>
+              </div>
+            </section>
+
+            <nav class="panel-nav" aria-label="Điều hướng tab">
+              <a class="prev" href="#tab-7" data-goto="7"><span>Trước · Đo lường</span>← Đo lường</a>
+              <a class="next" href="#tab-0" data-goto="0"><span>Quay lại</span>Tổng quan →</a>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div>
+          <h2>Alignment Playbook</h2>
+          <p>Tài liệu học tập nội bộ cho SEO Final Phần 3 của Nhóm 1. Không phải bản nộp chính thức. Số liệu lấy từ Phần 2 và các công cụ ghi ngày cụ thể.</p>
+        </div>
+        <div>
+          <h3>Cấu trúc</h3>
+          <ul>
+            <li>00 Tổng quan</li>
+            <li>01 Mục tiêu</li>
+            <li>02 Chẩn đoán</li>
+            <li>03 Từ khóa</li>
+            <li>04 Nội dung</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Tiếp</h3>
+          <ul>
+            <li>05 Kỹ thuật</li>
+            <li>06 Uy tín</li>
+            <li>07 Đo lường</li>
+            <li>08 Checklist</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Ivy Honey · SEO Final · Nhóm 1</span>
+        <span>Bản 04.12.2026 · Dùng phím ← → để chuyển tab</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+(function () {
+  "use strict";
+
+  const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+  const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+  const tabbar = document.querySelector(".tabbar");
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const storageKey = "alignment-part3-checklist";
+
+  let activeIndex = 0;
+
+  function panelFor(index) {
+    return document.getElementById("tab-" + index);
+  }
+
+  function tabFor(index) {
+    return document.getElementById("tabbtn-" + index);
+  }
+
+  function setHash(index) {
+    try {
+      history.replaceState(null, "", "#tab-" + index);
+    } catch (error) {
+      /* file:// can block history in some browsers; ignore */
+    }
+  }
+
+  function scrollToPanel(index, smooth) {
+    const panel = panelFor(index);
+    if (!panel) return;
+    const sticky = tabbar ? tabbar.offsetHeight : 0;
+    const top = panel.getBoundingClientRect().top + window.scrollY - sticky - 14;
+    window.scrollTo({
+      top: Math.max(0, top),
+      behavior: smooth && !reduceMotion ? "smooth" : "auto",
+    });
+  }
+
+  function activate(index, options) {
+    const opts = options || {};
+    const next = Math.max(0, Math.min(panels.length - 1, Number(index)));
+    if (!Number.isFinite(next)) return;
+
+    activeIndex = next;
+
+    tabs.forEach(function (tab, i) {
+      const selected = i === next;
+      tab.setAttribute("aria-selected", selected ? "true" : "false");
+      tab.tabIndex = selected ? 0 : -1;
+      tab.classList.toggle("is-active", selected);
+    });
+
+    panels.forEach(function (panel, i) {
+      const selected = i === next;
+      panel.classList.toggle("is-active", selected);
+      panel.classList.remove("panel-enter");
+      if (selected && !reduceMotion && opts.animate !== false) {
+        void panel.offsetWidth;
+        panel.classList.add("panel-enter");
+      }
+    });
+
+    if (opts.focus) {
+      const activeTab = tabFor(next);
+      if (activeTab) activeTab.focus({ preventScroll: true });
+    }
+
+    if (opts.scroll) {
+      scrollToPanel(next, opts.smooth !== false);
+    }
+
+    if (opts.hash !== false) {
+      setHash(next);
+    }
+
+    const activeTab = tabFor(next);
+    if (activeTab && activeTab.parentElement) {
+      const bar = activeTab.parentElement;
+      const left = activeTab.offsetLeft - 16;
+      const right = activeTab.offsetLeft + activeTab.offsetWidth + 16;
+      if (left < bar.scrollLeft) {
+        bar.scrollTo({ left: left, behavior: reduceMotion ? "auto" : "smooth" });
+      } else if (right > bar.scrollLeft + bar.clientWidth) {
+        bar.scrollTo({ left: right - bar.clientWidth, behavior: reduceMotion ? "auto" : "smooth" });
+      }
+    }
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener("click", function () {
+      activate(i, { scroll: true, smooth: true, hash: true });
+    });
+
+    tab.addEventListener("keydown", function (event) {
+      let target = null;
+      if (event.key === "ArrowRight") target = (i + 1) % tabs.length;
+      if (event.key === "ArrowLeft") target = (i - 1 + tabs.length) % tabs.length;
+      if (event.key === "Home") target = 0;
+      if (event.key === "End") target = tabs.length - 1;
+      if (target !== null) {
+        event.preventDefault();
+        activate(target, { scroll: true, smooth: true, hash: true });
+        tabFor(target).focus({ preventScroll: true });
+      }
+    });
+  });
+
+  document.querySelectorAll("[data-goto]").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      const index = Number(link.getAttribute("data-goto"));
+      activate(index, { scroll: true, smooth: true, hash: true, focus: true });
+    });
+  });
+
+  document.querySelectorAll('.rail-list a[href^="#"]').forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      const target = document.querySelector(link.getAttribute("href"));
+      if (!target) return;
+      event.preventDefault();
+      const sticky = tabbar ? tabbar.offsetHeight : 0;
+      const top = target.getBoundingClientRect().top + window.scrollY - sticky - 18;
+      window.scrollTo({
+        top: Math.max(0, top),
+        behavior: reduceMotion ? "auto" : "smooth",
+      });
+      target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
+    });
+  });
+
+  const printButton = document.getElementById("print-btn");
+  if (printButton) {
+    printButton.addEventListener("click", function () {
+      window.print();
+    });
+  }
+
+  function panelFromHash() {
+    const hash = window.location.hash.replace("#", "");
+    if (!hash) return 0;
+    if (/^tab-\d+$/.test(hash)) {
+      const n = Number(hash.split("-")[1]);
+      if (n >= 0 && n < panels.length) return n;
+    }
+    const el = document.getElementById(hash);
+    if (el) {
+      const panel = el.closest('[role="tabpanel"]');
+      if (panel) {
+        const n = Number(panel.id.replace("tab-", ""));
+        if (Number.isFinite(n)) return n;
+      }
+    }
+    return 0;
+  }
+
+  function initChecklist() {
+    const list = document.getElementById("checklist");
+    if (!list) return;
+    const boxes = Array.from(list.querySelectorAll('input[type="checkbox"]'));
+    const count = document.getElementById("check-count");
+    const fill = document.getElementById("check-fill");
+    const label = document.getElementById("check-label");
+
+    let saved = {};
+    try {
+      saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
+    } catch (error) {
+      saved = {};
+    }
+
+    boxes.forEach(function (box) {
+      const id = box.getAttribute("data-check");
+      if (saved[id]) box.checked = true;
+      box.addEventListener("change", update);
+    });
+
+    function update() {
+      const done = boxes.filter(function (box) { return box.checked; }).length;
+      if (count) count.textContent = done + " / " + boxes.length;
+      if (fill) fill.style.width = (done / boxes.length) * 100 + "%";
+      if (label) {
+        if (done === 0) label.textContent = "Chưa bắt đầu";
+        else if (done < 6) label.textContent = "Đang khởi động";
+        else if (done < 10) label.textContent = "Gần đủ";
+        else if (done < boxes.length) label.textContent = "Sắp xong";
+        else label.textContent = "Sẵn sàng nộp";
+      }
+      const state = {};
+      boxes.forEach(function (box) {
+        if (box.checked) state[box.getAttribute("data-check")] = true;
+      });
+      try {
+        localStorage.setItem(storageKey, JSON.stringify(state));
+      } catch (error) {
+        /* private mode; checklist still works for the session */
+      }
+    }
+
+    update();
+  }
+
+  activate(panelFromHash(), { animate: false, hash: false });
+  initChecklist();
+
+  document.querySelectorAll(".table-wrap").forEach(function (wrap) {
+    const hint = document.createElement("p");
+    hint.className = "table-hint";
+    hint.setAttribute("aria-hidden", "true");
+    hint.textContent = "Vuốt ngang để xem toàn bộ bảng →";
+    wrap.parentNode.insertBefore(hint, wrap);
+  });
+
+  window.addEventListener("hashchange", function () {
+    const index = panelFromHash();
+    if (index !== activeIndex) {
+      activate(index, { animate: true, hash: false });
+    }
+  });
+})();
+
+</script>
+</body>
+</html>
