@@ -51,3 +51,30 @@ python3 -m http.server 8765
 Số liệu lấy từ Phần 2 và outline Phần 3: GSC 06.09-03.10.2026, GA4 31.10-27.11.2026,
 Semrush 25.11.2026, PSI 24.11.2026, SEO Review Tools 24.11.2026.
 Đây là tài liệu học tập nội bộ, không phải bản nộp chính thức.
+
+## Bộ KPI chốt (07.12.2026)
+
+Bản sửa 3.1 để paste vào Word:
+
+- [Part3_3.1_KPI_Fixed.docx](Part3_3.1_KPI_Fixed.docx)
+- [Part3_3.1_KPI_Fixed.pdf](Part3_3.1_KPI_Fixed.pdf)
+
+| Tầng | KPI | Baseline | Target 6 tháng |
+|---|---|---:|---:|
+| Hiển thị | Top 100 / Top 10 / Top 3 | 151 / 18 / 1 | 300 / 45 / 8 |
+| Hiển thị | AI Overviews (được trích) | 1 | 8/32 = 25% |
+| Lưu lượng | Organic users/tháng | ~134 | 300 (stretch; 181 = 35%) |
+| Lưu lượng | GSC clicks/28 ngày | 189 | 420 |
+| Lưu lượng | Organic CTR | 1,5% | 2,5% |
+| Chất lượng | Engagement rate | 62,04% | ≥65% |
+| Chất lượng | Avg engagement time | 1:10 | ≥1:30 |
+| Chất lượng | PSI mobile trang chủ | 63 | ≥80 |
+| Chuyển đổi | Total outbound | Chưa đo | ≥150/tháng |
+| Chuyển đổi | B2B qualified | Chưa đo | ≥5/tháng |
+| Chuyển đổi | Event coverage | 0/5 | 5/5 |
+| Uy tín | Referring domains / DA | 11 / 6 | ≥30 / ≥15 |
+| Uy tín | Brand mentions | 2 | ≥6 |
+| Uy tín | Maps reviews | 54 | ≥70 |
+
+Chỉ số dẫn dắt: Impressions 12.600 → 17.000/28 ngày; organic outbound 30-45/tháng;
+LCP 4,4 → <2,5s; CLS 0,293 → <0,1; PSI blog 50 → ≥80.
