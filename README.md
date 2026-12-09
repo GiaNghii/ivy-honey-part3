@@ -30,6 +30,7 @@ python3 -m http.server 8765
 ## Cấu trúc
 
 - `index.html`: toàn bộ nội dung 8 tab.
+- `alignment-3-2-1.html`: deep dive Alignment 3.2.1 cho pillar page outline.
 - `styles.css`: giao diện, responsive, print.
 - `app.js`: chuyển tab, phím tắt, checklist lưu localStorage.
 - `alignment-part3-standalone.html`: bản một file, tiện gửi hoặc mở offline.
@@ -45,6 +46,15 @@ python3 -m http.server 8765
 5. **3.2D Off-page**: entity, backlink, PR, review, E-E-A-T.
 6. **3.2E Đo lường**: dashboard, UTM, brand/non-brand, nhịp báo cáo.
 7. **Checklist**: 12 điểm kiểm tra, roadmap, phân bổ slide, Q&A, câu chốt.
+
+## Deep dive 3.2.1
+
+- [Alignment 3.2.1 · Pillar Page](alignment-3-2-1.html)
+- [Alignment 3.2.1 · DOCX](Alignment_3.2.1_Pillar_Page.docx)
+- [Alignment 3.2.1 · PDF](Alignment_3.2.1_Pillar_Page.pdf)
+- Nội dung: 5 H2 ↔ 5 cluster, 7 lỗi alignment, URL ownership, yêu cầu Google, outline chốt 1.500 từ.
+
+![Preview 3.2.1](preview-321.png)
 
 ## Ghi chú dữ liệu
 
