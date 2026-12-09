@@ -56,6 +56,12 @@ python3 -m http.server 8765
 
 ![Preview 3.2.1](preview-321.png)
 
+## 3.2 explainer
+
+- [Markdown · Times New Roman 13](Part3_3.2_Explain.md)
+- [PDF · 4 trang, Times New Roman 13](Part3_3.2_Explain.pdf)
+- Nội dung: giải thích toàn bộ 3.2 từ 3.2.1 đến 3.2.5, kèm thứ tự triển khai và 5 câu chốt.
+
 ## Ghi chú dữ liệu
 
 Số liệu lấy từ Phần 2 và outline Phần 3: GSC 06.09-03.10.2026, GA4 31.10-27.11.2026,
