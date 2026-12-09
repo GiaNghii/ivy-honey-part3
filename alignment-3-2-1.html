@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#11261b">
   <title>Alignment 3.2.1 · Pillar Page · Ivy Honey</title>
-  <meta name="description" content="Alignment của pillar page outline 3.2.1 với Part 2 keyword research, KPI 3.1 và yêu cầu SEO của Google.">
+  <meta name="description" content="Alignment của pillar page outline 3.2.1 với keyword map hiện tại, KPI 3.1 và yêu cầu SEO của Google.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2311261b'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='22' fill='%23f3f0e6' text-anchor='middle'%3E3.2%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,47 +17,24 @@
     .doc-hero h1 { max-width: 12ch; }
     .doc-hero .hero-sub { max-width: 52ch; }
     .doc-toc {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0;
-      border: 1px solid var(--line-strong);
-      background: var(--white);
-      border-radius: var(--radius);
-      margin-top: 28px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 0;
+      border: 1px solid var(--line-strong); background: var(--white);
+      border-radius: var(--radius); margin-top: 28px;
     }
     .doc-toc a {
-      display: block;
-      padding: 14px 18px;
-      border-right: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      text-decoration: none;
-      font-size: 12.5px;
-      line-height: 1.45;
-      color: var(--ink-2);
+      display: block; padding: 14px 18px; border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line); text-decoration: none;
+      font-size: 12.5px; line-height: 1.45; color: var(--ink-2);
       transition: background 0.2s ease;
     }
     .doc-toc a:nth-child(3n) { border-right: 0; }
     .doc-toc a:nth-last-child(-n+3) { border-bottom: 0; }
     .doc-toc a:hover { background: var(--amber-soft); color: var(--ink); }
-    .doc-toc span {
-      display: block;
-      font-family: var(--mono);
-      font-size: 10px;
-      color: var(--amber-deep);
-      margin-bottom: 3px;
-    }
+    .doc-toc span { display: block; font-family: var(--mono); font-size: 10px; color: var(--amber-deep); margin-bottom: 3px; }
     .doc-section { padding: 38px 0; border-bottom: 1px solid var(--line); }
     .doc-section:last-of-type { border-bottom: 0; }
     .doc-head { display: grid; grid-template-columns: minmax(0, 0.34fr) minmax(0, 0.66fr); gap: 40px; align-items: end; margin-bottom: 24px; }
-    .doc-head h2 {
-      margin: 0;
-      font-family: var(--display);
-      font-size: clamp(1.9rem, 3.4vw, 2.9rem);
-      line-height: 1.05;
-      letter-spacing: -0.025em;
-      font-weight: 600;
-      max-width: 16ch;
-    }
+    .doc-head h2 { margin: 0; font-family: var(--display); font-size: clamp(1.9rem, 3.4vw, 2.9rem); line-height: 1.05; letter-spacing: -0.025em; font-weight: 600; max-width: 16ch; }
     .doc-head h2 em { font-style: italic; color: var(--ink-3); }
     .doc-head .doc-lede { margin: 0; max-width: 60ch; color: var(--ink-2); font-size: 15px; line-height: 1.7; }
     .doc-sub { margin: 0 0 16px; color: var(--muted); font-size: 13.5px; max-width: 68ch; }
@@ -67,12 +44,6 @@
     .doc-card h4 { margin: 0 0 7px; font-size: 14.5px; font-weight: 600; }
     .doc-card p { margin: 0; font-size: 13px; line-height: 1.6; color: var(--ink-2); }
     .doc-card .tag { margin-bottom: 9px; }
-    .doc-num { font-family: var(--mono); font-size: 11px; color: var(--amber-deep); margin-right: 8px; }
-    .doc-list { margin: 0; padding-left: 20px; }
-    .doc-list li { margin: 8px 0; font-size: 14px; line-height: 1.6; }
-    .doc-list li::marker { color: var(--amber-deep); }
-    .doc-source { font-size: 12.5px; color: var(--muted); line-height: 1.7; }
-    .doc-source a { color: var(--ink-2); }
     .doc-footer { border-top: 1px solid var(--line-strong); background: var(--ink); color: var(--paper); padding: 34px 0; }
     .doc-footer a { color: var(--amber-soft); }
     .doc-footer p { margin: 0; color: var(--sage); font-size: 13px; line-height: 1.7; }
@@ -126,7 +97,7 @@
           <div>
             <p class="kicker">3.2.1 / Pillar page outline</p>
             <h1 id="doc-title">Pillar page:<br><em>đúng từ khóa.</em></h1>
-            <p class="hero-sub">Alignment của outline 1.000–1.500 từ với Part 2, KPI 3.1 và yêu cầu SEO của Google.</p>
+            <p class="hero-sub">Alignment của outline 1.500 từ với keyword map hiện tại, KPI 3.1 và yêu cầu SEO của Google.</p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#verdict">Xem 7 lỗi alignment</a>
               <a class="btn btn-ghost" href="#outline">Xem outline chốt</a>
@@ -141,15 +112,15 @@
               <div class="ledger-step">
                 <div class="ledger-label">Input</div>
                 <div class="ledger-body">
-                  Part 2: <b>15 từ khóa</b>, pillar "mật ong", 5 cluster, intent và 3C.
-                  <small>Nguồn: bảng keyword research của nhóm.</small>
+                  Keyword map hiện tại: <b>20 từ khóa ưu tiên</b>, pillar "mật ong nguyên chất", 5 cluster.
+                  <small>Đây là bộ từ khóa của kế hoạch hiện tại, không phải list cũ.</small>
                 </div>
               </div>
               <div class="ledger-step">
                 <div class="ledger-label">Output</div>
                 <div class="ledger-body">
-                  3.2.1: <b>H1, meta, intro, 5 H2, kết bài, CTA</b>.
-                  <small>1.000–1.500 từ; 5 H2 phải khớp 5 cluster.</small>
+                  3.2.1: <b>H1, meta, intro, 5 H2, FAQ, CTA</b>.
+                  <small>1.500 từ; 5 H2 phải map 5 cluster hiện tại.</small>
                 </div>
               </div>
               <div class="ledger-step">
@@ -165,15 +136,15 @@
         </div>
 
         <div class="hero-stats" aria-label="Các con số chính">
-          <div class="hero-stat"><strong>15</strong><span>từ khóa Part 2</span></div>
+          <div class="hero-stat"><strong>20</strong><span>từ khóa ưu tiên</span></div>
           <div class="hero-stat"><strong>05</strong><span>cluster</span></div>
           <div class="hero-stat"><strong>05</strong><span>H2 trong outline</span></div>
-          <div class="hero-stat"><strong>1.270</strong><span>từ outline hiện tại</span></div>
+          <div class="hero-stat"><strong>1.500</strong><span>từ mục tiêu</span></div>
         </div>
 
         <nav class="doc-toc" aria-label="Mục lục trang">
           <a href="#input"><span>01</span>3.2.1 nhận gì, trả gì</a>
-          <a href="#part2"><span>02</span>Alignment với Part 2</a>
+          <a href="#part2"><span>02</span>Alignment với keyword map</a>
           <a href="#google"><span>03</span>Alignment với Google</a>
           <a href="#verdict"><span>04</span>7 lỗi alignment</a>
           <a href="#outline"><span>05</span>Outline chốt</a>
@@ -193,54 +164,54 @@
             <p class="kicker">01 / Đầu vào và đầu ra</p>
             <h2>3.2.1 nhận gì, <em>trả gì</em>?</h2>
           </div>
-          <p class="doc-lede">3.2.1 không phải một bài viết đứng riêng. Nó là trang trụ nối 15 từ khóa Part 2 thành một outline 1.000–1.500 từ, rồi dẫn người đọc sang 5 cluster và các trang sản phẩm.</p>
+          <p class="doc-lede">3.2.1 là trang trụ nối keyword map hiện tại thành một outline 1.500 từ, rồi dẫn người đọc sang 5 cluster và các trang sản phẩm. Đây là bản của kế hoạch hiện tại, không phải bản cũ.</p>
         </div>
 
         <div class="doc-grid-2">
           <div class="doc-card">
             <span class="tag hot">Input</span>
-            <h4>Từ Part 2</h4>
-            <p>15 từ khóa, pillar "mật ong" (volume 12.100, KD 56), 5 cluster, intent và 3C. Đây là “hợp đồng” mà 3.2.1 phải phản ánh, không được tự thêm cluster mới.</p>
+            <h4>Từ keyword map hiện tại</h4>
+            <p><strong>20 từ khóa ưu tiên</strong>, pillar <strong>"mật ong nguyên chất"</strong>, 5 cluster: nguồn gốc/phân biệt, công dụng, công nghệ/làm đẹp, bảo quản, mua/giá. B2B quà Tết là nhánh phụ.</p>
           </div>
           <div class="doc-card">
             <span class="tag cool">Output</span>
             <h4>Từ 3.2.1</h4>
-            <p>H1, meta title, meta description, intro, 5 H2, kết bài và CTA. Tổng 1.000–1.500 từ; mỗi H2 phải gắn với một cluster và một intent.</p>
+            <p>H1, meta title, meta description, intro, 5 H2, FAQ, kết bài và CTA. Tổng <strong>1.500 từ</strong>; mỗi H2 gắn với một cluster và một intent.</p>
           </div>
         </div>
 
         <div class="definition" style="margin-top:18px">
-          <p>Alignment của 3.2.1 có ba chiều: <strong>khớp Part 2</strong> (đúng từ khóa, cluster, intent, 3C), <strong>khớp Google</strong> (helpful content, E-E-A-T, on-page, CWV, AI features) và <strong>khớp KPI 3.1</strong> (CTR, impressions, Top 10, outbound, AI citation).</p>
+          <p>Alignment của 3.2.1 có ba chiều: <strong>khớp keyword map hiện tại</strong> (đúng từ khóa, cluster, intent, 3C), <strong>khớp Google</strong> (helpful content, E-E-A-T, on-page, CWV, AI features) và <strong>khớp KPI 3.1</strong> (CTR, impressions, Top 10, outbound, AI citation).</p>
           <small>Thiếu một chiều, outline chỉ là bài viết đủ chữ</small>
         </div>
 
         <div class="callout" style="margin-top:16px">
-          <h4>Điểm đang làm đúng</h4>
-          <p>5 H2 hiện tại map 1:1 với 5 cluster: tác dụng, cách dùng, chất lượng, giá/mua, quà tặng. H1 71 ký tự, meta title 52 ký tự, meta description 151 ký tự; tổng phân bổ 1.270 từ nằm trong khung 1.000–1.500. Đây là nền đúng.</p>
+          <h4>Cấu trúc đúng cần có</h4>
+          <p>1 pillar + 5 H2 map 5 cluster hiện tại; mỗi H2 có 2 H3 và tối đa 2 H4; tổng 1.500 từ; có TL;DR, FAQ, tác giả/người duyệt, nguồn, internal link và CTA. Đây là khung chuẩn để viết, không cần bê nguyên một outline cũ.</p>
         </div>
       </section>
 
       <section class="doc-section" id="part2">
         <div class="doc-head">
           <div>
-            <p class="kicker">02 / Alignment với Part 2</p>
-            <h2>5 H2 có khớp <em>5 cluster</em> không?</h2>
+            <p class="kicker">02 / Alignment với keyword map</p>
+            <h2>5 H2 phải khớp <em>5 cluster hiện tại</em></h2>
           </div>
-          <p class="doc-lede">Có, về cấu trúc. Nhưng có ba chỗ dữ liệu Part 2 đang tự mâu thuẫn, và 3.2.1 sẽ kế thừa nguyên lỗi nếu không sửa trước khi viết.</p>
+          <p class="doc-lede">Nếu 5 H2 không map đúng 5 cluster, pillar sẽ kéo sai intent hoặc tranh từ khóa với cluster. Dưới đây là bản map đúng theo kế hoạch hiện tại.</p>
         </div>
 
         <div class="table-wrap">
           <table>
-            <caption>Map 5 H2 của outline với 5 cluster Part 2</caption>
+            <caption>Map 5 H2 của 3.2.1 với 5 cluster hiện tại</caption>
             <thead>
-              <tr><th>H2 trong 3.2.1</th><th>Cluster</th><th>Từ khóa chính</th><th>Từ khóa liên quan</th><th>Intent</th><th>3C</th><th>Đánh giá</th></tr>
+              <tr><th>H2 trong 3.2.1</th><th>Cluster</th><th>Từ khóa chính</th><th>Intent</th><th>3C</th><th>Đánh giá</th></tr>
             </thead>
             <tbody>
-              <tr><td><strong>H2-1. Tác dụng của mật ong</strong></td><td>C1. Health benefits</td><td>tác dụng của mật ong</td><td>mật ong trị ho; cách pha nghệ với mật ong chữa đau dạ dày</td><td>Informational</td><td>Blog, listicle/evidence-based</td><td>Khớp cluster; claim y tế cần hạ giọng</td></tr>
-              <tr><td><strong>H2-2. Cách dùng mật ong</strong></td><td>C2. Preparation &amp; usage</td><td>cách pha mật ong</td><td>nghệ mật ong; chanh mật ong</td><td>Informational / Commercial</td><td>Blog, how-to</td><td>Khớp cluster; "nghệ mật ong" nên link sản phẩm</td></tr>
-              <tr><td><strong>H2-3. Chất lượng và nguồn gốc</strong></td><td>C3. Quality &amp; origin</td><td>mật ong nguyên chất</td><td>mật ong hoa cà phê; mật ong bạc hà</td><td>Commercial</td><td>Product/category + blog</td><td>Cần chốt URL nào sở hữu từ khóa</td></tr>
-              <tr><td><strong>H2-4. Giá và nơi mua</strong></td><td>C4. Price &amp; where to buy</td><td>mật ong giá bao nhiêu</td><td>mua mật ong; ivyhoney</td><td>Commercial / Transactional / Navigational</td><td>Product/category</td><td>Cần tách brand "ivyhoney" về homepage</td></tr>
-              <tr><td><strong>H2-5. Mật ong làm quà</strong></td><td>C5. Gifting</td><td>mật ong quà tặng</td><td>mật ong làm quà</td><td>Commercial / Transactional</td><td>Product/gift</td><td>Giá "dưới 500k" lệch với sản phẩm thật</td></tr>
+              <tr><td><strong>H2-1. Nguồn gốc &amp; phân biệt thật giả</strong></td><td>C1 Origin</td><td>cách phân biệt mật ong thật giả</td><td>Informational / Commercial</td><td>Blog, how-to + checklist</td><td>Khớp; mẹo thử tại nhà phải ghi “tham khảo”</td></tr>
+              <tr><td><strong>H2-2. Công dụng &amp; sức khỏe</strong></td><td>C2 Benefits</td><td>công dụng của mật ong</td><td>Informational</td><td>Blog, evidence-based</td><td>Khớp; claim y tế phải hạ giọng</td></tr>
+              <tr><td><strong>H2-3. Công nghệ &amp; làm đẹp</strong></td><td>C3 Tech &amp; beauty</td><td>mật ong collagen</td><td>Commercial</td><td>Blog + product page</td><td>Khớp; link Nano Curcumin/Collagen</td></tr>
+              <tr><td><strong>H2-4. Bảo quản &amp; sử dụng</strong></td><td>C4 Storage</td><td>bảo quản mật ong</td><td>Informational</td><td>Blog, how-to</td><td>Khớp; thêm liều lượng/pha</td></tr>
+              <tr><td><strong>H2-5. Mua &amp; giá</strong></td><td>C5 Price</td><td>mật ong nguyên chất giá bao nhiêu</td><td>Commercial / Transactional</td><td>Category/price page + blog</td><td>Khớp; pillar chỉ tóm tắt, link category</td></tr>
             </tbody>
           </table>
         </div>
@@ -248,35 +219,35 @@
         <div class="doc-grid-3" style="margin-top:18px">
           <div class="doc-card">
             <span class="tag hot">Lỗi 1</span>
-            <h4>Danh sách 15 KW không nhất quán</h4>
-            <p>Bảng 1 có <strong>"Mật ong uy tín"</strong>, nhưng bảng cluster/intent/3C lại có <strong>"mật ong quà tặng"</strong>. Câu "mọi từ khóa xuất hiện đúng một lần" vì vậy không đúng. Sửa: thay "Mật ong uy tín" bằng "mật ong quà tặng" trong bảng 1, hoặc thêm nó vào C3/C4 và nâng thành 16 KW.</p>
+            <h4>Pillar tranh URL với trang bán</h4>
+            <p>“Mật ong nguyên chất” vừa là pillar vừa là trang product/category. Nếu cả hai cùng target, chúng sẽ cannibalize. Sửa: pillar sở hữu truy vấn thông tin; product/category sở hữu truy vấn mua; H2-5 chỉ tóm tắt và link.</p>
           </div>
           <div class="doc-card">
             <span class="tag hot">Lỗi 2</span>
-            <h4>Một KW gán nhiều loại trang</h4>
-            <p>"mật ong" đang gán Blog + Product + Category; "nghệ mật ong" gán Blog + Product; "hoa cà phê" gán Product + Category + Blog. Đây là nguy cơ cannibalization. Sửa: mỗi KW một URL chính; pillar là blog hub, trang sản phẩm/category sở hữu truy vấn mua.</p>
+            <h4>B2B quà Tết đang bị nhét vào pillar</h4>
+            <p>Quà Tết doanh nghiệp là nhánh phụ, không phải cluster lõi. Đừng làm H2-6; dùng box CTA cuối H2-5 hoặc link sang landing B2B riêng.</p>
           </div>
           <div class="doc-card">
             <span class="tag hot">Lỗi 3</span>
-            <h4>Brand keyword nằm trong C4</h4>
-            <p>"ivyhoney" là navigational, nên về homepage. H2-4 chỉ nên nhắc và link về homepage, không cố xếp hạng cho tên thương hiệu. Nếu không, pillar và homepage tranh nhau.</p>
+            <h4>Brand keyword chưa có chủ</h4>
+            <p>“ivyhoney” là navigational, nên về homepage. Pillar chỉ nhắc và link về homepage, không target brand trong H2.</p>
           </div>
         </div>
 
         <div class="table-wrap" style="margin-top:18px">
           <table>
-            <caption>Đề xuất URL sở hữu từ khóa, để 3.2.1 không tranh với trang khác</caption>
+            <caption>URL sở hữu từ khóa, để pillar không tranh với trang khác</caption>
             <thead><tr><th>Từ khóa</th><th>URL chính</th><th>Vai trò của 3.2.1</th><th>Ghi chú</th></tr></thead>
             <tbody>
-              <tr><td><strong>mật ong</strong></td><td>/mat-ong-la-gi (pillar)</td><td>Trang trụ, tổng quan</td><td>H1 trả lời "mật ong là gì"</td></tr>
-              <tr><td>tác dụng của mật ong</td><td>Cluster C1</td><td>H2-1 tóm tắt, link sang cluster</td><td>Cluster viết sâu, có nguồn</td></tr>
-              <tr><td>cách pha mật ong</td><td>Cluster C2</td><td>H2-2 tóm tắt, link sang cluster</td><td>Link sản phẩm Nano Curcumin</td></tr>
-              <tr><td>mật ong nguyên chất</td><td>Product/category C3</td><td>H2-3 hướng dẫn nhận biết, link sản phẩm</td><td>Không dùng H2 trùng tên trang bán</td></tr>
-              <tr><td>mật ong giá bao nhiêu</td><td>Category/price page</td><td>H2-4 bảng giá tham khảo, link category</td><td>Giá theo dung tích, không chỉ "1 lít"</td></tr>
-              <tr><td>mua mật ong</td><td>Product/category</td><td>H2-4 CTA, link Shopee/category</td><td>CTA có UTM</td></tr>
-              <tr><td>ivyhoney</td><td>Homepage</td><td>H2-4 nhắc brand, link homepage</td><td>Không target brand trong H2</td></tr>
-              <tr><td>mật ong quà tặng</td><td>Gift product page</td><td>H2-5 gift guide, link gift set</td><td>Giá thật 569k–789k</td></tr>
-              <tr><td>mật ong làm quà</td><td>Gift/B2B page</td><td>H2-5 link B2B form</td><td>B2B: MOQ, chiết khấu 5–10%</td></tr>
+              <tr><td><strong>mật ong nguyên chất</strong></td><td>/mat-ong-nguyen-chat (pillar)</td><td>Trang trụ, tổng quan</td><td>H1 trả lời “mật ong nguyên chất là gì”</td></tr>
+              <tr><td>cách phân biệt mật ong thật giả</td><td>Cluster C1</td><td>H2-1 tóm tắt, link</td><td>Cluster viết sâu, có checklist</td></tr>
+              <tr><td>công dụng của mật ong</td><td>Cluster C2</td><td>H2-2 tóm tắt, link</td><td>Bằng chứng + disclaimer</td></tr>
+              <tr><td>mật ong collagen</td><td>Cluster C3 / product</td><td>H2-3 tóm tắt, link</td><td>Link Nano Curcumin/Collagen</td></tr>
+              <tr><td>bảo quản mật ong</td><td>Cluster C4</td><td>H2-4 tóm tắt, link</td><td>Nhiệt độ, kết tinh, hạn dùng</td></tr>
+              <tr><td>mật ong nguyên chất giá bao nhiêu</td><td>Category/price page</td><td>H2-5 bảng giá tham khảo</td><td>Giá theo dung tích</td></tr>
+              <tr><td>mua mật ong</td><td>Product/category</td><td>H2-5 CTA</td><td>CTA có UTM</td></tr>
+              <tr><td>ivyhoney</td><td>Homepage</td><td>H2-5 nhắc brand, link</td><td>Không target brand trong H2</td></tr>
+              <tr><td>quà tết doanh nghiệp mật ong</td><td>/qua-tang-doanh-nghiep</td><td>Box CTA cuối H2-5</td><td>B2B, MOQ/chiết khấu</td></tr>
             </tbody>
           </table>
         </div>
@@ -296,21 +267,21 @@
             <caption>8 yêu cầu SEO của Google áp vào outline 3.2.1</caption>
             <thead><tr><th>Yêu cầu</th><th>Outline hiện tại</th><th>Đánh giá và cách sửa</th></tr></thead>
             <tbody>
-              <tr><td><strong>Helpful, people-first content</strong></td><td>Có 5 H2 đúng nhu cầu, nhưng nội dung còn chung chung; nhiều H4 chỉ là tên mục.</td><td>Thêm dữ liệu first-hand của Ivy: vùng nuôi, quy trình, chứng nhận, kiểm nghiệm, sổ tay sản phẩm. Đừng chỉ tóm tắt kiến thức phổ thông.</td></tr>
-              <tr><td><strong>E-E-A-T và YMYL</strong></td><td>Có chữ "góc nhìn chuyên gia" nhưng không có tác giả, người duyệt, nguồn, ngày cập nhật.</td><td>Thêm box tác giả + chuyên môn, người duyệt y khoa, nguồn tham khảo, disclaimer, ngày cập nhật. Chủ đề sức khỏe bị chấm chặt.</td></tr>
-              <tr><td><strong>Search intent</strong></td><td>H2-1 và H2-2 đều nói về "dùng thế nào", dễ trùng ý.</td><td>H2-1 chỉ nói tác dụng; H2-2 chỉ nói cách dùng/liều lượng. Tách rõ để không cannibalize.</td></tr>
-              <tr><td><strong>On-page cơ bản</strong></td><td>H1 71 ký tự, meta title 52, meta description 151: đạt. Nhưng chưa có URL, canonical, ALT, internal link.</td><td>Thêm URL `/mat-ong-la-gi`, canonical, ALT cho ảnh, internal link 2 chiều, breadcrumb.</td></tr>
-              <tr><td><strong>Structured data</strong></td><td>Chưa có schema; chưa có FAQ.</td><td>Article, BreadcrumbList, FAQPage, Organization. Google nói schema không bắt buộc cho AI features, nhưng giúp rich results; đừng lạm dụng.</td></tr>
-              <tr><td><strong>Page experience / CWV</strong></td><td>Chưa có target CWV cho pillar; hiện PSI mobile 63, LCP 4,4s, CLS 0,293.</td><td>Đưa pillar vào lộ trình CWV: LCP &lt;2,5s, INP &lt;200ms, CLS &lt;0,1. Ảnh hero phải nhẹ, có width/height.</td></tr>
+              <tr><td><strong>Helpful, people-first content</strong></td><td>Có 5 H2 đúng nhu cầu, nhưng nội dung còn chung.</td><td>Thêm dữ liệu first-hand của Ivy: vùng nuôi, quy trình, chứng nhận, kiểm nghiệm, sổ tay sản phẩm. Không chỉ tóm tắt kiến thức phổ thông.</td></tr>
+              <tr><td><strong>E-E-A-T và YMYL</strong></td><td>Chưa có tác giả, người duyệt, nguồn, ngày cập nhật.</td><td>Thêm box tác giả + chuyên môn, người duyệt y khoa, nguồn, disclaimer, ngày cập nhật. Chủ đề sức khỏe bị chấm chặt.</td></tr>
+              <tr><td><strong>Search intent</strong></td><td>H2-2 công dụng dễ trùng với H2-4 sử dụng.</td><td>H2-2 chỉ nói công dụng/lợi ích; H2-4 chỉ nói bảo quản/cách dùng. Tách rõ để không cannibalize.</td></tr>
+              <tr><td><strong>On-page cơ bản</strong></td><td>Chưa có URL, canonical, ALT, internal link.</td><td>Thêm URL /mat-ong-nguyen-chat, canonical, ALT, internal link 2 chiều, breadcrumb.</td></tr>
+              <tr><td><strong>Structured data</strong></td><td>Chưa có schema, chưa có FAQ.</td><td>Article, BreadcrumbList, FAQPage, Organization. Google nói schema không bắt buộc cho AI features, nhưng giúp rich results; đừng lạm dụng.</td></tr>
+              <tr><td><strong>Page experience / CWV</strong></td><td>Chưa có target CWV cho pillar; hiện PSI mobile 63, LCP 4,4s, CLS 0,293.</td><td>Đưa pillar vào lộ trình CWV: LCP &lt;2,5s, INP &lt;200ms, CLS &lt;0,1. Ảnh hero nhẹ, có width/height.</td></tr>
               <tr><td><strong>AI features / GEO</strong></td><td>Cấu trúc H2 rõ, nhưng thiếu TL;DR, FAQ, nguồn, dữ liệu độc quyền.</td><td>Thêm TL;DR 3 dòng, FAQ 6 câu, số liệu có nguồn, ảnh/video. Google nói SEO cơ bản vẫn là nền; không cần llms.txt cho Google Search.</td></tr>
-              <tr><td><strong>Technical / indexing</strong></td><td>Chưa nói pillar có được index, snippet-eligible, robots không chặn.</td><td>Kiểm robots, sitemap, index, snippet; bật hiển thị AI features trong Search Console; đo AI performance report.</td></tr>
+              <tr><td><strong>Technical / indexing</strong></td><td>Chưa nói index, snippet, robots.</td><td>Kiểm robots, sitemap, index, snippet; bật hiển thị AI features trong Search Console; đo AI performance report.</td></tr>
             </tbody>
           </table>
         </div>
 
         <div class="callout ok" style="margin-top:16px">
           <h4>Điểm mạnh cần giữ</h4>
-          <p>H1 trả lời trực tiếp "mật ong là gì"; meta title/description đúng độ dài; 5 H2 đi từ informational đến transactional; có phân bổ từ và CTA cuối bài. Đây là khung tốt để sửa, không cần viết lại từ đầu.</p>
+          <p>5 H2 đi từ informational đến transactional; có phân bổ từ và CTA cuối bài; có thể dùng làm hub cho 5 cluster. Đây là khung tốt để viết, không cần bê nguyên một outline cũ.</p>
         </div>
       </section>
 
@@ -326,31 +297,31 @@
         <div class="reasons">
           <div class="reason">
             <div class="reason-num">01</div>
-            <div><h4>Claim y tế quá mạnh</h4><p>"Mật ong trị ho", "mật ong nghệ trị đau dạ dày", "chữa ho", "chữa đau dạ dày" là claim điều trị. Đổi thành "hỗ trợ giảm ho", "hỗ trợ dạ dày", "có thể giúp", "không thay thế thuốc". Thêm cảnh báo không dùng cho trẻ dưới 12 tháng và disclaimer ở đầu/cuối bài.</p></div>
+            <div><h4>Pillar tranh URL với trang bán</h4><p>“Mật ong nguyên chất” là pillar nhưng cũng có thể là trang product/category. Mỗi từ khóa chỉ một URL chính; pillar sở hữu truy vấn thông tin, trang bán sở hữu truy vấn mua. H2-5 chỉ tóm tắt và link.</p></div>
           </div>
           <div class="reason">
             <div class="reason-num">02</div>
-            <div><h4>5 cách thử mật ong tại nhà thiếu caveat</h4><p>Thử nước, khăn giấy, cọng hành, lòng đỏ trứng, ngăn đá là mẹo dân gian, không kết luận được mật ong nguyên chất. Ghi rõ "chỉ tham khảo"; chuẩn cuối cùng là kiểm nghiệm/chứng nhận. Nếu không, bài mất E-E-A-T.</p></div>
+            <div><h4>Claim y tế quá mạnh</h4><p>“Trị ho”, “trị đau dạ dày”, “chữa bệnh” là claim điều trị. Đổi thành “hỗ trợ giảm ho”, “hỗ trợ dạ dày”, “có thể giúp”, “không thay thế thuốc”. Thêm cảnh báo trẻ dưới 12 tháng và disclaimer.</p></div>
           </div>
           <div class="reason">
             <div class="reason-num">03</div>
-            <div><h4>"Mật ong nuôi pha đường" đá vào chính brand</h4><p>Ivy Honey bán mật ong nuôi. Đừng đặt "mật ong nuôi" đối lập với "nguyên chất". Đổi thành "mật ong nguyên chất" vs "mật ong pha tạp/pha đường", và giải thích "nuôi" không phải là kém chất lượng.</p></div>
+            <div><h4>Mẹo thử mật ong tại nhà thiếu caveat</h4><p>Thử nước, khăn giấy, cọng hành, lòng đỏ trứng, ngăn đá là mẹo dân gian, không kết luận được nguyên chất. Ghi rõ “chỉ tham khảo”; chuẩn cuối cùng là kiểm nghiệm/chứng nhận.</p></div>
           </div>
           <div class="reason">
             <div class="reason-num">04</div>
-            <div><h4>Giá quà tặng lệch với sản phẩm thật</h4><p>3C ghi "10 set quà Tết 2026 dưới 500k", nhưng Part 1 ghi set quà 569k–789k. Sửa thành "set quà từ 569k, tùy ngân sách" hoặc "dưới 800k"; thêm B2B chiết khấu 5–10% và MOQ nếu có.</p></div>
+            <div><h4>“Mật ong nuôi pha đường” đá vào chính brand</h4><p>Ivy bán mật ong nuôi. Đừng đặt “mật ong nuôi” đối lập với “nguyên chất”. Đổi thành “mật ong nguyên chất” vs “mật ong pha tạp/pha đường”; giải thích “nuôi” không phải kém chất lượng.</p></div>
           </div>
           <div class="reason">
             <div class="reason-num">05</div>
-            <div><h4>Word budget không đủ cho 21 H4</h4><p>1.270 từ / 21 H4 ≈ 60 từ mỗi H4, quá mỏng để thuyết phục. Giảm còn 10–12 H4 hoặc phân bổ lại: Intro 150, H2-1 250, H2-2 200, H2-3 300, H2-4 300, H2-5 200, kết 100 = 1.500 từ.</p></div>
+            <div><h4>Giá và quà tặng lệch sản phẩm thật</h4><p>Giá phải theo dung tích 98g–1400g; quà Tết thực tế 569k–789k, không phải “dưới 500k”. B2B cần MOQ/chiết khấu 5–10% nếu có; không hứa “in logo” khi chưa xác nhận.</p></div>
           </div>
           <div class="reason">
             <div class="reason-num">06</div>
-            <div><h4>Thiếu bộ tín hiệu E-E-A-T và AI</h4><p>Chưa có TL;DR, FAQ, tác giả/người duyệt, nguồn, ngày cập nhật, schema, internal link, ALT. Đây là những thứ giúp bài được trích và được tin, không phải trang trí.</p></div>
+            <div><h4>Word budget dễ bị nhồi H4</h4><p>1.500 từ không đủ cho quá nhiều H4. Giới hạn 2 H3 mỗi H2 và tối đa 2 H4 mỗi H3; mỗi H4 cần 100–150 từ mới đủ sâu. Bỏ H4 nào chỉ để “đủ mục”.</p></div>
           </div>
           <div class="reason">
             <div class="reason-num">07</div>
-            <div><h4>Brand keyword "ivyhoney" chưa có chủ</h4><p>Homepage nên sở hữu "ivyhoney"; H2-4 chỉ nhắc và link về homepage. Nếu pillar cũng target brand, hai URL sẽ tranh nhau.</p></div>
+            <div><h4>Thiếu bộ tín hiệu E-E-A-T/AI và brand</h4><p>Thêm TL;DR, FAQ, tác giả/người duyệt, nguồn, ngày cập nhật, schema, internal link, ALT. Brand “ivyhoney” về homepage; B2B quà Tết là CTA phụ, không phải H2 lõi.</p></div>
           </div>
         </div>
       </section>
@@ -361,7 +332,7 @@
             <p class="kicker">05 / Outline chốt</p>
             <h2>Bản outline <em>đã align</em></h2>
           </div>
-          <p class="doc-lede">Giữ 5 H2, giảm H4, tăng phần commercial, thêm TL;DR/FAQ/author. Tổng 1.500 từ, vẫn trong khung 1.000–1.500.</p>
+          <p class="doc-lede">Giữ 5 H2 theo 5 cluster hiện tại, giới hạn H3/H4, tăng phần commercial, thêm TL;DR/FAQ/author. Tổng 1.500 từ.</p>
         </div>
 
         <div class="table-wrap">
@@ -369,15 +340,15 @@
             <caption>Phân bổ từ và nhiệm vụ từng phần</caption>
             <thead><tr><th>Phần</th><th>Nội dung chốt</th><th>Từ</th><th>Từ khóa / cluster</th><th>Internal link / CTA</th></tr></thead>
             <tbody>
-              <tr><td><strong>TL;DR</strong></td><td>3 dòng: mật ong là gì, 3 điều cần biết, 1 cảnh báo an toàn.</td><td class="num">60</td><td>mật ong</td><td>Link xuống H2-3 và H2-4</td></tr>
-              <tr><td><strong>Intro</strong></td><td>Vấn đề dùng sai/mua pha đường; bản chất mật ong; hứa 5 chủ đề.</td><td class="num">150</td><td>mật ong</td><td>Không CTA sớm</td></tr>
-              <tr><td><strong>H2-1. Tác dụng</strong></td><td>Bằng chứng vs truyền miệng; lợi ích; cảnh báo; không thay thế thuốc.</td><td class="num">250</td><td>tác dụng của mật ong; mật ong trị ho</td><td>Link cluster C1</td></tr>
-              <tr><td><strong>H2-2. Cách dùng</strong></td><td>Liều lượng, tỷ lệ, nước ấm, chanh, nghệ; ai không nên dùng.</td><td class="num">200</td><td>cách pha mật ong; nghệ mật ong</td><td>Link C2 + Nano Curcumin</td></tr>
-              <tr><td><strong>H2-3. Chất lượng</strong></td><td>Dấu hiệu nguyên chất; kiểm nghiệm; mẹo dân gian chỉ tham khảo; loại hoa.</td><td class="num">300</td><td>mật ong nguyên chất; hoa cà phê; bạc hà</td><td>Link C3 + product/category</td></tr>
-              <tr><td><strong>H2-4. Giá &amp; mua</strong></td><td>Bảng giá theo dung tích; vì sao chênh; nơi mua; brand mention.</td><td class="num">300</td><td>mật ong giá bao nhiêu; mua mật ong; ivyhoney</td><td>Link category/Shopee; CTA UTM</td></tr>
-              <tr><td><strong>H2-5. Quà tặng</strong></td><td>Set quà theo ngân sách 569k–789k; B2C/B2B; MOQ/chiết khấu.</td><td class="num">200</td><td>mật ong quà tặng; mật ong làm quà</td><td>Link gift/B2B form</td></tr>
-              <tr><td><strong>FAQ</strong></td><td>6 câu: trẻ dưới 1 tuổi, người tiểu đường, liều lượng, thật giả, bảo quản, giá.</td><td class="num">120</td><td>long-tail</td><td>Schema FAQPage</td></tr>
-              <tr><td><strong>Kết + CTA</strong></td><td>Chốt 3 điều; CTA sản phẩm/Shopee; link bài liên quan.</td><td class="num">100</td><td>mật ong</td><td>CTA UTM + internal link</td></tr>
+              <tr><td><strong>TL;DR</strong></td><td>3 dòng: mật ong nguyên chất là gì, 3 điều cần biết, 1 cảnh báo an toàn.</td><td class="num">50</td><td>mật ong nguyên chất</td><td>Link H2-1/H2-5</td></tr>
+              <tr><td><strong>Intro</strong></td><td>Vấn đề mật ong pha tạp; bản chất; hứa 5 chủ đề.</td><td class="num">150</td><td>mật ong nguyên chất</td><td>Không CTA sớm</td></tr>
+              <tr><td><strong>H2-1. Nguồn gốc &amp; phân biệt</strong></td><td>Dấu hiệu nguyên chất; quy trình; chứng nhận; 5 mẹo thử chỉ tham khảo.</td><td class="num">300</td><td>cách phân biệt mật ong thật giả</td><td>Link C1</td></tr>
+              <tr><td><strong>H2-2. Công dụng &amp; sức khỏe</strong></td><td>Bằng chứng vs truyền miệng; lợi ích; liều dùng; ai không nên dùng.</td><td class="num">250</td><td>công dụng của mật ong</td><td>Link C2</td></tr>
+              <tr><td><strong>H2-3. Công nghệ &amp; làm đẹp</strong></td><td>Nano Curcumin/Collagen; hấp thu; da/tóc; cách dùng.</td><td class="num">200</td><td>mật ong collagen</td><td>Link C3 + product</td></tr>
+              <tr><td><strong>H2-4. Bảo quản &amp; sử dụng</strong></td><td>Nhiệt độ, ánh sáng, kết tinh, hạn dùng; tỷ lệ pha; sai lầm.</td><td class="num">200</td><td>bảo quản mật ong</td><td>Link C4</td></tr>
+              <tr><td><strong>H2-5. Mua &amp; giá</strong></td><td>Bảng giá theo dung tích; vì sao chênh; nơi mua; brand mention; CTA B2B.</td><td class="num">250</td><td>giá bao nhiêu; mua; ivyhoney</td><td>Category/Shopee; B2B CTA</td></tr>
+              <tr><td><strong>FAQ</strong></td><td>6 câu: trẻ dưới 1 tuổi, tiểu đường, liều lượng, thật giả, bảo quản, giá.</td><td class="num">80</td><td>long-tail</td><td>Schema FAQPage</td></tr>
+              <tr><td><strong>Kết + CTA</strong></td><td>Chốt 3 điều; CTA sản phẩm/Shopee; link bài liên quan.</td><td class="num">50</td><td>mật ong nguyên chất</td><td>CTA UTM + internal link</td></tr>
             </tbody>
           </table>
         </div>
@@ -386,21 +357,21 @@
           <div class="doc-card">
             <span class="tag cool">Metadata</span>
             <h4>H1, meta, URL</h4>
-            <p><strong>H1:</strong> Mật ong là gì? Tác dụng, cách dùng và cách chọn mật ong nguyên chất. (71 ký tự)<br>
-            <strong>Meta title:</strong> Mật ong: Tác dụng, cách dùng và cách chọn mua chuẩn. (52)<br>
-            <strong>Meta description:</strong> 151 ký tự, giữ nguyên bản hiện tại.<br>
-            <strong>URL:</strong> /mat-ong-la-gi · <strong>Canonical:</strong> self.</p>
+            <p><strong>H1:</strong> Mật ong nguyên chất là gì? Cách chọn, bảo quản và sử dụng đúng.<br>
+            <strong>Meta title:</strong> Mật ong nguyên chất: Cách chọn, bảo quản, sử dụng.<br>
+            <strong>Meta description:</strong> 150–155 ký tự, nêu 4 ý chính.<br>
+            <strong>URL:</strong> /mat-ong-nguyen-chat · <strong>Canonical:</strong> self.</p>
           </div>
           <div class="doc-card">
             <span class="tag cool">E-E-A-T</span>
             <h4>Bộ tín hiệu phải có</h4>
-            <p>Box tác giả + chuyên môn; người duyệt y khoa; nguồn (WHO, NIH, Bộ Y tế, nghiên cứu); ngày cập nhật; disclaimer; ảnh có ALT; video ngắn nếu có; box "bài viết có thể chứa affiliate link" nếu cần.</p>
+            <p>Box tác giả + chuyên môn; người duyệt y khoa; nguồn (WHO, NIH, Bộ Y tế, nghiên cứu); ngày cập nhật; disclaimer; ảnh có ALT; video ngắn nếu có; box “bài viết có thể chứa affiliate link” nếu cần.</p>
           </div>
         </div>
 
         <div class="callout warn" style="margin-top:16px">
           <h4>Về target của pillar keyword</h4>
-          <p>"mật ong" có volume 12.100 nhưng KD 56; Tracybee có 148 từ khóa Top 10. Trong 6 tháng, pillar nên target <strong>Top 20</strong> cho "mật ong" và <strong>Top 10</strong> cho các H2 long-tail; đặt Top 10 cho head term ngay từ đầu là thiếu thực tế. Ghi rõ trong 3.2.1 để không mâu thuẫn với KPI 3.1.</p>
+          <p>Pillar keyword lấy theo keyword map hiện tại: <strong>“mật ong nguyên chất”</strong>. Trong 6 tháng, target <strong>Top 10</strong> cho pillar và <strong>Top 10</strong> cho các H2 long-tail; không hứa Top 3 cho head term khi chưa có baseline. Ghi rõ trong 3.2.1 để không mâu thuẫn với KPI 3.1.</p>
         </div>
       </section>
 
@@ -418,13 +389,13 @@
             <caption>Nối 3.2.1 với bộ KPI 3.1</caption>
             <thead><tr><th>KPI 3.1</th><th>3.2.1 đóng góp thế nào</th><th>Cách đo</th></tr></thead>
             <tbody>
-              <tr><td><strong>Top 10 / Top 3</strong></td><td>Pillar target Top 20 cho "mật ong"; các H2 long-tail target Top 10.</td><td>GSC query + Semrush rank tracking</td></tr>
+              <tr><td><strong>Top 10 / Top 3</strong></td><td>Pillar target Top 10; các H2 long-tail target Top 10.</td><td>GSC query + Semrush rank tracking</td></tr>
               <tr><td><strong>AI Overviews 8/32</strong></td><td>TL;DR, FAQ, nguồn, author giúp được trích.</td><td>GSC AI performance report + kiểm tra thủ công</td></tr>
               <tr><td><strong>CTR 2,5%</strong></td><td>Meta title/description và H1 quyết định CTR.</td><td>GSC CTR theo trang và query</td></tr>
               <tr><td><strong>Impressions +35%</strong></td><td>Pillar phủ truy vấn rộng; cluster phủ long-tail.</td><td>GSC impressions</td></tr>
               <tr><td><strong>Engagement 65% / 1:30</strong></td><td>Cấu trúc H2/H3, ảnh, internal link giữ người đọc.</td><td>GA4 engagement, avg time</td></tr>
-              <tr><td><strong>Outbound 150 / organic 45</strong></td><td>CTA sau H2-3, H2-4 và cuối bài; UTM.</td><td>GA4 outbound_shopee/tiktok</td></tr>
-              <tr><td><strong>B2B 5 lead</strong></td><td>H2-5 dẫn sang B2B landing/form.</td><td>GA4 + CRM/Form</td></tr>
+              <tr><td><strong>Outbound 150 / organic 45</strong></td><td>CTA sau H2-3, H2-5 và cuối bài; UTM.</td><td>GA4 outbound_shopee/tiktok</td></tr>
+              <tr><td><strong>B2B 5 lead</strong></td><td>Box CTA cuối H2-5 dẫn sang B2B landing/form.</td><td>GA4 + CRM/Form</td></tr>
               <tr><td><strong>AI citation</strong></td><td>Nội dung unique + số liệu + FAQ dễ trích.</td><td>Search Console AI + kiểm tra thủ công</td></tr>
             </tbody>
           </table>
@@ -441,20 +412,20 @@
         </div>
 
         <div class="checklist" id="checklist">
-          <label class="check-item"><input type="checkbox" data-check="1"><span>15 từ khóa Part 2 nhất quán: không còn "Mật ong uy tín" vs "mật ong quà tặng".</span></label>
-          <label class="check-item"><input type="checkbox" data-check="2"><span>Mỗi từ khóa có một URL chính; không còn 3C gán 3 loại trang cho cùng KW.</span></label>
-          <label class="check-item"><input type="checkbox" data-check="3"><span>5 H2 map 1:1 với 5 cluster; không thêm/bớt cluster.</span></label>
-          <label class="check-item"><input type="checkbox" data-check="4"><span>H1 71 ký tự, meta title ≤60, meta description 150–155; URL/canonical rõ.</span></label>
-          <label class="check-item"><input type="checkbox" data-check="5"><span>Intro 150–200 từ, nêu vấn đề, bản chất, 5 chủ đề.</span></label>
-          <label class="check-item"><input type="checkbox" data-check="6"><span>H2-1 chỉ nói tác dụng; H2-2 chỉ nói cách dùng, không trùng ý.</span></label>
-          <label class="check-item"><input type="checkbox" data-check="7"><span>Claim y tế đã hạ giọng; có disclaimer và cảnh báo trẻ dưới 12 tháng.</span></label>
-          <label class="check-item"><input type="checkbox" data-check="8"><span>5 cách thử tại nhà được ghi là "tham khảo", không phải kết luận.</span></label>
-          <label class="check-item"><input type="checkbox" data-check="9"><span>"Mật ong nuôi pha đường" đã sửa thành "mật ong pha tạp/pha đường".</span></label>
-          <label class="check-item"><input type="checkbox" data-check="10"><span>Giá quà tặng khớp 569k–789k; có B2B MOQ/chiết khấu nếu có.</span></label>
-          <label class="check-item"><input type="checkbox" data-check="11"><span>Tổng 1.500 từ; không quá 12 H4; mỗi H4 đủ 100–150 từ.</span></label>
-          <label class="check-item"><input type="checkbox" data-check="12"><span>Có TL;DR, FAQ 6 câu, tác giả/người duyệt, nguồn, ngày cập nhật.</span></label>
-          <label class="check-item"><input type="checkbox" data-check="13"><span>Internal link: 5 cluster + product/category + homepage; ảnh có ALT.</span></label>
-          <label class="check-item"><input type="checkbox" data-check="14"><span>Schema Article/Breadcrumb/FAQPage/Organization; test Rich Results; CTA có UTM.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="1"><span>5 H2 map 1:1 với 5 cluster hiện tại: nguồn gốc, công dụng, công nghệ, bảo quản, mua/giá.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="2"><span>Mỗi từ khóa có một URL chính; pillar không tranh với product/category.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="3"><span>H1/meta title/meta description/URL/canonical rõ; H1 trả lời “mật ong nguyên chất là gì”.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="4"><span>Intro 150 từ, nêu vấn đề, bản chất, 5 chủ đề.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="5"><span>H2-2 công dụng và H2-4 bảo quản không trùng ý.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="6"><span>Claim y tế đã hạ giọng; có disclaimer và cảnh báo trẻ dưới 12 tháng.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="7"><span>Mẹo thử mật ong tại nhà được ghi là “tham khảo”, không phải kết luận.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="8"><span>“Mật ong nuôi pha đường” đã sửa thành “mật ong pha tạp/pha đường”.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="9"><span>Giá theo dung tích; quà Tết 569k–789k; B2B có MOQ/chiết khấu nếu có.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="10"><span>Tổng 1.500 từ; tối đa 2 H3 mỗi H2 và 2 H4 mỗi H3; không nhồi H4.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="11"><span>Có TL;DR, FAQ 6 câu, tác giả/người duyệt, nguồn, ngày cập nhật.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="12"><span>Internal link: 5 cluster + product/category + homepage; ảnh có ALT.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="13"><span>Schema Article/Breadcrumb/FAQPage/Organization; test Rich Results; CWV đạt ngưỡng.</span></label>
+          <label class="check-item"><input type="checkbox" data-check="14"><span>CTA có UTM; B2B CTA link đúng landing; đo outbound và lead.</span></label>
         </div>
         <div class="check-progress">
           <span id="check-count" aria-live="polite">0 / 14</span>
@@ -469,15 +440,15 @@
             <p class="kicker">08 / Nguồn</p>
             <h2>Nguồn đã dùng</h2>
           </div>
-          <p class="doc-lede">Tài liệu nhóm + hướng dẫn chính thức của Google. Các kết luận về E-E-A-T, AI features, structured data và CWV đều bám các nguồn này.</p>
+          <p class="doc-lede">Keyword map hiện tại + kế hoạch 3.2 hiện tại + hướng dẫn chính thức của Google. Các kết luận về E-E-A-T, AI features, structured data và CWV đều bám các nguồn này.</p>
         </div>
         <div class="doc-grid-2">
           <div class="doc-card">
             <h4>Tài liệu nhóm</h4>
             <p class="doc-source">
-              Part 2 keyword research: 15 KW, cluster, intent, 3C.<br>
-              Part 3 pillar outline: H1, meta, intro, 5 H2, CTA.<br>
-              Part 1/2: giá sản phẩm, baseline, PSI, backlink, review.
+              Keyword map hiện tại: 20 từ khóa ưu tiên, 5 cluster.<br>
+              Kế hoạch 3.2: pillar, cluster, internal link, CTA.<br>
+              Part 2: baseline, PSI, backlink, review.
             </p>
           </div>
           <div class="doc-card">
@@ -504,12 +475,12 @@
           <div class="doc-card">
             <span class="tag hot">1</span>
             <h4>Chốt URL ownership</h4>
-            <p>Pillar blog sở hữu "mật ong"; product/category sở hữu "mật ong nguyên chất", "mua mật ong"; homepage sở hữu "ivyhoney". H2 chỉ tóm tắt và link, không tranh truy vấn.</p>
+            <p>Pillar sở hữu “mật ong nguyên chất”; cluster sở hữu 5 nhánh; product/category sở hữu “mua mật ong”; homepage sở hữu “ivyhoney”. H2 chỉ tóm tắt và link.</p>
           </div>
           <div class="doc-card">
             <span class="tag hot">2</span>
             <h4>Sửa claim và giá</h4>
-            <p>Hạ claim y tế, thêm disclaimer; sửa "mật ong nuôi pha đường"; sửa giá quà "dưới 500k" thành 569k–789k. Đây là các lỗi dễ bị hỏi nhất.</p>
+            <p>Hạ claim y tế, thêm disclaimer; sửa “mật ong nuôi pha đường”; giá theo dung tích; quà Tết 569k–789k. Đây là các lỗi dễ bị hỏi nhất.</p>
           </div>
           <div class="doc-card">
             <span class="tag hot">3</span>

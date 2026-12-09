@@ -41,37 +41,36 @@ Mỗi mục phải **align** ba chiều: khớp Part 2 (đúng vấn đề, đú
 
 ## 2. 3.2.1 — Pillar page: một trang giữ cả chủ đề
 
-Pillar là trang trung tâm cho từ khóa **“mật ong”**, khoảng **1.500 từ**, với **5 H2 tương ứng 5 cluster**:
+Pillar là trang trung tâm cho từ khóa **“mật ong nguyên chất”**, khoảng **1.500 từ**, với **5 H2 tương ứng 5 cluster hiện tại**:
 
 | H2 | Cluster | Intent | Vai trò |
 |---|---|---|---|
-| Tác dụng của mật ong | C1 Health | Informational | Lợi ích, bằng chứng, cảnh báo |
-| Cách dùng, pha mật ong | C2 Preparation | Informational | Liều lượng, tỷ lệ, ai không nên dùng |
-| Chất lượng, nguồn gốc | C3 Quality | Commercial | Cách nhận biết, kiểm nghiệm, loại hoa |
-| Giá và nơi mua | C4 Price | Commercial / Transactional | Bảng giá, nơi mua, brand mention |
-| Mật ong làm quà | C5 Gifting | Commercial / Transactional | Set quà, B2C và B2B |
+| Nguồn gốc & phân biệt thật giả | C1 Origin | Informational / Commercial | Dấu hiệu nguyên chất, quy trình, chứng nhận |
+| Công dụng & sức khỏe | C2 Benefits | Informational | Lợi ích, bằng chứng, liều dùng, cảnh báo |
+| Công nghệ & làm đẹp | C3 Tech & beauty | Commercial | Nano Curcumin/Collagen, hấp thu, da/tóc |
+| Bảo quản & sử dụng | C4 Storage | Informational | Nhiệt độ, kết tinh, hạn dùng, cách pha |
+| Mua & giá | C5 Price | Commercial / Transactional | Bảng giá, nơi mua, brand mention, CTA B2B |
 
 **Vì sao pillar trước?** Pillar giữ chủ đề rộng, cluster đi sâu từng nhánh, trang sản phẩm lo truy vấn mua. Nếu mỗi bài đứng riêng, không có trang trung tâm để truyền authority. Nếu pillar và trang sản phẩm cùng target một từ khóa, chúng sẽ **cannibalize** nhau.
 
-**Lưu ý dữ liệu Part 2:** bảng 15 KW đang có “Mật ong uy tín” nhưng bảng cluster lại có “mật ong quà tặng”; cần sửa để nhất quán. 3C cũng không nên gán 3 loại trang cho cùng một KW; mỗi KW một URL chính.
+**6 lỗi phải sửa trong outline:**
 
-**5 lỗi phải sửa trong outline:**
-
+- **Pillar tranh URL với trang bán**: “mật ong nguyên chất” vừa là pillar vừa có thể là product/category. Mỗi từ khóa một URL chính; pillar sở hữu truy vấn thông tin, trang bán sở hữu truy vấn mua; H2-5 chỉ tóm tắt và link.
 - **Claim y tế quá mạnh**: “trị ho”, “trị đau dạ dày” → “hỗ trợ giảm ho”, “hỗ trợ dạ dày”, “không thay thế thuốc”; thêm cảnh báo trẻ dưới 12 tháng và disclaimer.
-- **5 cách thử mật ong tại nhà** chỉ là mẹo tham khảo; chuẩn cuối cùng là kiểm nghiệm/chứng nhận.
+- **Mẹo thử mật ong tại nhà** chỉ là tham khảo; chuẩn cuối cùng là kiểm nghiệm/chứng nhận.
 - **“Mật ong nuôi pha đường”** đá vào chính brand: đổi thành “mật ong nguyên chất” vs “mật ong pha tạp/pha đường”.
-- **Giá quà tặng** ghi “dưới 500k”, nhưng sản phẩm thật **569k–789k**. Sửa thành “từ 569k, tùy ngân sách” hoặc “dưới 800k”.
-- **Word budget**: 1.270 từ cho 21 H4 là quá mỏng, khoảng 60 từ/H4. Giảm còn 10–12 H4 hoặc phân bổ lại 1.500 từ.
+- **Giá và quà tặng** phải theo dung tích 98g–1400g; quà Tết thực tế **569k–789k**, không phải “dưới 500k”; B2B cần MOQ/chiết khấu nếu có.
+- **Word budget dễ bị nhồi H4**: 1.500 từ không đủ cho quá nhiều H4. Giới hạn 2 H3 mỗi H2 và tối đa 2 H4 mỗi H3; mỗi H4 cần 100–150 từ.
 
-**Metadata nên giữ:** H1 71 ký tự; meta title 52; meta description 151; URL `/mat-ong-la-gi`; canonical self. Thêm **TL;DR, FAQ, tác giả/người duyệt, nguồn, ngày cập nhật, schema, internal link, ALT**.
+**Metadata nên giữ:** H1 trả lời “mật ong nguyên chất là gì”; meta title ≤60; meta description 150–155; URL `/mat-ong-nguyen-chat`; canonical self. Thêm **TL;DR, FAQ, tác giả/người duyệt, nguồn, ngày cập nhật, schema, internal link, ALT**.
 
-**Target:** “mật ong” có volume 12.100 nhưng KD 56. Trong 6 tháng, target **Top 20** cho head term và **Top 10** cho H2 long-tail; đặt Top 10 ngay là thiếu thực tế.
+**Target:** pillar keyword lấy theo keyword map hiện tại. Trong 6 tháng, target **Top 10** cho pillar và **Top 10** cho các H2 long-tail; không hứa Top 3 cho head term khi chưa có baseline.
 
 ## 3. 3.2.2 — Cluster & on-page: biến từ khóa thành hệ thống
 
 Từ **20 từ khóa ưu tiên**, dựng **1 pillar + 5 cluster**. Mỗi trang có một intent và một 3C: **Content type** (blog, product, category), **Content format** (how-to, listicle, buying guide), **Content angle** (cho người mới, có bằng chứng, giá và nơi mua).
 
-Năm cluster: C1 tác dụng, C2 cách dùng, C3 chất lượng, C4 giá/mua, C5 quà tặng. Mỗi cluster có từ khóa chính và 2–3 từ khóa liên quan; mỗi từ khóa chỉ một URL chính.
+Năm cluster hiện tại: C1 nguồn gốc/phân biệt, C2 công dụng, C3 công nghệ/làm đẹp, C4 bảo quản, C5 mua/giá. B2B quà Tết là nhánh phụ, dùng CTA/landing riêng, không phải H2 lõi. Mỗi cluster có từ khóa chính và 2–3 từ khóa liên quan; mỗi từ khóa chỉ một URL chính.
 
 **On-page làm 4 việc:**
 
